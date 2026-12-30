@@ -1,0 +1,11 @@
+# construction de l'exe et environnement
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+# données personnelles (partie en cours, fiches modifiées)
+saves/

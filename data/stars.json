@@ -1,0 +1,907 @@
+{
+ "_commentaire": "Followers stars (§7.5). Personnages fictifs. domaine_photo : conditions pour qu'une publication les intéresse. arc : étapes scriptées, déclenchées dans l'ordre. declencheur.region : ancrage régional (pays ; repli = fraction du tour si la route n'y passe pas) — la star ne se manifeste qu'une fois le tour arrivé dans sa région ; si son autre condition tarde, message_repli est envoyé repli_etapes étapes plus loin.",
+ "stars": [
+  {
+   "id": "maman",
+   "nom": "Martine Delvaux",
+   "pseudo": "martine.gateaux.chats",
+   "origine": "À la maison",
+   "profil": "Pâtissière du dimanche · maman de pilote",
+   "bio": "Maman d'un(e) pilote qui fait le tour du monde ✈️🌍\nGâteaux maison 🍰 et mes deux chats, Caramel et Noisette 🐈",
+   "couleur": "#e8799a",
+   "audience": 87,
+   "rival": null,
+   "verifie": false,
+   "proche": true,
+   "fidele": true,
+   "partage": false,
+   "porte": {
+    "type": "aucune",
+    "texte": "te soutient quoi qu'il arrive"
+   },
+   "domaine_photo": {},
+   "reactions": [
+    "panne_surmontee",
+    "maladie",
+    "accident",
+    "marqueur",
+    "etape_heure",
+    "record",
+    "audacieux_reussi"
+   ],
+   "messages_reactions": {
+    "panne_surmontee": [
+     "Une panne ?! Tu m'appelles quand tu es posé(e), d'accord ? Je suis fière de toi.",
+     "Encore une panne… Ton père dit que c'est normal en aviation. Moi je n'ai pas dormi.",
+     "Tu t'en es sorti(e), c'est tout ce qui compte. Mais fais vérifier cet avion de fond en comble !",
+     "J'ai vu passer « panne » et mon cœur s'est arrêté. Bravo d'avoir gardé ton calme."
+    ],
+    "maladie": [
+     "Tu es malade ? Repose-toi, bois beaucoup et ne repars pas trop vite. Bisous ❤️",
+     "Tu as pris quelque chose au moins ? Une bonne soupe, et au lit.",
+     "Ça ne m'étonne pas, tu ne manges jamais correctement en voyage. Soigne-toi bien.",
+     "Je t'envoie plein de câlins virtuels. Ne remonte pas dans l'avion avant d'être guéri(e) !"
+    ],
+    "accident": [
+     "J'ai cru mourir en voyant ça. L'avion, on s'en fiche, l'important c'est toi.",
+     "Appelle-moi. Tout de suite. Je ne veux pas de photo, je veux ta voix.",
+     "Promets-moi de faire attention. Je ne supporterai pas une deuxième fois."
+    ],
+    "marqueur": [
+     "Ton père n'en revient pas, il a sorti l'atlas 🗺️",
+     "On a cherché sur la carte avec les voisins, c'est tellement loin !",
+     "Ta tante m'a appelée : elle avait vu passer ta photo. Toute la famille te suit 😊",
+     "Ton grand-père aurait adoré voir ça. Il serait si fier.",
+     "J'ai punaisé une nouvelle épingle sur la carte du salon 📍"
+    ],
+    "etape_heure": [
+     "À l'heure, comme quand tu étais petit(e) le matin pour l'école 😄",
+     "Pile à l'heure ! De qui tiens-tu ça ? Pas de ton père en tout cas 😄",
+     "Une étape de plus, et à l'heure. Je raye les jours sur le calendrier de la cuisine.",
+     "Bien arrivé(e) ? Pense à manger quelque chose de chaud ce soir.",
+     "Encore une étape ! Je commence à m'habituer… non, en fait pas du tout 😅",
+     "Tout le monde me demande de tes nouvelles au marché. Je dis : à l'heure, comme toujours !"
+    ],
+    "record": [
+     "Un record ! Je l'ai montré à toute la famille.",
+     "Un record, rien que ça ! J'ai imprimé l'article pour le frigo.",
+     "Je ne comprends pas tout, mais ton père dit que c'est énorme. Bravo mon chéri(e) !"
+    ],
+    "audacieux_reussi": [
+     "Tu prends trop de risques… mais c'est magnifique.",
+     "Je ne veux pas savoir comment tu as fait. Je veux juste que tu sois prudent(e) la prochaine fois.",
+     "Ton père applaudit, moi je respire enfin. C'était superbe, mais ne recommence pas trop souvent !"
+    ]
+   },
+   "arc": [
+    {
+     "declencheur": {
+      "evenement": "premier_pas"
+     },
+     "type": "message",
+     "message": "Mon petit pilote ! Je me suis inscrite pour te suivre 😍 Fais bien attention à toi et préviens-moi à chaque étape."
+    },
+    {
+     "declencheur": {
+      "etape_min": 1
+     },
+     "type": "message",
+     "message": "Première étape ! J'ai partagé ta photo à toutes mes copines. Tu manges bien au moins ?"
+    },
+    {
+     "declencheur": {
+      "etape_min": 10
+     },
+     "type": "message",
+     "message": "Déjà 10 étapes… La maison est calme sans toi. On t'attend pour le retour ❤️"
+    }
+   ]
+  },
+  {
+   "id": "helene",
+   "nom": "Hélène Marchetti",
+   "origine": "France",
+   "profil": "Ancienne pilote de records, exigeante et sobre",
+   "audience": 181286,
+   "rival": "lila",
+   "porte": {
+    "type": "partenaire",
+    "categorie": "moteur",
+    "texte": "présente un motoriste partenaire"
+   },
+   "domaine_photo": {
+    "contexte": [
+     "record",
+     "precision"
+    ]
+   },
+   "reactions": [
+    "record",
+    "accident"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "followers_min": 300,
+      "region": {
+       "pays": [
+        "BS",
+        "VG",
+        "CW",
+        "PR",
+        "DO"
+       ],
+       "repli": 0.2
+      },
+      "repli_etapes": 2
+     },
+     "type": "message",
+     "message": "Je suivrai ton tour. Montre-moi des atterrissages propres, le reste viendra.",
+     "message_repli": "Je suivrai ton tour. Montre-moi des atterrissages propres, le reste viendra."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 15,
+      "etape_min": 3
+     },
+     "type": "defi",
+     "message": "Un tour du monde se gagne au toucher. Je te dirai où le prouver, sur un terrain qui en vaut la peine.",
+     "defi": {
+      "base": "precision_tous",
+      "fpm": 250,
+      "echeance_j": 10,
+      "lieux": "helene"
+     },
+     "reussite": {
+      "affinite": 15,
+      "serieux": 3,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -8
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 35
+     },
+     "type": "relation",
+     "message": "Je t'ai recommandé à un motoriste que je connais bien. Écoute-le.",
+     "relation": {
+      "type": "partenaire",
+      "categorie": "moteur"
+     }
+    }
+   ],
+   "pseudo": "helene.marchetti",
+   "bio": "Pilote de records. 3 traversées de l'Atlantique en monomoteur. La précision n'est pas une option.",
+   "couleur": "#c9a46b"
+  },
+  {
+   "id": "kenji",
+   "nom": "Kenji Arakawa",
+   "origine": "Japon",
+   "profil": "Photographe aérien, contemplatif",
+   "audience": 658126,
+   "rival": null,
+   "porte": {
+    "type": "media",
+    "texte": "ouvre un média photo"
+   },
+   "domaine_photo": {
+    "lumiere": [
+     "heure dorée",
+     "aube / crépuscule",
+     "nuit"
+    ],
+    "en_vol": true
+   },
+   "reactions": [],
+   "arc": [
+    {
+     "declencheur": {
+      "followers_min": 500,
+      "region": {
+       "pays": [
+        "RU",
+        "JP",
+        "KR",
+        "TW"
+       ]
+      },
+      "repli_etapes": 2
+     },
+     "type": "message",
+     "message": "Belle lumière sur tes images. Continue à voler quand le soleil est bas.",
+     "message_repli": "Le Grand Nord russe, puis l'Asie : de la lumière rasante à perte de vue. Continue à voler quand le soleil est bas."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 20
+     },
+     "type": "defi",
+     "message": "L'heure dorée, en vol. Je te dirai quel paysage je veux, quand ta route en croisera un.",
+     "defi": {
+      "base": "photo_star",
+      "conditions": {
+       "en_vol": true,
+       "agl_max": 3000,
+       "soleil_max": 10,
+       "soleil_min": -2
+      },
+      "echeance_j": 6,
+      "titre": "Défi Kenji : l'heure dorée en vol",
+      "texte": "Publier une photo en vol, à moins de 3 000 ft sol, soleil à moins de 10° au-dessus de l'horizon.",
+      "lieux": "kenji_doree"
+     },
+     "reussite": {
+      "affinite": 15,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -10
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 40
+     },
+     "type": "defi",
+     "message": "La nuit, maintenant. Je te dirai quelle ville je veux voir s'allumer depuis ton cockpit.",
+     "defi": {
+      "base": "photo_star",
+      "conditions": {
+       "en_vol": true,
+       "soleil_max": -6
+      },
+      "echeance_j": 8,
+      "titre": "Défi Kenji : vol de nuit",
+      "texte": "Publier une photo prise en vol de nuit (soleil à plus de 6° sous l'horizon).",
+      "lieux": "kenji_nuit"
+     },
+     "reussite": {
+      "affinite": 20,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -5
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 60
+     },
+     "type": "relation",
+     "message": "Un magazine photo veut tes images. Je leur ai donné ton contact.",
+     "relation": {
+      "type": "media"
+     }
+    }
+   ],
+   "pseudo": "kenji.arakawa",
+   "bio": "Photographe aérien · Tokyo. La lumière d'abord, l'avion ensuite. 📷",
+   "couleur": "#e0905b"
+  },
+  {
+   "id": "ingrid",
+   "nom": "Ingrid Solberg",
+   "origine": "Norvège",
+   "profil": "Météorologue vulgarisatrice",
+   "audience": 314428,
+   "rival": null,
+   "porte": {
+    "type": "science",
+    "texte": "ouvre une mission scientifique"
+   },
+   "domaine_photo": {
+    "meteo": true
+   },
+   "reactions": [],
+   "arc": [
+    {
+     "declencheur": {
+      "followers_min": 400,
+      "region": {
+       "pays": [
+        "IS",
+        "GL",
+        "NO",
+        "SE",
+        "FI"
+       ]
+      },
+      "repli_etapes": 2
+     },
+     "type": "message",
+     "message": "Ton avion est un ballon-sonde qui s'ignore. On en reparle ?",
+     "message_repli": "Le Grand Nord, c'est mon terrain : là-haut, la météo commande. Ton avion est un ballon-sonde qui s'ignore. On en reparle ?"
+    },
+    {
+     "declencheur": {
+      "affinite_min": 10,
+      "etape_min": 2
+     },
+     "type": "defi",
+     "message": "J'ai besoin de relevés de vent sur ta route. Je te dirai où : il y a des endroits où le vent a une histoire.",
+     "defi": {
+      "base": "science_vent",
+      "minutes": 15,
+      "echeance_j": 10,
+      "lieux": "ingrid"
+     },
+     "reussite": {
+      "affinite": 15,
+      "serieux": 2,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -8
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 30
+     },
+     "type": "relation",
+     "message": "Mon institut finance des sondages en vol. Ils te proposeront des missions.",
+     "relation": {
+      "type": "science"
+     }
+    }
+   ],
+   "pseudo": "ingrid.solberg",
+   "bio": "Météorologue · Bergen. Je vulgarise le ciel, un front à la fois. ☁️",
+   "couleur": "#6aa8c9"
+  },
+  {
+   "id": "mike",
+   "nom": "Mike « Wrench » Delgado",
+   "origine": "États-Unis",
+   "profil": "Mécanicien vidéaste, franc-parler",
+   "audience": 853378,
+   "rival": null,
+   "porte": {
+    "type": "partenaire",
+    "categorie": "huile",
+    "texte": "présente un fournisseur d'huile et de pièces"
+   },
+   "domaine_photo": {
+    "contexte": [
+     "panne"
+    ]
+   },
+   "reactions": [
+    "panne_surmontee"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "evenement": "panne_surmontee",
+      "region": {
+       "pays": [
+        "US"
+       ]
+      },
+      "repli_etapes": 3
+     },
+     "type": "message",
+     "message": "Panne gérée, avion posé : voilà un pilote. Respect.",
+     "message_repli": "Ton tour passe chez moi, aux States. Prends soin de ce moteur : je regarde, et je juge."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 15
+     },
+     "type": "defi",
+     "message": "Je vais te faire visiter les ateliers où naissent les moteurs. Je te dirai où, et d'ici là, ménage le tien.",
+     "defi": {
+      "base": "technique_eco",
+      "pct": 80,
+      "echeance_j": 10,
+      "lieux": "mike"
+     },
+     "reussite": {
+      "affinite": 15,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -6
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 30
+     },
+     "type": "relation",
+     "message": "J'ai parlé de toi à un pétrolier. Ils cherchent un banc d'essai volant.",
+     "relation": {
+      "type": "partenaire",
+      "categorie": "huile"
+     }
+    }
+   ],
+   "pseudo": "wrench.delgado",
+   "bio": "Mécano, vidéaste, pas de filtre. Si ça vibre, je veux savoir pourquoi. 🔧",
+   "couleur": "#d0603f"
+  },
+  {
+   "id": "tomas",
+   "nom": "Tomás Reyes",
+   "origine": "Chili",
+   "profil": "Aventurier grand voyageur",
+   "audience": 1259251,
+   "rival": "ravi",
+   "porte": {
+    "type": "sponsor",
+    "personnalite": "aventure",
+    "texte": "présente un sponsor « aventure »"
+   },
+   "domaine_photo": {
+    "sommaire": true
+   },
+   "reactions": [
+    "audacieux_reussi"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "evenement": "audacieux_reussi",
+      "region": {
+       "pays": [
+        "CO",
+        "PA",
+        "CR",
+        "NI",
+        "HN",
+        "SV",
+        "GT",
+        "MX",
+        "CL",
+        "PE",
+        "BR",
+        "AR",
+        "EC"
+       ]
+      },
+      "repli_etapes": 3
+     },
+     "type": "message",
+     "message": "Enfin quelqu'un qui sort des autoroutes du ciel !",
+     "message_repli": "Ton tour arrive en Amérique latine, chez moi ou presque. Sors des autoroutes du ciel : je regarde !"
+    },
+    {
+     "declencheur": {
+      "affinite_min": 15
+     },
+     "type": "defi",
+     "message": "Je connais des pistes où la vraie aventure commence. Je te dirai laquelle quand ta route s'en approchera.",
+     "defi": {
+      "base": "escale_reportage",
+      "echeance_j": 10,
+      "titre": "Défi Tomás : piste en terre",
+      "lieux": "tomas"
+     },
+     "reussite": {
+      "affinite": 15,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -8
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 35
+     },
+     "type": "relation",
+     "message": "Mon équipementier cherche un visage pour sa campagne. Je t'ai cité.",
+     "relation": {
+      "type": "sponsor",
+      "personnalite": "aventure"
+     }
+    }
+   ],
+   "pseudo": "tomas.reyes",
+   "bio": "Aventurier. 92 pays, 3 continents en ULM. Les pistes en terre m'appellent. 🏔",
+   "couleur": "#7fb069"
+  },
+  {
+   "id": "aldric",
+   "nom": "Pr Aldric Vanholme",
+   "origine": "Belgique",
+   "profil": "Historien de l'aviation, érudit",
+   "audience": 59406,
+   "rival": null,
+   "porte": {
+    "type": "protocolaire",
+    "texte": "ouvre les aéroclubs historiques"
+   },
+   "domaine_photo": {
+    "etape_fixe": true
+   },
+   "reactions": [
+    "maladie"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "etape_min": 1
+     },
+     "type": "message",
+     "message": "Vous marchez sur les traces des pionniers. Je raconterai vos escales."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 10,
+      "etape_min": 4
+     },
+     "type": "defi",
+     "message": "Je guette sur votre route les terrains qui ont fait l'histoire de l'aviation. Quand vous passerez près de l'un d'eux, je vous ferai signe.",
+     "defi": {
+      "base": "escale_lieu",
+      "jours": 1,
+      "echeance_j": 12,
+      "titre": "Défi Aldric : escale historique",
+      "lieux": "aldric"
+     },
+     "reussite": {
+      "affinite": 20,
+      "serieux": 3,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -5
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 30
+     },
+     "type": "relation",
+     "message": "Les aéroclubs du tour vous attendent : ils proposeront des escales protocolaires.",
+     "relation": {
+      "type": "protocolaire"
+     }
+    }
+   ],
+   "pseudo": "pr.vanholme",
+   "bio": "Historien de l'aviation · Louvain. Sur les traces des pionniers, escale après escale.",
+   "couleur": "#9d8bc4"
+  },
+  {
+   "id": "lila",
+   "nom": "Lila Moreau",
+   "origine": "Canada (Québec)",
+   "profil": "Créatrice de contenu grand public, enthousiaste",
+   "audience": 6004833,
+   "rival": "helene",
+   "porte": {
+    "type": "sponsor",
+    "personnalite": "prestige",
+    "texte": "attire des sponsors grand public"
+   },
+   "domaine_photo": {
+    "attrait_min": 2.4
+   },
+   "reactions": [
+    "marqueur",
+    "accident"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "followers_min": 1500,
+      "region": {
+       "pays": [
+        "CA"
+       ]
+      },
+      "repli_etapes": 2
+     },
+     "type": "message",
+     "message": "OMG ce tour du monde !!! Je suis à fond derrière toi ✈️",
+     "message_repli": "Ton tour du monde passe au Canada et je viens de le découvrir !!! Je suis à fond derrière toi ✈️"
+    },
+    {
+     "declencheur": {
+      "affinite_min": 20
+     },
+     "type": "defi",
+     "message": "J'ai une liste de photos de rêve ! Je te dis laquelle dès que ta route passe à côté.",
+     "defi": {
+      "base": "photo_vol",
+      "n": 3,
+      "echeance_j": 8,
+      "titre": "Défi Lila : 3 photos en vol",
+      "lieux": "lila"
+     },
+     "reussite": {
+      "affinite": 15,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -10
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 45
+     },
+     "type": "relation",
+     "message": "Une marque m'a demandé qui sponsoriser. J'ai dit ton nom.",
+     "relation": {
+      "type": "sponsor",
+      "personnalite": "prestige"
+     }
+    }
+   ],
+   "pseudo": "lila.moreau",
+   "bio": "Créatrice de contenu ✨ Québec. On rêve fort, on voyage loin !",
+   "couleur": "#e0679b"
+  },
+  {
+   "id": "samuel",
+   "nom": "Samuel Okafor",
+   "origine": "Nigeria / Royaume-Uni",
+   "profil": "Journaliste aéronautique",
+   "audience": 244678,
+   "rival": null,
+   "porte": {
+    "type": "media",
+    "texte": "ouvre les médias traditionnels"
+   },
+   "domaine_photo": {
+    "resume_ponctuel": true
+   },
+   "reactions": [
+    "etape_heure"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "evenement": "etape_heure",
+      "region": {
+       "pays": [
+        "GB",
+        "NG",
+        "GH",
+        "BJ",
+        "TG",
+        "CI",
+        "SN"
+       ]
+      },
+      "repli_etapes": 3
+     },
+     "type": "message",
+     "message": "À l'heure à l'étape : c'est rare, et ça se remarque.",
+     "message_repli": "Je couvre ton tour depuis Londres. Sois ponctuel aux étapes : c'est ce que les rédactions regardent."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 15
+     },
+     "type": "defi",
+     "message": "Mon équipe sera sur place à ta prochaine étape. Sois dans la fenêtre.",
+     "defi": {
+      "base": "media_fenetre",
+      "echeance_j": 10,
+      "titre": "Défi Samuel : direct à l'arrivée",
+      "lieux": "etape"
+     },
+     "reussite": {
+      "affinite": 15,
+      "serieux": 2,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -8
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 30
+     },
+     "type": "relation",
+     "message": "Les rédactions s'intéressent à toi : attends-toi à plus d'objectifs médias.",
+     "relation": {
+      "type": "media"
+     }
+    }
+   ],
+   "pseudo": "samuel.okafor",
+   "bio": "Journaliste aéronautique · Londres / Lagos. Les faits, à l'heure.",
+   "couleur": "#5f8fd4"
+  },
+  {
+   "id": "ravi",
+   "nom": "Cdt Ravi Menon",
+   "origine": "Inde",
+   "profil": "Pilote de ligne, rigoureux",
+   "audience": 408670,
+   "rival": "tomas",
+   "porte": {
+    "type": "sponsor",
+    "personnalite": "prestige",
+    "texte": "présente un sponsor « prestige »"
+   },
+   "domaine_photo": {
+    "resume_sans_incident": true
+   },
+   "reactions": [],
+   "arc": [
+    {
+     "declencheur": {
+      "region": {
+       "pays": [
+        "LK",
+        "IN"
+       ]
+      }
+     },
+     "type": "message",
+     "message": "La rigueur, segment après segment. C'est ce que je regarde."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 10,
+      "etape_min": 6
+     },
+     "type": "defi",
+     "message": "Il y a des approches où l'on reconnaît un vrai pilote de ligne. Je vous dirai laquelle tenter.",
+     "defi": {
+      "base": "precision_tous",
+      "fpm": 250,
+      "echeance_j": 10,
+      "titre": "Défi Ravi : zéro incident",
+      "lieux": "ravi"
+     },
+     "reussite": {
+      "affinite": 20,
+      "serieux": 4,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -8
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 35
+     },
+     "type": "relation",
+     "message": "Une maison de prestige cherche un ambassadeur sérieux. Je vous ai recommandé.",
+     "relation": {
+      "type": "sponsor",
+      "personnalite": "prestige"
+     }
+    }
+   ],
+   "pseudo": "cdt.ravi.menon",
+   "bio": "Commandant de bord · Mumbai. Rigueur, procédures, zéro incident.",
+   "couleur": "#4fc1b5"
+  },
+  {
+   "id": "nour",
+   "nom": "Nour Haddad",
+   "origine": "Jordanie / Kenya",
+   "profil": "Pilote de brousse humanitaire",
+   "audience": 143899,
+   "rival": null,
+   "porte": {
+    "type": "partenaire",
+    "categorie": "equipement",
+    "texte": "présente un équipementier pilote"
+   },
+   "domaine_photo": {
+    "sommaire": true
+   },
+   "reactions": [
+    "maladie"
+   ],
+   "arc": [
+    {
+     "declencheur": {
+      "followers_min": 600,
+      "region": {
+       "pays": [
+        "MY",
+        "ID",
+        "JO",
+        "KE",
+        "TZ"
+       ]
+      },
+      "repli_etapes": 2
+     },
+     "type": "message",
+     "message": "Les petites pistes, c'est là que l'aviation sert vraiment. Courage.",
+     "message_repli": "Les petites pistes, loin des grands aéroports, c'est là que l'aviation sert vraiment. Courage."
+    },
+    {
+     "declencheur": {
+      "affinite_min": 10,
+      "groupes": [
+       "golfe",
+       "levant",
+       "inde",
+       "asie_se"
+      ]
+     },
+     "type": "defi",
+     "message": "Ici, chaque litre compte. Je te montrerai des endroits où on l'a appris à la dure.",
+     "defi": {
+      "base": "sobriete",
+      "echeance_j": 10,
+      "titre": "Défi Nour : chaque litre compte",
+      "lieux": "nour"
+     },
+     "reussite": {
+      "affinite": 20,
+      "serieux": 2,
+      "partage": true
+     },
+     "echec": {
+      "affinite": -6
+     }
+    },
+    {
+     "declencheur": {
+      "affinite_min": 30
+     },
+     "type": "relation",
+     "message": "Un équipementier de brousse veut te tester. Je leur ai donné ton nom.",
+     "relation": {
+      "type": "partenaire",
+      "categorie": "equipement"
+     }
+    }
+   ],
+   "pseudo": "nour.haddad",
+   "bio": "Pilote de brousse humanitaire · Amman / Nairobi. Chaque litre compte.",
+   "couleur": "#d6b35a"
+  }
+ ],
+ "reactions_generiques": {
+  "record": [
+   "Un record ! Je le savais.",
+   "Chapeau pour ce record.",
+   "Record battu, ça se fête !",
+   "Belle performance, ce record."
+  ],
+  "accident": [
+   "J'ai eu peur pour toi. Repose-toi, et repars.",
+   "Le principal, c'est que tu sois sain(e) et sauf(ve).",
+   "Prends le temps qu'il faut avant de repartir."
+  ],
+  "panne_surmontee": [
+   "Panne surmontée, bien joué.",
+   "Sang-froid exemplaire face à cette panne.",
+   "Bel atterrissage malgré la panne. Respect."
+  ],
+  "maladie": [
+   "Prends soin de toi, l'avion attendra.",
+   "Repos d'abord, le tour du monde ensuite.",
+   "Bon rétablissement, on t'attend en l'air !"
+  ],
+  "audacieux_reussi": [
+   "Ça, c'est de l'aventure !",
+   "Itinéraire audacieux, réussite totale.",
+   "Gonflé, et réussi. Bravo !"
+  ],
+  "marqueur": [
+   "Quel moment, ce franchissement !",
+   "Encore une ligne franchie sur la carte.",
+   "Ce passage restera dans les annales du voyage."
+  ],
+  "etape_heure": [
+   "Pile à l'heure, bravo.",
+   "Ponctualité impeccable.",
+   "Encore une étape tenue dans les temps.",
+   "Réglé comme une horloge."
+  ],
+  "mort": [
+   "Repose en paix, pilote."
+  ]
+ }
+}

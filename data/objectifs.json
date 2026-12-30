@@ -1,0 +1,546 @@
+{
+ "_commentaire": "Bibliothèque d'objectifs (§6). Textes : {B} étape fixe, {cible} sous-étape, {leg} numéro du leg désigné. recompense_crs = fraction du CRS.",
+ "objectifs": [
+  {
+   "id": "precision_tous",
+   "categorie": "precision",
+   "famille": "actif",
+   "emetteur": "Sponsor",
+   "titre": "Tous les atterrissages sous {fpm} fpm",
+   "texte": "Chaque toucher de l'itinéraire, jusqu'à {B}, doit rester sous {fpm} fpm.",
+   "condition": {
+    "type": "touchers_max",
+    "fpm": 300
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "direct",
+     "audacieux"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.4,
+   "notoriete": 3,
+   "serieux": 2
+  },
+  {
+   "id": "precision_etape",
+   "categorie": "precision",
+   "famille": "actif",
+   "emetteur": "Comité",
+   "titre": "Kiss landing à {B}",
+   "texte": "Se poser à l'étape fixe {B} sous 200 fpm.",
+   "condition": {
+    "type": "toucher_etape_max",
+    "fpm": 200
+   },
+   "portee": "etape",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.35,
+   "notoriete": 2,
+   "serieux": 2
+  },
+  {
+   "id": "endurance",
+   "categorie": "endurance",
+   "famille": "actif",
+   "emetteur": "Comité",
+   "titre": "{B} en {jours} jour(s) maximum",
+   "texte": "Atteindre {B} au plus tard le {date} (jour {jours} du segment).",
+   "condition": {
+    "type": "endurance",
+    "marge_j": 0
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "direct"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.38,
+   "notoriete": 2,
+   "serieux": 2
+  },
+  {
+   "id": "technique_eco",
+   "categorie": "technique",
+   "famille": "actif",
+   "emetteur": "Partenaire technique",
+   "titre": "Croisière économique",
+   "texte": "En croisière, régime moyen sous {pct} % du régime maximal sur tout l'itinéraire.",
+   "condition": {
+    "type": "regime_eco",
+    "pct": 82
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.32,
+   "notoriete": 1,
+   "serieux": 2
+  },
+  {
+   "id": "sobriete",
+   "categorie": "technique",
+   "famille": "actif",
+   "emetteur": "Partenaire technique",
+   "titre": "Moins de {litres} L consommés",
+   "texte": "Rejoindre {B} en consommant moins de {litres} L sur l'ensemble de l'itinéraire.",
+   "condition": {
+    "type": "sobriete",
+    "facteur": 0.95
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.3,
+   "notoriete": 1,
+   "serieux": 1
+  },
+  {
+   "id": "science_sondage",
+   "categorie": "science",
+   "famille": "actif",
+   "emetteur": "Mission scientifique",
+   "titre": "Sondage atmosphérique sur le leg {leg}",
+   "texte": "Sur le leg {leg}, monter par paliers de 2 000 ft (1 min stabilisé à chaque palier) jusqu'à {max_ft} ft.",
+   "condition": {
+    "type": "sondage",
+    "palier": 2000,
+    "max_ft": 8000,
+    "tenue_s": 60
+   },
+   "portee": "leg",
+   "eligibilite": {
+    "profils": [
+     "direct",
+     "audacieux"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.42,
+   "notoriete": 2,
+   "serieux": 3
+  },
+  {
+   "id": "science_vent",
+   "categorie": "science",
+   "famille": "actif",
+   "emetteur": "Mission scientifique",
+   "titre": "Relevé de vent sur le leg {leg}",
+   "texte": "Sur le leg {leg}, tenir un niveau constant (±150 ft) pendant {minutes} min en croisière.",
+   "condition": {
+    "type": "vent_niveau",
+    "minutes": 12,
+    "tol_ft": 150
+   },
+   "portee": "leg",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.34,
+   "notoriete": 1,
+   "serieux": 2
+  },
+  {
+   "id": "media_fenetre",
+   "categorie": "media",
+   "famille": "actif",
+   "emetteur": "Média",
+   "titre": "Arrivée filmée le {date_tv} entre {h1} h et {h2} h",
+   "texte": "Une équipe TV attend à {B} le {date_tv} : arriver ce jour-là entre {h1} h et {h2} h, heure locale.",
+   "condition": {
+    "type": "fenetre_arrivee"
+   },
+   "portee": "etape",
+   "eligibilite": {
+    "profils": [
+     "direct",
+     "prudent"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.38,
+   "notoriete": 4,
+   "serieux": 1
+  },
+  {
+   "id": "media_marqueur",
+   "categorie": "media",
+   "famille": "passif",
+   "emetteur": "Média",
+   "titre": "Franchir {marqueur}",
+   "texte": "Franchir {marqueur} en vol pendant l'itinéraire : moment fort pour les réseaux.",
+   "condition": {
+    "type": "marqueur"
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct",
+     "audacieux"
+    ],
+    "marqueur": true
+   },
+   "difficulte": 1,
+   "recompense_crs": 0.25,
+   "notoriete": 4
+  },
+  {
+   "id": "protocolaire",
+   "categorie": "protocolaire",
+   "famille": "actif",
+   "emetteur": "Aéroclub",
+   "titre": "Conférence à {B} ({jours} jours)",
+   "texte": "Rester {jours} jours à {B} pour une conférence avant de repartir.",
+   "condition": {
+    "type": "protocolaire",
+    "jours": 2
+   },
+   "portee": "etape",
+   "eligibilite": {
+    "profils": [
+     "prudent"
+    ]
+   },
+   "difficulte": 1,
+   "recompense_crs": 0.36,
+   "notoriete": 2,
+   "serieux": 2
+  },
+  {
+   "id": "chrono",
+   "categorie": "chrono",
+   "famille": "actif",
+   "emetteur": "Comité",
+   "titre": "Leg {leg} en moins de {minutes} min",
+   "texte": "Boucler le leg {leg} en moins de {minutes} min, accélération du temps interdite.",
+   "condition": {
+    "type": "chrono",
+    "marge": 1.15
+   },
+   "portee": "leg",
+   "chronometre": true,
+   "eligibilite": {
+    "profils": [
+     "direct"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.44,
+   "notoriete": 3,
+   "serieux": 1
+  },
+  {
+   "id": "escale_partenaire",
+   "categorie": "escale",
+   "famille": "passif",
+   "emetteur": "Partenaire",
+   "titre": "Escale partenaire à {cible}",
+   "texte": "Faire escale {cible_a} ({cible}) : rencontre avec un partenaire local.",
+   "condition": {
+    "type": "escale",
+    "selection": "carburant"
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent"
+    ]
+   },
+   "difficulte": 1,
+   "recompense_crs": 0.28,
+   "notoriete": 1,
+   "serieux": 1
+  },
+  {
+   "id": "escale_reportage",
+   "categorie": "escale",
+   "famille": "actif",
+   "emetteur": "Média",
+   "titre": "Reportage à {cible} (piste sommaire)",
+   "texte": "Reportage {cible_a} ({cible}) : se poser sur sa piste sommaire.",
+   "condition": {
+    "type": "escale",
+    "selection": "sommaire"
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.42,
+   "notoriete": 4
+  },
+  {
+   "id": "photo_sous_etapes",
+   "categorie": "photo",
+   "famille": "passif",
+   "emetteur": "Aucun",
+   "titre": "Une photo à chaque sous-étape",
+   "texte": "Publier une photo prise au sol à chaque sous-étape de l'itinéraire.",
+   "condition": {
+    "type": "photos_sous_etapes"
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.25,
+   "notoriete": 3
+  },
+  {
+   "id": "photo_vol",
+   "categorie": "photo",
+   "famille": "passif",
+   "emetteur": "Média",
+   "titre": "{n} photos en vol",
+   "texte": "Publier {n} photos prises en vol pendant l'itinéraire.",
+   "condition": {
+    "type": "photos_vol",
+    "n": 3
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "direct",
+     "audacieux"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.25,
+   "notoriete": 3
+  },
+  {
+   "id": "photo_arrivee",
+   "categorie": "photo",
+   "famille": "passif",
+   "emetteur": "Comité",
+   "titre": "Photo d'arrivée à {B}",
+   "texte": "Publier une photo prise au sol à {B} avant de repartir.",
+   "condition": {
+    "type": "photo_arrivee"
+   },
+   "portee": "etape",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct",
+     "audacieux"
+    ]
+   },
+   "difficulte": 1,
+   "recompense_crs": 0.2,
+   "notoriete": 2
+  },
+  {
+   "id": "posts_sponsorises",
+   "categorie": "sponsorise",
+   "famille": "passif",
+   "emetteur": "Sponsor",
+   "titre": "{n} publications sponsorisées",
+   "texte": "Publier {n} publications sponsorisées pendant l'itinéraire.",
+   "condition": {
+    "type": "posts_sponsorises",
+    "n": 2
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct"
+    ]
+   },
+   "difficulte": 1,
+   "recompense_crs": 0.22,
+   "notoriete": 1,
+   "serieux": 1
+  },
+  {
+   "id": "likes",
+   "categorie": "likes",
+   "famille": "passif",
+   "emetteur": "Aucun",
+   "titre": "{n} likes sur le segment",
+   "texte": "Cumuler {n} likes sur les publications du segment (résumé d'étape exclu).",
+   "condition": {
+    "type": "likes_cumules",
+    "facteur_followers": 0.5,
+    "minimum": 120
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "direct"
+    ]
+   },
+   "difficulte": 2,
+   "recompense_crs": 0.26,
+   "notoriete": 3
+  },
+  {
+   "id": "precision_dure",
+   "categorie": "precision",
+   "famille": "actif",
+   "emetteur": "Sponsor",
+   "titre": "Tous les atterrissages sous {fpm} fpm",
+   "texte": "Chaque atterrissage de l'itinéraire, terrains sommaires compris, sous {fpm} fpm. Aucune excuse.",
+   "condition": {
+    "type": "touchers_max",
+    "fpm": 200
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 4,
+   "recompense_crs": 0.5,
+   "notoriete": 4,
+   "serieux": 3
+  },
+  {
+   "id": "science_sondage_haut",
+   "categorie": "science",
+   "famille": "actif",
+   "emetteur": "Mission scientifique",
+   "titre": "Sondage en altitude sur le leg {leg}",
+   "texte": "Paliers de 2000 ft jusqu'à 12000 ft, tenus 90 s chacun, sur le leg {leg}.",
+   "condition": {
+    "type": "sondage",
+    "palier": 2000,
+    "max_ft": 12000,
+    "tenue_s": 90
+   },
+   "portee": "leg",
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 4,
+   "recompense_crs": 0.5,
+   "notoriete": 3,
+   "serieux": 3
+  },
+  {
+   "id": "photo_vol_serie",
+   "categorie": "photo",
+   "famille": "passif",
+   "emetteur": "Média",
+   "titre": "{n} photos en vol",
+   "texte": "Une vraie série : {n} photos prises en vol pendant l'itinéraire.",
+   "condition": {
+    "type": "photos_vol",
+    "n": 5
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.34,
+   "notoriete": 4
+  },
+  {
+   "id": "chrono_serre",
+   "categorie": "chrono",
+   "famille": "actif",
+   "emetteur": "Comité",
+   "titre": "Leg {leg} en moins de {minutes} min",
+   "texte": "Leg {leg} bouclé en moins de {minutes} min, accélération du temps interdite.",
+   "condition": {
+    "type": "chrono",
+    "marge": 1.05
+   },
+   "portee": "leg",
+   "chronometre": true,
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 5,
+   "recompense_crs": 0.55,
+   "notoriete": 4,
+   "serieux": 1
+  },
+  {
+   "id": "likes_viral",
+   "categorie": "likes",
+   "famille": "passif",
+   "emetteur": "Aucun",
+   "titre": "{n} likes sur le segment",
+   "texte": "Faire décoller le compteur : {n} likes cumulés sur le segment.",
+   "condition": {
+    "type": "likes_cumules",
+    "facteur_followers": 1.0,
+    "minimum": 250
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "audacieux"
+    ]
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.32,
+   "notoriete": 4
+  },
+  {
+   "id": "vol_main",
+   "categorie": "technique",
+   "famille": "actif",
+   "emetteur": "Aéroclub",
+   "titre": "À l'ancienne : vol à la main jusqu'à {B}",
+   "texte": "Voler sans pilote automatique sur tout l'itinéraire jusqu'à {B}, en se repérant au sol (une minute d'usage tolérée en croisière).",
+   "condition": {
+    "type": "vol_main",
+    "tolerance_s": 60
+   },
+   "portee": "itineraire",
+   "eligibilite": {
+    "profils": [
+     "prudent",
+     "direct",
+     "audacieux"
+    ],
+    "traversee_max_nm": 30
+   },
+   "difficulte": 3,
+   "recompense_crs": 0.34,
+   "notoriete": 2,
+   "serieux": 2
+  }
+ ]
+}

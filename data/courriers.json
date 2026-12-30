@@ -1,0 +1,89 @@
+{
+  "_commentaire": "Courriers officiels du sponsor principal (onglet Sponsors). signataires : nom et fonction de la personne qui signe pour chaque sponsor (à défaut, un nom est tiré au hasard). Logo et signature : web/sponsors/<dossier>/logo.png et signature.png (dossier = nom du sponsor en minuscules, sans accents, mots reliés par des tirets, ex. helios-moteurs). Variables : {pilote} {sponsor} {lieu} {icao} {date_rdv} {montant} {avance} {versement} {prime} {clauses} {n} {max} {hausse} {titre}.",
+  "signataires": {
+    "Altis Assurances": {"nom": "Hélène Varenne", "fonction": "Directrice de la communication"},
+    "Mutuelle des Aviateurs": {"nom": "Jean-Marc Duvernoy", "fonction": "Président"},
+    "Banque Méridienne": {"nom": "Claire Ashford", "fonction": "Directrice du mécénat"},
+    "Boréal Expéditions": {"nom": "Erik Lindqvist", "fonction": "Fondateur"},
+    "Boussole Équipement": {"nom": "Sophie Garnier", "fonction": "Responsable des partenariats"},
+    "Cap Horizon Voyages": {"nom": "Karim Belkacem", "fonction": "Directeur général"},
+    "Horlogerie Méridien": {"nom": "Laurent de Saint-Aubin", "fonction": "Directeur de la maison"},
+    "Maison Longitude": {"nom": "Isabelle Marchetti", "fonction": "Directrice de l'image"},
+    "Champagne Céleste": {"nom": "Antoine Rémy", "fonction": "Chef de cave et président"},
+    "Hélios Moteurs": {"nom": "Thomas Keller", "fonction": "Directeur technique"},
+    "Avionique Vanden": {"nom": "Pieter Vanden Broeck", "fonction": "Administrateur délégué"},
+    "Lubrifiants Orion": {"nom": "Nadia Ferreira", "fonction": "Directrice marketing"}
+  },
+  "noms_secours": ["Marie Delorme", "Paul Ranger", "Inès Morel", "Frédéric Lambert", "Julie Castel", "Olivier Brunet"],
+  "fonctions_secours": ["Direction des partenariats", "Direction de la communication", "Direction générale"],
+  "formules": {
+    "prudent": {"appel": "Madame, Monsieur,", "cloture": "Nous vous prions d'agréer l'expression de nos salutations distinguées, et vous souhaitons des vols sereins."},
+    "aventure": {"appel": "Bonjour {pilote},", "cloture": "Avec toute notre énergie, et bons vents pour la suite."},
+    "prestige": {"appel": "Madame, Monsieur,", "cloture": "Nous vous prions de croire en l'assurance de notre haute considération."},
+    "technique": {"appel": "Madame, Monsieur,", "cloture": "Avec nos salutations les plus cordiales."}
+  },
+  "modeles": {
+    "engagement": {
+      "objet": "Engagement de partenariat — Tour du monde",
+      "corps": [
+        "Nous avons la fierté de vous confirmer l'engagement de {sponsor} comme sponsor principal de votre tour du monde.",
+        "Le contrat prévoit une avance de {avance}, versée ce jour, puis {versement} à chaque étape fixe atteinte, et des primes de jalon d'un total de {prime}, versées en quatre parts à 25, 50 et 75 % du tour puis à l'arrivée.",
+        "Nos attentes tiennent en quelques lignes : {clauses}.",
+        "Nos équipes suivront chaque étape avec attention, et nous aurons plaisir à vous rencontrer lors des rendez-vous qui jalonneront le parcours."
+      ]
+    },
+    "rencontre": {
+      "objet": "Suite à notre rencontre à {lieu}",
+      "corps": [
+        "Nous tenions à vous remercier pour le temps accordé lors de notre rendez-vous du {date_rdv} à {lieu} ({titre}).",
+        "Votre présence a été très appréciée de nos invités. Un cachet de {montant} vous a été versé à cette occasion."
+      ],
+      "bon": "Le parcours se déroule conformément à nos attentes : nous en sommes ravis et le faisons savoir.",
+      "moyen": "Nous restons attentifs au respect des clauses du contrat ({n} manquement(s) relevé(s) à ce jour) et comptons sur une suite irréprochable.",
+      "mauvais": "Nous ne pouvons cependant passer sous silence les manquements relevés ({n} sur {max} tolérés). La suite du tour sera déterminante pour notre partenariat."
+    },
+    "rencontre_manquee": {
+      "objet": "Rendez-vous du {date_rdv} à {lieu}",
+      "corps": [
+        "Nous avons le regret de constater votre absence au rendez-vous prévu le {date_rdv} à {lieu} ({titre}).",
+        "Nos invités étaient présents et cette absence a été remarquée. Nous vous saurions gré de veiller à ce que les prochains rendez-vous soient honorés."
+      ]
+    },
+    "presse": {
+      "objet": "Retombées de votre intervention à {lieu}",
+      "corps": [
+        "Nos équipes ont suivi avec intérêt votre intervention devant la presse à {lieu} le {date_rdv}.",
+        "La mention de notre nom a été remarquée et les retombées sont excellentes. Nous vous remercions de porter ainsi nos couleurs."
+      ]
+    },
+    "avertissement": {
+      "objet": "Manquement aux clauses du contrat",
+      "corps": [
+        "À l'occasion de votre arrivée à {lieu}, nous avons constaté le non-respect de la ou des clauses suivantes : {clauses}",
+        "Conformément au contrat, le versement de cette étape a été réduit. Nous relevons à ce jour {n} manquement(s) sur {max} tolérés avant résiliation."
+      ],
+      "dernier": "Nous attirons votre attention sur le fait qu'un manquement supplémentaire entraînera la résiliation du contrat."
+    },
+    "renegociation_ok": {
+      "objet": "Avenant au contrat de partenariat",
+      "corps": [
+        "Suite à votre demande, notre direction a le plaisir d'accepter une revalorisation du contrat.",
+        "Les versements par étape et les primes de jalon à venir sont augmentés de {hausse} % avec effet immédiat : {versement} par étape, {prime} de primes de jalon."
+      ]
+    },
+    "renegociation_refus": {
+      "objet": "Votre demande de révision du contrat",
+      "corps": [
+        "Nous avons étudié avec attention votre demande de révision des conditions du contrat.",
+        "Notre direction estime qu'il est prématuré de modifier l'accord en cours : le contrat reste inchangé. Nous pourrons en reparler lorsque le sérieux du tour aura été démontré."
+      ]
+    },
+    "resiliation": {
+      "objet": "Résiliation du contrat de partenariat",
+      "corps": [
+        "Au regard des manquements répétés aux clauses du contrat ({n} relevés), {sponsor} se voit contraint de mettre fin au partenariat, avec effet immédiat.",
+        "Aucun versement ne sera plus effectué à compter de ce jour. Nous vous souhaitons néanmoins de mener ce tour du monde à son terme."
+      ]
+    }
+  }
+}

@@ -1,0 +1,563 @@
+{
+ "_commentaire": "Boucle de référence FlyZolo (Zara Rutherford, 2021-2022), vers l'ouest. type « escale » = escale documentée ; « passage » = point de forme (côtes, îles) pour que le tracé reste faisable en petit avion. variante : points insérés avant ce point quand l'autonomie de l'avion est inférieure au seuil (NM). Sources : Wikipedia (Zara Rutherford), Stanford News 2023, AeroTime, Q Costa Rica, KRQE.",
+ "points": [
+  {
+   "nom": "Kortrijk-Wevelgem",
+   "lat": 50.82,
+   "lon": 3.2,
+   "type": "escale"
+  },
+  {
+   "nom": "Popham",
+   "lat": 51.19,
+   "lon": -1.24,
+   "type": "escale"
+  },
+  {
+   "nom": "Aberdeen",
+   "lat": 57.2,
+   "lon": -2.2,
+   "type": "passage"
+  },
+  {
+   "nom": "Wick",
+   "lat": 58.46,
+   "lon": -3.09,
+   "type": "escale"
+  },
+  {
+   "nom": "Féroé",
+   "lat": 62.06,
+   "lon": -7.28,
+   "type": "passage"
+  },
+  {
+   "nom": "Reykjavik",
+   "lat": 64.13,
+   "lon": -21.94,
+   "type": "escale"
+  },
+  {
+   "nom": "Kulusuk",
+   "lat": 65.57,
+   "lon": -37.12,
+   "type": "escale"
+  },
+  {
+   "nom": "Narsarsuaq",
+   "lat": 61.16,
+   "lon": -45.43,
+   "type": "passage"
+  },
+  {
+   "nom": "Goose Bay",
+   "lat": 53.32,
+   "lon": -60.42,
+   "type": "passage",
+   "variante": {
+    "si_portee_inf": 760,
+    "via": [
+     {
+      "nom": "Nuuk",
+      "lat": 64.19,
+      "lon": -51.68,
+      "type": "passage"
+     },
+     {
+      "nom": "Iqaluit",
+      "lat": 63.75,
+      "lon": -68.56,
+      "type": "passage"
+     },
+     {
+      "nom": "Kuujjuaq",
+      "lat": 58.1,
+      "lon": -68.42,
+      "type": "passage"
+     }
+    ],
+    "raison": "Narsarsuaq → Goose Bay (≈ 670 NM d'océan) hors de portée : route courte par Nuuk et Iqaluit"
+   }
+  },
+  {
+   "nom": "Gander (Terre-Neuve)",
+   "lat": 48.94,
+   "lon": -54.57,
+   "type": "escale"
+  },
+  {
+   "nom": "Halifax",
+   "lat": 44.88,
+   "lon": -63.51,
+   "type": "passage"
+  },
+  {
+   "nom": "Portland",
+   "lat": 43.65,
+   "lon": -70.31,
+   "type": "passage"
+  },
+  {
+   "nom": "New York",
+   "lat": 40.78,
+   "lon": -73.87,
+   "type": "escale"
+  },
+  {
+   "nom": "New Jersey",
+   "lat": 40.85,
+   "lon": -74.06,
+   "type": "escale"
+  },
+  {
+   "nom": "Caroline du Nord",
+   "lat": 34.27,
+   "lon": -77.9,
+   "type": "escale"
+  },
+  {
+   "nom": "Caroline du Sud",
+   "lat": 32.9,
+   "lon": -80.04,
+   "type": "escale"
+  },
+  {
+   "nom": "Floride",
+   "lat": 26.07,
+   "lon": -80.15,
+   "type": "escale"
+  },
+  {
+   "nom": "Bahamas (Nassau)",
+   "lat": 25.04,
+   "lon": -77.47,
+   "type": "escale"
+  },
+  {
+   "nom": "Turks-et-Caïcos",
+   "lat": 21.77,
+   "lon": -72.27,
+   "type": "escale"
+  },
+  {
+   "nom": "Îles Vierges britanniques",
+   "lat": 18.44,
+   "lon": -64.54,
+   "type": "escale"
+  },
+  {
+   "nom": "Curaçao",
+   "lat": 12.19,
+   "lon": -68.96,
+   "type": "passage"
+  },
+  {
+   "nom": "Barranquilla",
+   "lat": 10.89,
+   "lon": -74.78,
+   "type": "passage"
+  },
+  {
+   "nom": "Quibdó",
+   "lat": 5.69,
+   "lon": -76.64,
+   "type": "escale"
+  },
+  {
+   "nom": "Panama (Tocumen)",
+   "lat": 9.07,
+   "lon": -79.38,
+   "type": "escale"
+  },
+  {
+   "nom": "San José (Pavas)",
+   "lat": 9.96,
+   "lon": -84.14,
+   "type": "escale"
+  },
+  {
+   "nom": "Managua",
+   "lat": 12.14,
+   "lon": -86.17,
+   "type": "passage"
+  },
+  {
+   "nom": "Guatemala",
+   "lat": 14.58,
+   "lon": -90.53,
+   "type": "passage"
+  },
+  {
+   "nom": "Mexique",
+   "lat": 19.43,
+   "lon": -99.07,
+   "type": "escale"
+  },
+  {
+   "nom": "Chihuahua",
+   "lat": 28.7,
+   "lon": -105.96,
+   "type": "passage"
+  },
+  {
+   "nom": "Albuquerque",
+   "lat": 35.04,
+   "lon": -106.61,
+   "type": "escale"
+  },
+  {
+   "nom": "Los Angeles",
+   "lat": 33.94,
+   "lon": -118.4,
+   "type": "escale"
+  },
+  {
+   "nom": "Palo Alto",
+   "lat": 37.46,
+   "lon": -122.11,
+   "type": "escale"
+  },
+  {
+   "nom": "Redding",
+   "lat": 40.51,
+   "lon": -122.29,
+   "type": "escale"
+  },
+  {
+   "nom": "Seattle",
+   "lat": 47.45,
+   "lon": -122.3,
+   "type": "escale"
+  },
+  {
+   "nom": "Port Hardy",
+   "lat": 50.68,
+   "lon": -127.37,
+   "type": "passage"
+  },
+  {
+   "nom": "Ketchikan",
+   "lat": 55.35,
+   "lon": -131.71,
+   "type": "passage"
+  },
+  {
+   "nom": "Juneau",
+   "lat": 58.35,
+   "lon": -134.58,
+   "type": "escale"
+  },
+  {
+   "nom": "Yakutat",
+   "lat": 59.5,
+   "lon": -139.66,
+   "type": "passage"
+  },
+  {
+   "nom": "Anchorage",
+   "lat": 61.17,
+   "lon": -149.99,
+   "type": "escale"
+  },
+  {
+   "nom": "Nome",
+   "lat": 64.51,
+   "lon": -165.44,
+   "type": "escale"
+  },
+  {
+   "nom": "Anadyr",
+   "lat": 64.73,
+   "lon": 177.74,
+   "type": "escale"
+  },
+  {
+   "nom": "Markovo",
+   "lat": 64.68,
+   "lon": 170.42,
+   "type": "passage"
+  },
+  {
+   "nom": "Evensk",
+   "lat": 61.92,
+   "lon": 159.23,
+   "type": "passage"
+  },
+  {
+   "nom": "Magadan",
+   "lat": 59.91,
+   "lon": 150.72,
+   "type": "escale"
+  },
+  {
+   "nom": "Okhotsk",
+   "lat": 59.41,
+   "lon": 143.06,
+   "type": "passage"
+  },
+  {
+   "nom": "Ayan",
+   "lat": 56.45,
+   "lon": 138.15,
+   "type": "escale"
+  },
+  {
+   "nom": "Khabarovsk",
+   "lat": 48.53,
+   "lon": 135.19,
+   "type": "escale"
+  },
+  {
+   "nom": "Vladivostok",
+   "lat": 43.4,
+   "lon": 132.15,
+   "type": "escale"
+  },
+  {
+   "nom": "Mer du Japon (côte est coréenne)",
+   "lat": 38.06,
+   "lon": 128.67,
+   "type": "passage"
+  },
+  {
+   "nom": "Séoul (Gimpo)",
+   "lat": 37.56,
+   "lon": 126.79,
+   "type": "escale"
+  },
+  {
+   "nom": "Muan",
+   "lat": 34.99,
+   "lon": 126.38,
+   "type": "escale"
+  },
+  {
+   "nom": "Taipei",
+   "lat": 25.07,
+   "lon": 121.55,
+   "type": "escale"
+  },
+  {
+   "nom": "Basco",
+   "lat": 20.45,
+   "lon": 121.98,
+   "type": "passage"
+  },
+  {
+   "nom": "Clark",
+   "lat": 15.19,
+   "lon": 120.56,
+   "type": "escale"
+  },
+  {
+   "nom": "Puerto Princesa",
+   "lat": 9.74,
+   "lon": 118.76,
+   "type": "passage"
+  },
+  {
+   "nom": "Kota Kinabalu",
+   "lat": 5.94,
+   "lon": 116.05,
+   "type": "escale"
+  },
+  {
+   "nom": "Kuching",
+   "lat": 1.48,
+   "lon": 110.35,
+   "type": "passage"
+  },
+  {
+   "nom": "Ketapang",
+   "lat": -1.82,
+   "lon": 109.96,
+   "type": "escale"
+  },
+  {
+   "nom": "Jakarta",
+   "lat": -6.27,
+   "lon": 106.89,
+   "type": "escale"
+  },
+  {
+   "nom": "Belitung",
+   "lat": -2.75,
+   "lon": 107.75,
+   "type": "passage"
+  },
+  {
+   "nom": "Singapour (Seletar)",
+   "lat": 1.42,
+   "lon": 103.87,
+   "type": "escale"
+  },
+  {
+   "nom": "Kuala Lumpur",
+   "lat": 2.75,
+   "lon": 101.7,
+   "type": "passage"
+  },
+  {
+   "nom": "Medan",
+   "lat": 3.64,
+   "lon": 98.88,
+   "type": "passage"
+  },
+  {
+   "nom": "Banda Aceh",
+   "lat": 5.52,
+   "lon": 95.42,
+   "type": "escale"
+  },
+  {
+   "nom": "Colombo",
+   "lat": 6.82,
+   "lon": 79.89,
+   "type": "escale",
+   "variante": {
+    "si_portee_inf": 950,
+    "via": [
+     {
+      "nom": "Phuket",
+      "lat": 8.11,
+      "lon": 98.32,
+      "type": "passage"
+     },
+     {
+      "nom": "Yangon",
+      "lat": 16.91,
+      "lon": 96.13,
+      "type": "passage"
+     },
+     {
+      "nom": "Chittagong",
+      "lat": 22.25,
+      "lon": 91.81,
+      "type": "passage"
+     },
+     {
+      "nom": "Calcutta",
+      "lat": 22.65,
+      "lon": 88.45,
+      "type": "passage"
+     },
+     {
+      "nom": "Bhubaneswar",
+      "lat": 20.24,
+      "lon": 85.82,
+      "type": "passage"
+     },
+     {
+      "nom": "Visakhapatnam",
+      "lat": 17.72,
+      "lon": 83.22,
+      "type": "passage"
+     },
+     {
+      "nom": "Chennai",
+      "lat": 12.99,
+      "lon": 80.17,
+      "type": "passage"
+     }
+    ],
+    "raison": "Banda Aceh → Colombo (≈ 900 NM d'océan) hors de portée : contournement par le golfe du Bengale"
+   }
+  },
+  {
+   "nom": "Coimbatore",
+   "lat": 11.03,
+   "lon": 77.04,
+   "type": "escale"
+  },
+  {
+   "nom": "Mumbai",
+   "lat": 19.09,
+   "lon": 72.87,
+   "type": "escale"
+  },
+  {
+   "nom": "Al Ain",
+   "lat": 24.26,
+   "lon": 55.61,
+   "type": "escale",
+   "variante": {
+    "si_portee_inf": 1050,
+    "via": [
+     {
+      "nom": "Ahmedabad",
+      "lat": 23.07,
+      "lon": 72.63,
+      "type": "passage"
+     },
+     {
+      "nom": "Karachi",
+      "lat": 24.9,
+      "lon": 67.17,
+      "type": "passage"
+     },
+     {
+      "nom": "Gwadar",
+      "lat": 25.23,
+      "lon": 62.33,
+      "type": "passage"
+     },
+     {
+      "nom": "Mascate",
+      "lat": 23.59,
+      "lon": 58.28,
+      "type": "passage"
+     }
+    ],
+    "raison": "Mumbai → Al Ain (≈ 1 000 NM au-dessus de la mer d'Arabie) hors de portée : route côtière par le Pakistan et Oman"
+   }
+  },
+  {
+   "nom": "Riyad",
+   "lat": 24.96,
+   "lon": 46.7,
+   "type": "escale"
+  },
+  {
+   "nom": "Tabuk",
+   "lat": 28.37,
+   "lon": 36.62,
+   "type": "escale"
+  },
+  {
+   "nom": "Alexandrie",
+   "lat": 30.92,
+   "lon": 29.7,
+   "type": "escale"
+  },
+  {
+   "nom": "Héraklion",
+   "lat": 35.34,
+   "lon": 25.18,
+   "type": "escale"
+  },
+  {
+   "nom": "Sofia",
+   "lat": 42.7,
+   "lon": 23.41,
+   "type": "escale"
+  },
+  {
+   "nom": "Senica",
+   "lat": 48.66,
+   "lon": 17.33,
+   "type": "escale"
+  },
+  {
+   "nom": "Benešov",
+   "lat": 49.74,
+   "lon": 14.64,
+   "type": "escale"
+  },
+  {
+   "nom": "Francfort-Egelsbach",
+   "lat": 49.96,
+   "lon": 8.64,
+   "type": "escale"
+  }
+ ]
+}

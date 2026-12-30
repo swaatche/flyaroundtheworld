@@ -1,0 +1,740 @@
+{
+ "_commentaire": "Devises par pays et taux de jeu (euros pour 1 unité), fixes pendant la partie. Valeurs approximatives, à recalibrer au besoin.",
+ "devises": {
+  "EUR": {
+   "taux": 1,
+   "nom": "euro",
+   "symbole": "€"
+  },
+  "GBP": {
+   "taux": 1.17,
+   "nom": "livre sterling",
+   "symbole": "£"
+  },
+  "DKK": {
+   "taux": 0.134,
+   "nom": "couronne danoise",
+   "symbole": "kr"
+  },
+  "ISK": {
+   "taux": 0.0066,
+   "nom": "couronne islandaise",
+   "symbole": "kr"
+  },
+  "CAD": {
+   "taux": 0.67,
+   "nom": "dollar canadien",
+   "symbole": "$ CA"
+  },
+  "USD": {
+   "taux": 0.92,
+   "nom": "dollar américain",
+   "symbole": "$"
+  },
+  "BSD": {
+   "taux": 0.92,
+   "nom": "BSD",
+   "symbole": "BSD"
+  },
+  "CUP": {
+   "taux": 0.038,
+   "nom": "CUP",
+   "symbole": "CUP"
+  },
+  "MXN": {
+   "taux": 0.05,
+   "nom": "peso mexicain",
+   "symbole": "$ MX"
+  },
+  "BZD": {
+   "taux": 0.46,
+   "nom": "BZD",
+   "symbole": "BZD"
+  },
+  "GTQ": {
+   "taux": 0.12,
+   "nom": "GTQ",
+   "symbole": "GTQ"
+  },
+  "HNL": {
+   "taux": 0.037,
+   "nom": "HNL",
+   "symbole": "HNL"
+  },
+  "NIO": {
+   "taux": 0.025,
+   "nom": "NIO",
+   "symbole": "NIO"
+  },
+  "CRC": {
+   "taux": 0.0018,
+   "nom": "CRC",
+   "symbole": "CRC"
+  },
+  "COP": {
+   "taux": 0.00022,
+   "nom": "COP",
+   "symbole": "COP"
+  },
+  "RUB": {
+   "taux": 0.01,
+   "nom": "rouble",
+   "symbole": "₽"
+  },
+  "CNY": {
+   "taux": 0.127,
+   "nom": "yuan",
+   "symbole": "¥"
+  },
+  "KPW": {
+   "taux": 0.001,
+   "nom": "KPW",
+   "symbole": "KPW"
+  },
+  "KRW": {
+   "taux": 0.00068,
+   "nom": "won",
+   "symbole": "₩"
+  },
+  "JPY": {
+   "taux": 0.0061,
+   "nom": "yen",
+   "symbole": "¥"
+  },
+  "TWD": {
+   "taux": 0.028,
+   "nom": "TWD",
+   "symbole": "TWD"
+  },
+  "PHP": {
+   "taux": 0.016,
+   "nom": "PHP",
+   "symbole": "PHP"
+  },
+  "MYR": {
+   "taux": 0.2,
+   "nom": "MYR",
+   "symbole": "MYR"
+  },
+  "IDR": {
+   "taux": 5.7e-05,
+   "nom": "IDR",
+   "symbole": "IDR"
+  },
+  "SGD": {
+   "taux": 0.69,
+   "nom": "SGD",
+   "symbole": "SGD"
+  },
+  "THB": {
+   "taux": 0.026,
+   "nom": "baht",
+   "symbole": "฿"
+  },
+  "MMK": {
+   "taux": 0.00044,
+   "nom": "MMK",
+   "symbole": "MMK"
+  },
+  "INR": {
+   "taux": 0.011,
+   "nom": "roupie indienne",
+   "symbole": "₹"
+  },
+  "BDT": {
+   "taux": 0.0077,
+   "nom": "BDT",
+   "symbole": "BDT"
+  },
+  "OMR": {
+   "taux": 2.39,
+   "nom": "OMR",
+   "symbole": "OMR"
+  },
+  "AED": {
+   "taux": 0.25,
+   "nom": "AED",
+   "symbole": "AED"
+  },
+  "IRR": {
+   "taux": 2.2e-05,
+   "nom": "IRR",
+   "symbole": "IRR"
+  },
+  "QAR": {
+   "taux": 0.25,
+   "nom": "QAR",
+   "symbole": "QAR"
+  },
+  "BHD": {
+   "taux": 2.44,
+   "nom": "BHD",
+   "symbole": "BHD"
+  },
+  "SAR": {
+   "taux": 0.245,
+   "nom": "SAR",
+   "symbole": "SAR"
+  },
+  "JOD": {
+   "taux": 1.3,
+   "nom": "JOD",
+   "symbole": "JOD"
+  },
+  "ILS": {
+   "taux": 0.25,
+   "nom": "ILS",
+   "symbole": "ILS"
+  },
+  "EGP": {
+   "taux": 0.019,
+   "nom": "EGP",
+   "symbole": "EGP"
+  },
+  "MKD": {
+   "taux": 0.0163,
+   "nom": "MKD",
+   "symbole": "MKD"
+  },
+  "ALL": {
+   "taux": 0.0099,
+   "nom": "ALL",
+   "symbole": "ALL"
+  },
+  "RSD": {
+   "taux": 0.0085,
+   "nom": "RSD",
+   "symbole": "RSD"
+  },
+  "BAM": {
+   "taux": 0.51,
+   "nom": "BAM",
+   "symbole": "BAM"
+  },
+  "UAH": {
+   "taux": 0.022,
+   "nom": "UAH",
+   "symbole": "UAH"
+  },
+  "NOK": {
+   "taux": 0.085,
+   "nom": "couronne norvégienne",
+   "symbole": "kr"
+  },
+  "CHF": {
+   "taux": 1.05,
+   "nom": "franc suisse",
+   "symbole": "CHF"
+  },
+  "TRY": {
+   "taux": 0.027,
+   "nom": "livre turque",
+   "symbole": "₺"
+  },
+  "PKR": {
+   "taux": 0.0033,
+   "nom": "PKR",
+   "symbole": "PKR"
+  },
+  "XCD": {
+   "taux": 0.34,
+   "nom": "dollar des Caraïbes orientales",
+   "symbole": "$ EC"
+  },
+  "BBD": {
+   "taux": 0.46,
+   "nom": "BBD",
+   "symbole": "BBD"
+  },
+  "TTD": {
+   "taux": 0.136,
+   "nom": "TTD",
+   "symbole": "TTD"
+  },
+  "BMD": {
+   "taux": 0.92,
+   "nom": "BMD",
+   "symbole": "BMD"
+  },
+  "KYD": {
+   "taux": 1.1,
+   "nom": "KYD",
+   "symbole": "KYD"
+  },
+  "AWG": {
+   "taux": 0.51,
+   "nom": "AWG",
+   "symbole": "AWG"
+  },
+  "ANG": {
+   "taux": 0.51,
+   "nom": "ANG",
+   "symbole": "ANG"
+  },
+  "CZK": {
+   "taux": 0.04,
+   "nom": "CZK",
+   "symbole": "CZK"
+  },
+  "PLN": {
+   "taux": 0.23,
+   "nom": "złoty",
+   "symbole": "zł"
+  },
+  "HUF": {
+   "taux": 0.0025,
+   "nom": "HUF",
+   "symbole": "HUF"
+  },
+  "BGN": {
+   "taux": 0.51,
+   "nom": "BGN",
+   "symbole": "BGN"
+  },
+  "RON": {
+   "taux": 0.2,
+   "nom": "RON",
+   "symbole": "RON"
+  },
+  "SEK": {
+   "taux": 0.087,
+   "nom": "couronne suédoise",
+   "symbole": "kr"
+  },
+  "MDL": {
+   "taux": 0.052,
+   "nom": "MDL",
+   "symbole": "MDL"
+  },
+  "BYN": {
+   "taux": 0.28,
+   "nom": "BYN",
+   "symbole": "BYN"
+  },
+  "DOP": {
+   "taux": 0.015,
+   "nom": "DOP",
+   "symbole": "DOP"
+  },
+  "HTG": {
+   "taux": 0.007,
+   "nom": "HTG",
+   "symbole": "HTG"
+  },
+  "JMD": {
+   "taux": 0.0059,
+   "nom": "JMD",
+   "symbole": "JMD"
+  },
+  "VES": {
+   "taux": 0.025,
+   "nom": "VES",
+   "symbole": "VES"
+  },
+  "ARS": {
+   "taux": 0.001,
+   "nom": "ARS",
+   "symbole": "ARS"
+  },
+  "LKR": {
+   "taux": 0.0031,
+   "nom": "LKR",
+   "symbole": "LKR"
+  },
+  "MVR": {
+   "taux": 0.06,
+   "nom": "MVR",
+   "symbole": "MVR"
+  },
+  "KZT": {
+   "taux": 0.0019,
+   "nom": "KZT",
+   "symbole": "KZT"
+  },
+  "UZS": {
+   "taux": 7.3e-05,
+   "nom": "UZS",
+   "symbole": "UZS"
+  },
+  "KGS": {
+   "taux": 0.0105,
+   "nom": "KGS",
+   "symbole": "KGS"
+  },
+  "AZN": {
+   "taux": 0.54,
+   "nom": "AZN",
+   "symbole": "AZN"
+  },
+  "AMD": {
+   "taux": 0.0024,
+   "nom": "AMD",
+   "symbole": "AMD"
+  },
+  "LBP": {
+   "taux": 1e-05,
+   "nom": "LBP",
+   "symbole": "LBP"
+  },
+  "IQD": {
+   "taux": 0.0007,
+   "nom": "IQD",
+   "symbole": "IQD"
+  },
+  "LYD": {
+   "taux": 0.19,
+   "nom": "LYD",
+   "symbole": "LYD"
+  },
+  "KWD": {
+   "taux": 3.0,
+   "nom": "KWD",
+   "symbole": "KWD"
+  },
+  "AUD": {
+   "taux": 0.6,
+   "nom": "dollar australien",
+   "symbole": "$ AU"
+  },
+  "GEL": {
+   "taux": 0.34,
+   "nom": "GEL",
+   "symbole": "GEL"
+  },
+  "MAD": {
+   "taux": 0.092,
+   "nom": "dirham marocain",
+   "symbole": "DH"
+  },
+  "DZD": {
+   "taux": 0.0069,
+   "nom": "dinar algérien",
+   "symbole": "DA"
+  },
+  "TND": {
+   "taux": 0.29,
+   "nom": "dinar tunisien",
+   "symbole": "DT"
+  },
+  "MRU": {
+   "taux": 0.023,
+   "nom": "ouguiya",
+   "symbole": "UM"
+  },
+  "XOF": {
+   "taux": 0.00152,
+   "nom": "franc CFA (UEMOA)",
+   "symbole": "F CFA"
+  },
+  "XAF": {
+   "taux": 0.00152,
+   "nom": "franc CFA (CEMAC)",
+   "symbole": "F CFA"
+  },
+  "GMD": {
+   "taux": 0.013,
+   "nom": "dalasi",
+   "symbole": "D"
+  },
+  "GNF": {
+   "taux": 0.000107,
+   "nom": "franc guinéen",
+   "symbole": "FG"
+  },
+  "SLE": {
+   "taux": 0.04,
+   "nom": "leone",
+   "symbole": "Le"
+  },
+  "GHS": {
+   "taux": 0.06,
+   "nom": "cédi",
+   "symbole": "GH₵"
+  },
+  "NGN": {
+   "taux": 0.00058,
+   "nom": "naira",
+   "symbole": "₦"
+  },
+  "CDF": {
+   "taux": 0.00032,
+   "nom": "franc congolais",
+   "symbole": "FC"
+  },
+  "AOA": {
+   "taux": 0.001,
+   "nom": "kwanza",
+   "symbole": "Kz"
+  },
+  "NAD": {
+   "taux": 0.05,
+   "nom": "dollar namibien",
+   "symbole": "N$"
+  },
+  "BWP": {
+   "taux": 0.068,
+   "nom": "pula",
+   "symbole": "P"
+  },
+  "ZAR": {
+   "taux": 0.05,
+   "nom": "rand",
+   "symbole": "R"
+  },
+  "LSL": {
+   "taux": 0.05,
+   "nom": "loti",
+   "symbole": "L"
+  },
+  "MZN": {
+   "taux": 0.0145,
+   "nom": "metical",
+   "symbole": "MT"
+  },
+  "MWK": {
+   "taux": 0.00053,
+   "nom": "kwacha",
+   "symbole": "MK"
+  },
+  "TZS": {
+   "taux": 0.00035,
+   "nom": "shilling tanzanien",
+   "symbole": "TSh"
+  },
+  "KES": {
+   "taux": 0.0071,
+   "nom": "shilling kényan",
+   "symbole": "KSh"
+  },
+  "ETB": {
+   "taux": 0.0075,
+   "nom": "birr",
+   "symbole": "Br"
+  },
+  "SDG": {
+   "taux": 0.0015,
+   "nom": "livre soudanaise",
+   "symbole": "LS"
+  },
+  "BRL": {
+   "taux": 0.16,
+   "nom": "réal",
+   "symbole": "R$"
+  },
+  "UYU": {
+   "taux": 0.022,
+   "nom": "peso uruguayen",
+   "symbole": "$U"
+  },
+  "CLP": {
+   "taux": 0.00095,
+   "nom": "peso chilien",
+   "symbole": "CLP"
+  },
+  "PEN": {
+   "taux": 0.25,
+   "nom": "sol",
+   "symbole": "S/"
+  },
+  "HKD": {
+   "taux": 0.118,
+   "nom": "dollar de Hong Kong",
+   "symbole": "HK$"
+  },
+  "MOP": {
+   "taux": 0.115,
+   "nom": "pataca",
+   "symbole": "MOP"
+  },
+  "VND": {
+   "taux": 3.6e-05,
+   "nom": "dông",
+   "symbole": "₫"
+  },
+  "KHR": {
+   "taux": 0.00023,
+   "nom": "riel",
+   "symbole": "៛"
+  },
+  "LAK": {
+   "taux": 4.2e-05,
+   "nom": "kip",
+   "symbole": "₭"
+  },
+  "MNT": {
+   "taux": 0.00027,
+   "nom": "tugrik",
+   "symbole": "₮"
+  },
+  "NPR": {
+   "taux": 0.0068,
+   "nom": "roupie népalaise",
+   "symbole": "Rs"
+  }
+ },
+ "pays": {
+  "BE": "EUR",
+  "GB": "GBP",
+  "FO": "DKK",
+  "IS": "ISK",
+  "GL": "DKK",
+  "CA": "CAD",
+  "US": "USD",
+  "FR": "EUR",
+  "NL": "EUR",
+  "BS": "BSD",
+  "CU": "CUP",
+  "MX": "MXN",
+  "BZ": "BZD",
+  "GT": "GTQ",
+  "SV": "USD",
+  "HN": "HNL",
+  "NI": "NIO",
+  "CR": "CRC",
+  "PA": "USD",
+  "CO": "COP",
+  "RU": "RUB",
+  "CN": "CNY",
+  "KP": "KPW",
+  "KR": "KRW",
+  "JP": "JPY",
+  "TW": "TWD",
+  "PH": "PHP",
+  "MY": "MYR",
+  "ID": "IDR",
+  "SG": "SGD",
+  "TH": "THB",
+  "MM": "MMK",
+  "IN": "INR",
+  "BD": "BDT",
+  "OM": "OMR",
+  "AE": "AED",
+  "IR": "IRR",
+  "QA": "QAR",
+  "BH": "BHD",
+  "SA": "SAR",
+  "JO": "JOD",
+  "IL": "ILS",
+  "EG": "EGP",
+  "GR": "EUR",
+  "MK": "MKD",
+  "AL": "ALL",
+  "RS": "RSD",
+  "HR": "EUR",
+  "BA": "BAM",
+  "SI": "EUR",
+  "AT": "EUR",
+  "IT": "EUR",
+  "DE": "EUR",
+  "LU": "EUR",
+  "UA": "UAH",
+  "DK": "DKK",
+  "NO": "NOK",
+  "IE": "EUR",
+  "CH": "CHF",
+  "ES": "EUR",
+  "PT": "EUR",
+  "TR": "TRY",
+  "PK": "PKR",
+  "AG": "XCD",
+  "BB": "BBD",
+  "DM": "XCD",
+  "GP": "EUR",
+  "MQ": "EUR",
+  "BL": "EUR",
+  "MF": "EUR",
+  "GD": "XCD",
+  "VI": "USD",
+  "PR": "USD",
+  "KN": "XCD",
+  "LC": "XCD",
+  "AI": "XCD",
+  "MS": "XCD",
+  "TT": "TTD",
+  "VG": "USD",
+  "VC": "XCD",
+  "BM": "BMD",
+  "TC": "USD",
+  "KY": "KYD",
+  "AW": "AWG",
+  "CW": "ANG",
+  "BQ": "USD",
+  "SX": "ANG",
+  "CZ": "CZK",
+  "PL": "PLN",
+  "HU": "HUF",
+  "SK": "EUR",
+  "BG": "BGN",
+  "RO": "RON",
+  "SE": "SEK",
+  "CY": "EUR",
+  "MD": "MDL",
+  "XK": "EUR",
+  "BY": "BYN",
+  "DO": "DOP",
+  "HT": "HTG",
+  "JM": "JMD",
+  "EC": "USD",
+  "VE": "VES",
+  "AR": "ARS",
+  "LK": "LKR",
+  "MV": "MVR",
+  "KZ": "KZT",
+  "UZ": "UZS",
+  "KG": "KGS",
+  "AZ": "AZN",
+  "AM": "AMD",
+  "LB": "LBP",
+  "IQ": "IQD",
+  "LY": "LYD",
+  "KW": "KWD",
+  "AU": "AUD",
+  "LT": "EUR",
+  "LV": "EUR",
+  "EE": "EUR",
+  "FI": "EUR",
+  "GE": "GEL",
+  "MA": "MAD",
+  "DZ": "DZD",
+  "TN": "TND",
+  "MR": "MRU",
+  "SN": "XOF",
+  "GM": "GMD",
+  "GW": "XOF",
+  "GN": "GNF",
+  "SL": "SLE",
+  "CI": "XOF",
+  "GH": "GHS",
+  "TG": "XOF",
+  "BJ": "XOF",
+  "NG": "NGN",
+  "CM": "XAF",
+  "GQ": "XAF",
+  "GA": "XAF",
+  "CG": "XAF",
+  "CD": "CDF",
+  "AO": "AOA",
+  "NA": "NAD",
+  "BW": "BWP",
+  "ZA": "ZAR",
+  "LS": "LSL",
+  "ZW": "USD",
+  "MZ": "MZN",
+  "MW": "MWK",
+  "TZ": "TZS",
+  "KE": "KES",
+  "ET": "ETB",
+  "SD": "SDG",
+  "BR": "BRL",
+  "UY": "UYU",
+  "CL": "CLP",
+  "PE": "PEN",
+  "HK": "HKD",
+  "MO": "MOP",
+  "VN": "VND",
+  "KH": "KHR",
+  "LA": "LAK",
+  "MN": "MNT",
+  "NP": "NPR"
+ }
+}

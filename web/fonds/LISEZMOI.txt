@@ -1,0 +1,15 @@
+Photos de fond du panneau de droite (v0.8)
+==========================================
+
+Un fichier par état du panneau : sol, rituel (préparation du vol), vol, fin (campagne terminée).
+Pour remplacer une photo : déposer ici sol.jpg, rituel.jpg, vol.jpg ou fin.jpg (ou .png / .webp).
+
+Sans fichier, l'appli télécharge une photo d'exemple au premier affichage (Wikimedia Commons)
+et la garde ici. Hors ligne, le panneau reste uni.
+
+Photos d'exemple (Wikimedia Commons — vérifier la licence de chaque fichier avant une publication) :
+- sol    : File:Civil_Air_Patrol_Cessna_172_on_flight_line.jpg
+- rituel : File:CAP_Pilot_Checks_Oil.JPG
+- vol    : File:Instrument_Panel_of_a_Cessna_in_Tasmania,_jjron,_9.4.2005.jpg (jjron, GFDL 1.2)
+- fin    : File:Cessna_182P.jpg (Fir0002)
+Pages : https://commons.wikimedia.org/wiki/File:<nom du fichier>

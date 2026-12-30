@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fly Around the World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Grand+Hotel&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/web/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/web/style.css">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem("atw-theme") || "nuit"; } catch (e) { document.documentElement.dataset.theme = "nuit"; }</script>
+</head>
+<body>
+<header id="barre">
+  <button class="marque" id="marque" title="À propos"><span class="marque-nom">FLY AROUND THE WORLD</span><span class="marque-version" id="v-version"></span></button>
+  <div class="jauge"><span class="lbl">Jour</span><span class="val" id="v-jour">—</span></div>
+  <button class="jauge jauge-lien" id="j-horloge"><span class="lbl">Heure locale</span><span class="val" id="v-horloge">—</span></button>
+  <button class="jauge jauge-lien" data-onglet-barre="pilote" title="Fatigue du pilote · clic : onglet Pilote"><span class="lbl">Fatigue</span><span class="val" id="v-fatigue">—</span></button>
+  <button class="jauge jauge-lien" data-onglet-barre="calendrier" title="Avance ou retard sur le planning · clic : onglet Calendrier"><span class="lbl">Planning</span><span class="val" id="v-planning">—</span></button>
+  <button class="jauge jauge-lien" data-onglet-barre="bureau" title="Trésorerie · clic : onglet Bureau"><span class="lbl">Trésorerie</span><span class="val" id="v-treso">—</span></button>
+  <button class="jauge jauge-lien" id="j-liquide" data-onglet-barre="bureau" data-sec-seul="liquide"><span class="lbl" id="l-liquide">Liquide</span><span class="val" id="v-liquide">—</span></button>
+  <button class="jauge jauge-lien" id="j-permis" data-onglet-barre="bureau" data-sec-seul="permis"><span class="lbl" id="l-permis">Permis</span><span class="val" id="v-permis">—</span></button>
+  <div class="jauge"><span class="lbl">Notoriété</span><span class="val" id="v-noto">—</span></div>
+  <button class="jauge jauge-lien" data-onglet-barre="reseau" title="Abonnés Altigram · clic : ouvrir Altigram"><span class="lbl">Followers</span><span class="val" id="v-followers">—</span></button>
+  <button class="jauge jauge-lien" data-onglet-barre="sponsors" title="Sérieux aux yeux des sponsors · clic : onglet Sponsors"><span class="lbl">Sérieux</span><span class="val" id="v-serieux">—</span></button>
+  <div class="sim" id="sim-etat"><i></i><span>Simulateur…</span></div>
+  <button id="btn-theme" class="btn-theme" title="Mode jour / nuit"><span class="th-nuit">☾</span><span class="th-jour">☀</span></button>
+  <button id="btn-quitter" class="btn-quitter" title="Sauvegarder la partie et fermer l'appli"><svg viewBox="0 0 24 24"><path d="M12 3v9"/><path d="M6.3 6.3a8 8 0 1 0 11.4 0"/></svg>Quitter</button>
+</header>
+
+<main>
+  <nav id="rail" aria-label="Sections"><div id="onglets"></div>
+    <button id="b-carte-rail" class="rail-carte" title="Afficher ou réduire la carte"><i><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></i><span>Carte</span></button></nav>
+  <section id="scene">
+    <button id="carte-agrandir" class="carte-voile" title="Agrandir la carte"><span>⤢ Agrandir la carte</span></button>
+    <button id="carte-masquer" class="carte-fermer" title="Masquer la carte">×</button>
+    <div id="carte-poignee" class="carte-poignee" title="Glisser pour redimensionner la carte"></div>
+    <div id="carte"></div>
+    <div id="vue-carte" hidden><button data-vue="globale">Vue globale</button><button data-vue="etape">Vue étape</button><button id="b-derout" class="b-derout">Déroutements</button><button id="b-legende">Légende</button><button id="b-reduire" title="Réduire la carte : la zone de travail prend toute la largeur">⤡ Réduire</button></div>
+    <div id="legende-carte" hidden></div>
+    <div id="aide-carte" hidden></div>
+    <div id="calendrier" hidden></div>
+  </section>
+  <div id="separateur" title="Glisser pour redimensionner"></div>
+  <aside id="panneau">
+    <div id="phase"></div>
+    <div id="contenu"></div>
+    <details id="dev" hidden>
+      <summary>Simulateur bouchon</summary>
+      <div class="dev-ligne">
+        <button data-mock="moteur_on">Moteur ON</button>
+        <button data-mock="moteur_off">Moteur OFF</button>
+        <button data-mock="slew">Slew</button>
+        <button data-mock="capture">Capture photo</button>
+        <button data-mock="meteo">Météo ±</button>
+        <button data-mock="toucher_dur">Toucher dur</button>
+        <button data-mock="panne">Panne</button>
+        <button data-mock="maladie">Maladie</button>
+        <button data-mock="followers" data-v="400">+400 followers</button>
+        <button data-mock="chargement_conforme">Chargement conforme</button>
+        <button data-mock="chargement_conforme" data-v="30">Surcharge +30 kg</button>
+        <button data-mock="chargement" data-v="0">Vider la soute</button>
+        <button data-mock="crash" class="danger">Crash</button>
+      </div>
+      <div class="dev-ligne"><select id="dev-dest"></select><button id="dev-voler">Voler vers</button></div>
+      <div class="dev-ligne"><span>Accélération</span>
+        <button data-taux="1">×1</button><button data-taux="16">×16</button><button data-taux="300">×300</button></div>
+      <div class="dev-ligne"><input id="dev-titre" placeholder="Titre de l'avion chargé"><button id="dev-titre-ok">Charger</button></div>
+    </details>
+  </aside>
+</main>
+<div id="modale" hidden><div class="modale-boite" id="modale-boite"></div></div>
+<div id="toast" hidden></div>
+<div id="demarrage" aria-hidden="true"></div>
+<div id="chargement"><div class="charg-boite"><div class="charg-logo">FLY AROUND THE WORLD</div><div class="charg-anneau"></div><div class="charg-msg" id="charg-msg">Chargement de l'appli…</div><div class="charg-detail" id="charg-detail">Aérodromes, route et campagne</div></div></div>
+
+<script src="/web/vendor/leaflet/leaflet.js"></script>
+<!-- scripts classiques, chargés dans cet ordre (portée globale partagée) -->
+<script src="/web/js/base.js"></script>
+<script src="/web/js/carte.js"></script>
+<script src="/web/js/calques.js"></script>
+<script src="/web/js/terrains.js"></script>
+<script src="/web/js/phase.js"></script>
+<script src="/web/js/panneau.js"></script>
+<script src="/web/js/onglets.js"></script>
+<script src="/web/js/v10-sponsors.js"></script>
+<script src="/web/js/hotels.js"></script>
+<script src="/web/js/v10-pages.js"></script>
+<script src="/web/js/altigram.js"></script>
+<script src="/web/js/passeport.js"></script>
+<script src="/web/js/lancement.js"></script>
+<script src="/web/js/rendu.js"></script>
+<script src="/web/js/disposition.js"></script>
+<script src="/web/js/main.js"></script>
+</body>
+</html>

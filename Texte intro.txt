@@ -1,0 +1,21 @@
+Fly Around the World : le tour du monde en solitaire, version carrière
+
+Fly Around the World est une application compagnon pour Microsoft Flight Simulator 2024. Elle transforme un tour du monde en solitaire en véritable aventure de gestion. L’itinéraire s’inspire de celui de Zara Rutherford, qui a bouclé son tour du monde en ULM en 2021-2022, à 19 ans. Étape après étape, il faut rejoindre chaque escale imposée, dans les temps et sans y laisser l’avion, la santé ou le budget.
+
+L’application tourne à côté du simulateur, dans le navigateur, et lit le vol en direct via SimConnect.
+
+Au programme
+
+Des itinéraires à choisir : entre deux étapes fixes, plusieurs routes (prudente, équilibrée, audacieuse), chacune avec ses risques et un objectif à remplir.
+La météo réelle : METAR et TAF, décisions no-go, vols IFR seulement vers une piste équipée.
+Un avion qui s’use : usure par système, pannes, inspections, carburant parfois introuvable sur les petits terrains.
+Un pilote à ménager : fatigue, alimentation, maladie, nuits à l’hôtel ou dans l’avion.
+Des finances à tenir : sponsor principal, partenaires techniques avec leurs exigences, permis de survol et douanes.
+Altigram, un réseau social intégré : publier les captures du vol, gagner des followers et l’attention de personnalités qui proposent des défis.
+Une vraie partie : sauvegarde unique, calendrier, rapports d’étape. Les erreurs ont des conséquences, et le pilote peut ne pas arriver au bout.
+
+Installation
+
+Dézipper le dossier où vous voulez, lancer FlyAroundTheWorld.exe, puis démarrer MSFS 2024. L’interface s’ouvre dans le navigateur.
+
+Projet indépendant, sans lien avec Zara Rutherford ni FlyZolo.

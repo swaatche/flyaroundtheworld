@@ -1,0 +1,547 @@
+{
+ "_commentaire": "Marques régionales (fictives), opportunistes : elles s'abonnent quand le pilote se pose dans leur région d'influence (region : pays et/ou bornes lat/lon, testée sur l'aérodrome d'arrivée de chaque leg) et que le segment en cours traverse la zone d'une demande (brief). zone : pays (codes ISO) et/ou bornes lat/lon. conditions : en_vol, au_sol, lumiere (liste), agl_max (ft), temp_max (°C), terrain_sommaire, meteo_dramatique. Le brief est validé si la légende contient le hashtag et que la photo remplit zone + conditions. cachet_crs : paiement à la validation, en fraction de CRS, × générosité de la difficulté × (notoriete_cachet.base + notoriété × par_point), + bonus_recommandation si la star presentee_par suit le pilote avec une affinité ≥ 20. famille : secteur, en conflit avec un sponsor principal du même secteur (exclusivité). echeance_j : jours pour publier. texte_premier : message du premier contact (la marque se présente et propose la collaboration). Images : web/stars/<id>/profil.jpg, 01.jpg… partage_portee : likes du repartage = partage_portee × √audience × attrait (plafonné à 1,5) ; partage_conversion : part de ces likes qui s'abonnent. Une publication avec le hashtag d'une marque est un partenariat rémunéré : même malus d'attrait et même saturation qu'une publication sponsorisée, sans compter pour la clause du sponsor.",
+ "approche_etapes": 0,
+ "seuil_followers": 0,
+ "partage_portee": 0.6,
+ "partage_conversion": 0.1,
+ "marques": [
+  {
+   "id": "valcourt",
+   "nom": "Valcourt Genève",
+   "pseudo": "valcourt.geneve",
+   "secteur": "Haute horlogerie",
+   "origine": "Genève, Suisse",
+   "bio": "Haute horlogerie depuis 1868. Le temps de chaque fuseau ⌚🌍\n#ValcourtGMT",
+   "couleur": "#8c7a52",
+   "audience": 327066,
+   "hashtag": "#ValcourtGMT",
+   "briefs": [
+    {
+     "id": "egee",
+     "titre": "L'Égée à l'heure dorée",
+     "zone": {
+      "pays": [
+       "GR"
+      ]
+     },
+     "conditions": {
+      "en_vol": true,
+      "lumiere": [
+       "heure dorée",
+       "aube / crépuscule"
+      ]
+     },
+     "texte": "Bonjour. Votre tour du monde arrive en Europe : une photo en vol au-dessus de la Grèce ou de ses îles, à l'heure dorée, avec #ValcourtGMT en légende ?",
+     "texte_premier": "Bonjour, ici Valcourt, maison horlogère genevoise depuis 1868. Votre tour du monde arrive en Europe et nous le suivons avec beaucoup d'enthousiasme : un pilote qui traverse les fuseaux horaires les uns après les autres, c'est exactement l'esprit de notre collection GMT ! Nous serions ravis de collaborer. Pour commencer, l'Égée à l'heure dorée : une photo en vol au-dessus de la Grèce ou de ses îles, avec #ValcourtGMT en légende ?",
+     "echeance_j": 8,
+     "cachet_crs": 0.28
+    },
+    {
+     "id": "danube",
+     "titre": "Un fuseau de plus",
+     "zone": {
+      "pays": [
+       "MK",
+       "BG",
+       "RS",
+       "HU",
+       "RO",
+       "HR",
+       "AT",
+       "SK",
+       "CZ",
+       "DE"
+      ]
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Magnifique. Une autre idée : une photo en vol au-dessus des Balkans ou de l'Europe centrale, avec #ValcourtGMT. Un fuseau de plus au compteur.",
+     "texte_premier": "Bonjour, ici Valcourt, maison horlogère genevoise depuis 1868. Un pilote qui traverse les fuseaux horaires les uns après les autres, c'est exactement l'esprit de notre collection GMT, et nous serions ravis de collaborer ! Une idée : une photo en vol au-dessus des Balkans ou de l'Europe centrale, avec #ValcourtGMT. Un fuseau de plus au compteur.",
+     "echeance_j": 10,
+     "cachet_crs": 0.32
+    }
+   ],
+   "region": {
+    "pays": [
+     "GR",
+     "MK",
+     "AL",
+     "BG",
+     "RS",
+     "HU",
+     "RO",
+     "HR",
+     "AT",
+     "SK",
+     "CZ",
+     "DE",
+     "CH"
+    ]
+   },
+   "famille": "horlogerie"
+  },
+  {
+   "id": "nordvind",
+   "nom": "Nordvind Outdoor",
+   "pseudo": "nordvind.outdoor",
+   "secteur": "Vêtements de randonnée et d'expédition",
+   "origine": "Bergen, Norvège",
+   "bio": "Randonnée et expédition dans le Grand Nord depuis 1974 🥾❄️\nPartagez vos aventures avec #NordvindNorth",
+   "couleur": "#3d7ea6",
+   "audience": 428159,
+   "hashtag": "#NordvindNorth",
+   "briefs": [
+    {
+     "id": "fjords",
+     "titre": "Glaces et fjords vus du ciel",
+     "zone": {
+      "pays": [
+       "FO",
+       "IS",
+       "GL"
+      ]
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Bonjour ! On suit votre traversée du Grand Nord. On aimerait une photo en vol au-dessus des Féroé, de l'Islande ou du Groenland, avec #NordvindNorth en légende.",
+     "echeance_j": 10,
+     "texte_premier": "Hei ! Ici Nordvind, à Bergen : on équipe randonneurs et expéditions du Grand Nord depuis 1974. Votre traversée nous a tapé dans l'œil et on adorerait faire équipe avec vous ! Première idée : une photo en vol au-dessus des Féroé, de l'Islande ou du Groenland, avec #NordvindNorth en légende.",
+     "cachet_crs": 0.2
+    },
+    {
+     "id": "froid",
+     "titre": "Escale dans le froid",
+     "zone": {
+      "pays": [
+       "GL",
+       "CA",
+       "US",
+       "IS"
+      ],
+      "lat_min": 50
+     },
+     "conditions": {
+      "au_sol": true,
+      "temp_max": 5
+     },
+     "texte": "Superbe ! Deuxième demande : une photo au sol lors d'une escale vraiment froide (5 °C ou moins), au Groenland ou au Canada, toujours avec #NordvindNorth.",
+     "echeance_j": 12,
+     "texte_premier": "Hei ! Ici Nordvind, à Bergen : on équipe randonneurs et expéditions du Grand Nord depuis 1974. On suit votre aventure avec passion et on adorerait faire équipe avec vous ! Une idée : une photo au sol lors d'une escale vraiment froide (5 °C ou moins), au Groenland ou au Canada, avec #NordvindNorth.",
+     "cachet_crs": 0.18
+    }
+   ],
+   "region": {
+    "pays": [
+     "IS",
+     "FO",
+     "GL"
+    ]
+   },
+   "famille": "outdoor"
+  },
+  {
+   "id": "sierraroja",
+   "nom": "Sierra Roja Café",
+   "pseudo": "sierraroja.cafe",
+   "secteur": "Café d'altitude",
+   "origine": "Antigua, Guatemala",
+   "bio": "Café cultivé à l'ombre des volcans ☕🌋\n#SierraRojaRoute",
+   "couleur": "#b5473a",
+   "audience": 189859,
+   "hashtag": "#SierraRojaRoute",
+   "briefs": [
+    {
+     "id": "volcans",
+     "titre": "Volcans au lever du jour",
+     "zone": {
+      "pays": [
+       "GT",
+       "MX",
+       "SV",
+       "NI",
+       "CR"
+      ]
+     },
+     "conditions": {
+      "en_vol": true,
+      "lumiere": [
+       "aube / crépuscule",
+       "heure dorée"
+      ]
+     },
+     "texte": "¡Hola! Nos caféiers poussent sur les pentes des volcans. Une photo en vol à l'aube ou à l'heure dorée au-dessus du Guatemala, du Mexique ou du Costa Rica, avec #SierraRojaRoute ?",
+     "echeance_j": 10,
+     "texte_premier": "¡Hola! Ici Sierra Roja, une petite maison de café d'Antigua, au Guatemala : nos caféiers poussent à l'ombre des volcans. On suit votre tour depuis des semaines et on rêve d'une collab avec vous ! Pour commencer : une photo en vol à l'aube ou à l'heure dorée au-dessus du Guatemala, du Mexique ou du Costa Rica, avec #SierraRojaRoute ?",
+     "cachet_crs": 0.18
+    },
+    {
+     "id": "piste",
+     "titre": "Pause café sur piste sommaire",
+     "zone": {
+      "pays": [
+       "GT",
+       "MX",
+       "SV",
+       "HN",
+       "NI",
+       "CR",
+       "PA",
+       "CO"
+      ]
+     },
+     "conditions": {
+      "au_sol": true,
+      "terrain_sommaire": true
+     },
+     "texte": "Gracias ! Dernière idée : l'avion posé sur une piste en terre ou en herbe en Amérique centrale, comme chez nos producteurs. #SierraRojaRoute en légende.",
+     "echeance_j": 10,
+     "texte_premier": "¡Hola! Ici Sierra Roja, une petite maison de café d'Antigua, au Guatemala : nos caféiers poussent à l'ombre des volcans. On suit votre tour depuis des semaines et on rêve d'une collab avec vous ! Une idée : l'avion posé sur une piste en terre ou en herbe en Amérique centrale, comme chez nos producteurs, avec #SierraRojaRoute.",
+     "cachet_crs": 0.16
+    }
+   ],
+   "region": {
+    "pays": [
+     "PA",
+     "CR",
+     "NI",
+     "HN",
+     "SV",
+     "GT",
+     "MX",
+     "BZ"
+    ]
+   },
+   "famille": "cafe"
+  },
+  {
+   "id": "tidebreak",
+   "nom": "Tidebreak Sports",
+   "pseudo": "tidebreak.sports",
+   "secteur": "Sport outdoor et surf",
+   "origine": "Santa Cruz, États-Unis",
+   "bio": "Surf, trail, paddle : sortez dehors 🏄‍♂️🏔️\n#TidebreakSkies",
+   "couleur": "#2f8f83",
+   "audience": 761737,
+   "hashtag": "#TidebreakSkies",
+   "briefs": [
+    {
+     "id": "cote",
+     "titre": "Spots de surf de la côte Pacifique",
+     "zone": {
+      "pays": [
+       "US"
+      ],
+      "lon_max": -117,
+      "lat_max": 42
+     },
+     "conditions": {
+      "en_vol": true,
+      "agl_max": 3000
+     },
+     "texte": "Yo ! On vous suit depuis Santa Cruz. Une photo en vol à basse hauteur (moins de 3 000 ft) le long de la côte californienne, avec #TidebreakSkies ?",
+     "echeance_j": 10,
+     "texte_premier": "Yo ! Ici Tidebreak, la marque de surf et d'outdoor de Santa Cruz. Toute l'équipe suit votre tour du monde et franchement, on est fans : une collab avec vous, ce serait énorme ! Pour lancer ça : une photo en vol à basse hauteur (moins de 3 000 ft) le long de la côte californienne, avec #TidebreakSkies ?",
+     "cachet_crs": 0.2
+    },
+    {
+     "id": "alaska",
+     "titre": "Alaska sauvage",
+     "zone": {
+      "pays": [
+       "US",
+       "CA"
+      ],
+      "lat_min": 54,
+      "lon_max": -130
+     },
+     "conditions": {},
+     "texte": "Stoked ! Prochain terrain de jeu : l'Alaska. N'importe quelle photo là-haut, en vol ou au sol, avec #TidebreakSkies.",
+     "echeance_j": 12,
+     "texte_premier": "Yo ! Ici Tidebreak, la marque de surf et d'outdoor de Santa Cruz. Toute l'équipe suit votre tour du monde et franchement, on est fans : une collab avec vous, ce serait énorme ! Notre terrain de jeu préféré : l'Alaska. N'importe quelle photo là-haut, en vol ou au sol, avec #TidebreakSkies.",
+     "cachet_crs": 0.18
+    }
+   ],
+   "region": {
+    "pays": [
+     "US",
+     "CA"
+    ],
+    "boites": [
+     [
+      30,
+      42.5,
+      -125,
+      -114
+     ],
+     [
+      54,
+      72,
+      -170,
+      -129
+     ]
+    ]
+   },
+   "famille": "outdoor",
+   "presentee_par": "tomas"
+  },
+  {
+   "id": "taigamiel",
+   "nom": "Taïga Miel",
+   "pseudo": "taiga.miel",
+   "secteur": "Miel et infusions de la taïga",
+   "origine": "Khabarovsk, Russie",
+   "bio": "Miel sauvage et infusions de la taïga de l'Extrême-Orient 🍯🌲\n#TaigaMiel",
+   "couleur": "#b07a2a",
+   "audience": 46399,
+   "hashtag": "#TaigaMiel",
+   "region": {
+    "pays": [
+     "RU"
+    ]
+   },
+   "famille": "alimentation",
+   "briefs": [
+    {
+     "id": "okhotsk",
+     "titre": "La mer d'Okhotsk vue du ciel",
+     "zone": {
+      "pays": [
+       "RU"
+      ],
+      "boites": [
+       [
+        55,
+        67,
+        140,
+        180
+       ]
+      ]
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Une photo en vol au-dessus des côtes de la mer d'Okhotsk ou de la Kolyma, avec #TaigaMiel en légende ?",
+     "texte_premier": "Zdravstvuyte ! Ici Taïga Miel, une petite miellerie de Khabarovsk : nos abeilles butinent les tilleuls sauvages de la taïga d'Extrême-Orient. Votre tour du monde arrive dans notre Extrême-Orient et nous enthousiasme, et nous serions très heureux de collaborer avec vous ! Pour commencer : une photo en vol au-dessus des côtes de la mer d'Okhotsk ou de la Kolyma, avec #TaigaMiel en légende ?",
+     "cachet_crs": 0.18,
+     "echeance_j": 10
+    },
+    {
+     "id": "taiga",
+     "titre": "Escale dans la taïga",
+     "zone": {
+      "pays": [
+       "RU"
+      ],
+      "boites": [
+       [
+        42,
+        56,
+        126,
+        142
+       ]
+      ]
+     },
+     "conditions": {
+      "au_sol": true
+     },
+     "texte": "Spasibo ! Notre taïga commence là où vous allez vous poser : une photo au sol lors d'une escale dans la région de l'Amour ou du Primorié, avec #TaigaMiel.",
+     "texte_premier": "Zdravstvuyte ! Ici Taïga Miel, une petite miellerie de Khabarovsk : nos abeilles butinent les tilleuls sauvages de la taïga d'Extrême-Orient. Votre tour du monde nous enthousiasme et nous serions très heureux de collaborer avec vous ! Une idée : une photo au sol lors d'une escale dans la région de l'Amour ou du Primorié, avec #TaigaMiel.",
+     "cachet_crs": 0.16,
+     "echeance_j": 10
+    }
+   ]
+  },
+  {
+   "id": "sakura",
+   "nom": "Sakura Optics",
+   "pseudo": "sakura.optics",
+   "secteur": "Objectifs photo",
+   "origine": "Osaka, Japon",
+   "bio": "Optiques de précision depuis 1951 📷\n#SakuraOptics",
+   "couleur": "#d9789a",
+   "audience": 546620,
+   "hashtag": "#SakuraOptics",
+   "briefs": [
+    {
+     "id": "doree",
+     "titre": "Heure dorée en Asie de l'Est",
+     "zone": {
+      "pays": [
+       "KR",
+       "TW",
+       "JP"
+      ]
+     },
+     "conditions": {
+      "lumiere": [
+       "heure dorée",
+       "aube / crépuscule"
+      ]
+     },
+     "texte": "Konnichiwa ! Nos objectifs aiment la lumière rasante. Une photo à l'heure dorée en Corée ou à Taïwan, avec #SakuraOptics en légende ?",
+     "echeance_j": 10,
+     "texte_premier": "Konnichiwa ! Ici Sakura Optics, fabricant d'objectifs photo à Osaka depuis 1951. Vos images de voyage nous ont beaucoup impressionnés et nous serions honorés de collaborer avec vous ! Nos objectifs aiment la lumière rasante : une photo à l'heure dorée en Corée ou à Taïwan, avec #SakuraOptics en légende ?",
+     "cachet_crs": 0.22
+    },
+    {
+     "id": "archipel",
+     "titre": "L'archipel des Philippines",
+     "zone": {
+      "pays": [
+       "PH"
+      ]
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Arigatō ! Une dernière : les îles des Philippines vues du ciel, avec #SakuraOptics.",
+     "echeance_j": 10,
+     "texte_premier": "Konnichiwa ! Ici Sakura Optics, fabricant d'objectifs photo à Osaka depuis 1951. Vos images de voyage nous ont beaucoup impressionnés et nous serions honorés de collaborer avec vous ! Une idée : les îles des Philippines vues du ciel, avec #SakuraOptics.",
+     "cachet_crs": 0.18
+    }
+   ],
+   "region": {
+    "pays": [
+     "KR",
+     "JP",
+     "TW"
+    ]
+   },
+   "famille": "optique",
+   "presentee_par": "kenji"
+  },
+  {
+   "id": "dunessafran",
+   "nom": "Dunes & Safran",
+   "pseudo": "dunes.et.safran",
+   "secteur": "Épices et thés",
+   "origine": "Mascate, Oman",
+   "bio": "Épices de la route de l'encens 🌶️🐪\n#DunesEtSafran",
+   "couleur": "#c98a2e",
+   "audience": 215878,
+   "hashtag": "#DunesEtSafran",
+   "briefs": [
+    {
+     "id": "escale_inde",
+     "titre": "Escale épicée en Inde",
+     "zone": {
+      "pays": [
+       "IN",
+       "LK"
+      ]
+     },
+     "conditions": {
+      "au_sol": true
+     },
+     "texte": "Namaste ! Nos épices viennent en partie d'Inde. Une photo de votre escale au sol en Inde ou au Sri Lanka, avec #DunesEtSafran ?",
+     "echeance_j": 10,
+     "texte_premier": "Namaste ! Ici Dunes & Safran, maison d'épices et de thés de Mascate, sur l'ancienne route de l'encens. Votre aventure nous fait rêver et nous serions ravis de voyager à vos côtés ! Une partie de nos épices vient d'Inde : une photo de votre escale au sol en Inde ou au Sri Lanka, avec #DunesEtSafran ?",
+     "cachet_crs": 0.16
+    },
+    {
+     "id": "dunes",
+     "titre": "Le désert vu d'en haut",
+     "zone": {
+      "pays": [
+       "OM",
+       "AE",
+       "SA",
+       "EG",
+       "JO"
+      ]
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Shukran ! Et maintenant le désert : une photo en vol au-dessus de l'Arabie, d'Oman ou de l'Égypte, avec #DunesEtSafran.",
+     "echeance_j": 10,
+     "texte_premier": "Salam ! Ici Dunes & Safran, maison d'épices et de thés de Mascate, sur l'ancienne route de l'encens. Votre aventure nous fait rêver et nous serions ravis de voyager à vos côtés ! Une idée : le désert vu d'en haut, une photo en vol au-dessus de l'Arabie, d'Oman ou de l'Égypte, avec #DunesEtSafran.",
+     "cachet_crs": 0.2
+    }
+   ],
+   "region": {
+    "pays": [
+     "LK",
+     "IN",
+     "OM",
+     "AE",
+     "SA"
+    ]
+   },
+   "famille": "epices",
+   "presentee_par": "nour"
+  },
+  {
+   "id": "batiknusantara",
+   "nom": "Batik Nusantara",
+   "pseudo": "batik.nusantara",
+   "secteur": "Batik et textiles artisanaux",
+   "origine": "Yogyakarta, Indonésie",
+   "bio": "Batik tissé et teint à la main, de Java à Bornéo 🎨🌺\n#BatikNusantara",
+   "couleur": "#9c3d54",
+   "audience": 141427,
+   "hashtag": "#BatikNusantara",
+   "region": {
+    "pays": [
+     "MY",
+     "ID",
+     "BN",
+     "SG"
+    ]
+   },
+   "famille": "textile",
+   "briefs": [
+    {
+     "id": "borneo",
+     "titre": "Bornéo vu du ciel",
+     "zone": {
+      "pays": [
+       "MY",
+       "ID",
+       "BN"
+      ],
+      "lon_min": 108,
+      "lon_max": 120
+     },
+     "conditions": {
+      "en_vol": true
+     },
+     "texte": "Une photo en vol au-dessus de Bornéo, ses forêts et ses fleuves, avec #BatikNusantara en légende ?",
+     "texte_premier": "Selamat datang ! Ici Batik Nusantara, un atelier de Yogyakarta : nos artisans teignent le batik à la main, avec des motifs inspirés des îles de l'archipel. Votre tour du monde arrive chez nous et toute l'équipe est ravie : nous adorerions collaborer avec vous ! Pour commencer : une photo en vol au-dessus de Bornéo, ses forêts et ses fleuves, avec #BatikNusantara en légende ?",
+     "cachet_crs": 0.18,
+     "echeance_j": 8
+    },
+    {
+     "id": "sumatra",
+     "titre": "Sumatra au lever du jour",
+     "zone": {
+      "pays": [
+       "MY",
+       "ID"
+      ],
+      "lon_min": 94,
+      "lon_max": 106
+     },
+     "conditions": {
+      "en_vol": true,
+      "lumiere": [
+       "aube / crépuscule",
+       "heure dorée"
+      ]
+     },
+     "texte": "Terima kasih ! Nos plus beaux motifs naissent à l'aube : une photo en vol au-dessus de Sumatra ou de la péninsule malaise, à l'aube ou à l'heure dorée, avec #BatikNusantara.",
+     "texte_premier": "Selamat datang ! Ici Batik Nusantara, un atelier de Yogyakarta : nos artisans teignent le batik à la main, avec des motifs inspirés des îles de l'archipel. Votre tour du monde nous enchante et nous adorerions collaborer avec vous ! Nos plus beaux motifs naissent à l'aube : une photo en vol au-dessus de Sumatra ou de la péninsule malaise, à l'aube ou à l'heure dorée, avec #BatikNusantara.",
+     "cachet_crs": 0.2,
+     "echeance_j": 10
+    }
+   ]
+  }
+ ],
+ "notoriete_cachet": {
+  "base": 0.8,
+  "par_point": 0.01
+ },
+ "bonus_recommandation": 0.2
+}

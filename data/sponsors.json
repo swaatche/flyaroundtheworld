@@ -1,0 +1,178 @@
+{
+ "_commentaire": "Marques fictives. Personnalités §5.1. secteurs : secteur d'un sponsor principal ; il refuse que le pilote publie pour une marque du même secteur (exclusivité, voir famille dans marques.json). notoriete_offres : bonus des offres selon la notoriété. descriptions : qui est chaque sponsor ou partenaire et pourquoi il soutient le tour.",
+ "personnalites": {
+  "prudent": {
+   "nom": "Prudent",
+   "texte": "Paie moins, pardonne plus.",
+   "mod": 0.85,
+   "penalite": 0.25,
+   "clauses": [
+    "securite",
+    "delai"
+   ],
+   "marge_retard": 4
+  },
+  "aventure": {
+   "nom": "Aventure",
+   "texte": "Paie plus, pousse au risque.",
+   "mod": 1.15,
+   "penalite": 0.5,
+   "clauses": [
+    "audace",
+    "publications",
+    "delai"
+   ],
+   "marge_retard": 3
+  },
+  "prestige": {
+   "nom": "Prestige",
+   "texte": "Exige une image irréprochable.",
+   "mod": 1.05,
+   "penalite": 0.5,
+   "clauses": [
+    "image",
+    "securite",
+    "delai"
+   ],
+   "marge_retard": 2
+  },
+  "technique": {
+   "nom": "Technique",
+   "texte": "Exige des performances de pilotage.",
+   "mod": 1.0,
+   "penalite": 0.4,
+   "clauses": [
+    "securite",
+    "publications"
+   ],
+   "marge_retard": 3
+  }
+ },
+ "marques": {
+  "prudent": [
+   "Altis Assurances",
+   "Mutuelle des Aviateurs",
+   "Banque Méridienne"
+  ],
+  "aventure": [
+   "Boréal Expéditions",
+   "Boussole Équipement",
+   "Cap Horizon Voyages"
+  ],
+  "prestige": [
+   "Horlogerie Méridien",
+   "Maison Longitude",
+   "Champagne Céleste"
+  ],
+  "technique": [
+   "Hélios Moteurs",
+   "Avionique Vanden",
+   "Lubrifiants Orion"
+  ]
+ },
+ "partenaires": {
+  "pneumatiques": {
+   "nom": "Pneumatiques",
+   "marques": [
+    "Tarmac Pneus",
+    "Gomme Aéro"
+   ],
+   "texte": "{n} atterrissages consécutifs sous {fpm} fpm.",
+   "n": 4,
+   "fpm": 250
+  },
+  "moteur": {
+   "nom": "Moteur / hélice",
+   "marques": [
+    "Hélice Durand",
+    "Cylindres Atlas"
+   ],
+   "texte": "Aucun surrégime (au-delà de {rpm} tr/min)."
+  },
+  "carburant": {
+   "nom": "Carburant",
+   "marques": [
+    "AvFuel Europa",
+    "Kérosène du Nord"
+   ],
+   "texte": "Consommer au plus l'estimation de l'itinéraire choisi."
+  },
+  "huile": {
+   "nom": "Huile / carburant",
+   "marques": [
+    "Lubrifiants Orion",
+    "Huiles Boréales"
+   ],
+   "texte": "Température d'huile dans la plage pendant au moins {h} h de vol.",
+   "h": 3
+  },
+  "avionique": {
+   "nom": "Avionique",
+   "marques": [
+    "Avionique Vanden",
+    "NavStar Systems"
+   ],
+   "texte": "{n} approches stabilisées (V/S entre −1 000 et −200 fpm la dernière minute, toucher < 300 fpm).",
+   "n": 3
+  },
+  "equipement": {
+   "nom": "Équipement pilote",
+   "marques": [
+    "Boussole Équipement",
+    "Toundra Gear"
+   ],
+   "texte": "Au moins {h} h de vol en conditions extrêmes (sous 0 °C ou au-dessus de 32 °C).",
+   "h": 1
+  }
+ },
+ "portes": {
+  "moteur": "moteur",
+  "huile": "huile",
+  "equipement": "equipement"
+ },
+ "sauvetage": {
+  "marques": [
+   "Fonds Pégase",
+   "Crédit Aéronautique Mutuel"
+  ],
+  "montant_crs": 2.0,
+  "penalite_crs": 0.5,
+  "duree_segments": 10
+ },
+ "secteurs": {
+  "Boréal Expéditions": "outdoor",
+  "Boussole Équipement": "outdoor",
+  "Horlogerie Méridien": "horlogerie",
+  "Maison Longitude": "horlogerie"
+ },
+ "notoriete_offres": {
+  "sponsor_par_point": 0.004,
+  "sponsor_seuil": 20,
+  "partenaire_par_point": 0.005
+ },
+ "descriptions": {
+  "Altis Assurances": "Assureur lyonnais spécialisé dans l'aviation légère. Un tour du monde bouclé sans casse, c'est la meilleure publicité pour ses contrats.",
+  "Mutuelle des Aviateurs": "Mutuelle fondée par des pilotes d'aéroclub. Elle soutient le tour pour montrer qu'un pilote prudent peut aller au bout du monde.",
+  "Banque Méridienne": "Banque privée qui finance les projets d'aventure. Un tour du monde bouclé sans faux pas porte ses couleurs sur toutes les longitudes.",
+  "Boréal Expéditions": "Agence d'expéditions polaires et grand Nord. Elle veut un pilote qui ose les itinéraires difficiles, glaces et terrains isolés compris.",
+  "Boussole Équipement": "Fabricant français de matériel de navigation et d'orientation. Chaque étape audacieuse sert de banc d'essai à ses produits.",
+  "Cap Horizon Voyages": "Voyagiste d'aventure. Le tour sert de vitrine à ses circuits : plus il est spectaculaire et suivi, mieux c'est.",
+  "Horlogerie Méridien": "Maison horlogère du Jura. Le tour du monde, fuseau après fuseau, incarne sa montre de pilote ; elle exige une image irréprochable.",
+  "Maison Longitude": "Maroquinier de luxe parisien, inspiré des grands raids aériens des années 1930. Il soigne son image et attend un pilote exemplaire.",
+  "Champagne Céleste": "Maison de champagne d'Épernay. Elle prévoit de sabrer à l'arrivée, à condition d'une campagne élégante et sans incident.",
+  "Hélios Moteurs": "Motoriste aéronautique. Le tour sert de démonstration d'endurance pour ses moteurs : la performance et la rigueur priment.",
+  "Avionique Vanden": "Concepteur flamand d'avionique. Il veut prouver la fiabilité de ses instruments sur toutes les conditions de vol du tour.",
+  "Lubrifiants Orion": "Fabricant de lubrifiants aéronautiques. Chaque heure de vol du tour est une mesure en conditions réelles pour ses huiles.",
+  "Tarmac Pneus": "Fabricant de pneus d'avions légers. Des atterrissages doux et répétés valident la tenue de ses gommes autour du monde.",
+  "Gomme Aéro": "Spécialiste des pneus pour terrains sommaires. Les pistes en herbe et en terre du tour sont son meilleur terrain d'essai.",
+  "Hélice Durand": "Atelier d'hélices artisanal. Il suit chaque régime moteur du tour pour démontrer la longévité de ses hélices.",
+  "Cylindres Atlas": "Fabricant de cylindres et pièces moteur. Un moteur ménagé sur tout le tour, c'est la preuve de la qualité de ses pièces.",
+  "AvFuel Europa": "Distributeur de carburant aviation présent sur de nombreux aérodromes. Une consommation maîtrisée sur le tour vante ses carburants.",
+  "Kérosène du Nord": "Pétrolier scandinave qui se diversifie dans l'essence aviation. Le tour lui sert de vitrine pour ses carburants économes.",
+  "Huiles Boréales": "Fabricant norvégien d'huiles pour climats extrêmes. Les températures moteur du tour, du grand froid à la chaleur, sont son test grandeur nature.",
+  "NavStar Systems": "Start-up de navigation par satellite. Des approches stabilisées partout dans le monde démontrent la précision de ses systèmes.",
+  "Toundra Gear": "Équipementier de vêtements pour pilotes en conditions extrêmes. Il veut voir ses tenues au froid polaire comme à la chaleur du désert.",
+  "Fonds Pégase": "Fonds d'investissement qui rachète les aventures en difficulté. Il renfloue le tour, mais impose des conditions sévères.",
+  "Crédit Aéronautique Mutuel": "Établissement de crédit de l'aviation générale. Il ne laisse pas un tour échouer faute d'argent, mais exige une rigueur totale."
+ }
+}

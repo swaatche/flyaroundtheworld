@@ -1,0 +1,281 @@
+[
+  {
+    "id": "c172",
+    "nom": "Cessna 172 Skyhawk",
+    "mots_cles": [
+      "172",
+      "skyhawk"
+    ],
+    "exclure": [],
+    "carburant": "AVGAS",
+    "reservoirs": [
+      {
+        "id": "gauche",
+        "simvar": "FUEL TANK LEFT MAIN QUANTITY",
+        "capacite_l": 98.4
+      },
+      {
+        "id": "droit",
+        "simvar": "FUEL TANK RIGHT MAIN QUANTITY",
+        "capacite_l": 98.4
+      }
+    ],
+    "conso_l_h": 34,
+    "vitesse_kt": 118,
+    "cout_horaire_maintenance": 60,
+    "conso_huile_l_h": 0.06,
+    "systemes": [
+      "moteur",
+      "electrique",
+      "instruments",
+      "commandes",
+      "avionique",
+      "freins"
+    ],
+    "pannes_natives": true,
+    "valeur": 95000,
+    "a_valider": "Noms et capacités des réservoirs dans MSFS 2024",
+    "rpm_max": 2700,
+    "huile_capacite_l": 7.6,
+    "vfe_kt": 85,
+    "vno_kt": 129,
+    "huile_temp_f": [
+      100,
+      245
+    ],
+    "cht_max_f": 500,
+    "train_rentrant": false,
+    "records_ref": {
+      "segment_rapide_h": 4.5,
+      "leg_long_nm": 420,
+      "efficacite_l_100nm": 27,
+      "altitude_ft": 12500
+    },
+    "convoyage_possible": false,
+    "plafond_ft": 14000,
+    "pressurise": false
+  },
+  {
+    "id": "c400",
+    "nom": "Cessna 400 Corvalis TT",
+    "mots_cles": [
+      "corvalis",
+      "cessna 400",
+      "c400"
+    ],
+    "exclure": [
+      "ttx"
+    ],
+    "carburant": "AVGAS",
+    "reservoirs": [
+      {
+        "id": "gauche",
+        "simvar": "FUEL TANK LEFT MAIN QUANTITY",
+        "capacite_l": 193.1
+      },
+      {
+        "id": "droit",
+        "simvar": "FUEL TANK RIGHT MAIN QUANTITY",
+        "capacite_l": 193.1
+      }
+    ],
+    "conso_l_h": 68,
+    "vitesse_kt": 200,
+    "cout_horaire_maintenance": 140,
+    "conso_huile_l_h": 0.1,
+    "systemes": [
+      "moteur",
+      "electrique",
+      "instruments",
+      "commandes",
+      "avionique",
+      "freins"
+    ],
+    "pannes_natives": true,
+    "valeur": 560000,
+    "a_valider": "Réservoirs MSFS 2024 (102 USG utilisables, 2 × 51), RPM max, mots-clés du titre",
+    "rpm_max": 2550,
+    "huile_capacite_l": 7.6,
+    "vfe_kt": 120,
+    "vno_kt": 180,
+    "huile_temp_f": [
+      100,
+      240
+    ],
+    "cht_max_f": 460,
+    "train_rentrant": false,
+    "records_ref": {
+      "segment_rapide_h": 2.6,
+      "leg_long_nm": 900,
+      "efficacite_l_100nm": 34,
+      "altitude_ft": 25000
+    },
+    "convoyage_possible": false,
+    "plafond_ft": 25000,
+    "pressurise": false
+  },
+  {
+    "id": "da62",
+    "nom": "Diamond DA62",
+    "mots_cles": [
+      "da62",
+      "da 62",
+      "da-62"
+    ],
+    "exclure": [],
+    "carburant": "JETA",
+    "reservoirs": [
+      {
+        "id": "gauche",
+        "simvar": "FUEL TANK LEFT MAIN QUANTITY",
+        "capacite_l": 162.8
+      },
+      {
+        "id": "droit",
+        "simvar": "FUEL TANK RIGHT MAIN QUANTITY",
+        "capacite_l": 162.8
+      }
+    ],
+    "conso_l_h": 45,
+    "vitesse_kt": 165,
+    "cout_horaire_maintenance": 190,
+    "conso_huile_l_h": 0.05,
+    "systemes": [
+      "moteur",
+      "electrique",
+      "instruments",
+      "commandes",
+      "avionique",
+      "freins"
+    ],
+    "pannes_natives": true,
+    "valeur": 1100000,
+    "bimoteur": true,
+    "a_valider": "Bimoteur diesel : la panne moteur native ne coupe que le moteur 1 ; réservoirs MSFS 2024 (86 USG, principaux + auxiliaires ?) ; RPM lu (hélice ≈ 2300)",
+    "rpm_max": 2300,
+    "huile_capacite_l": 6.0,
+    "vfe_kt": 113,
+    "vno_kt": 160,
+    "huile_temp_f": [
+      120,
+      284
+    ],
+    "cht_max_f": 9999,
+    "train_rentrant": true,
+    "records_ref": {
+      "segment_rapide_h": 3.2,
+      "leg_long_nm": 1000,
+      "efficacite_l_100nm": 27,
+      "altitude_ft": 20000
+    },
+    "convoyage_possible": false,
+    "plafond_ft": 20000,
+    "pressurise": false
+  },
+  {
+    "id": "c152",
+    "nom": "Cessna 152",
+    "mots_cles": [
+      "152"
+    ],
+    "exclure": [],
+    "carburant": "AVGAS",
+    "reservoirs": [
+      {
+        "id": "gauche",
+        "simvar": "FUEL TANK LEFT MAIN QUANTITY",
+        "capacite_l": 46.4
+      },
+      {
+        "id": "droit",
+        "simvar": "FUEL TANK RIGHT MAIN QUANTITY",
+        "capacite_l": 46.4
+      }
+    ],
+    "conso_l_h": 23,
+    "vitesse_kt": 95,
+    "cout_horaire_maintenance": 45,
+    "conso_huile_l_h": 0.05,
+    "systemes": [
+      "moteur",
+      "electrique",
+      "instruments",
+      "commandes",
+      "freins"
+    ],
+    "pannes_natives": true,
+    "valeur": 45000,
+    "a_valider": "Noms et capacités des réservoirs dans MSFS 2024",
+    "rpm_max": 2550,
+    "huile_capacite_l": 5.7,
+    "vfe_kt": 85,
+    "vno_kt": 111,
+    "huile_temp_f": [
+      100,
+      245
+    ],
+    "cht_max_f": 500,
+    "train_rentrant": false,
+    "records_ref": {
+      "segment_rapide_h": 5.5,
+      "leg_long_nm": 280,
+      "efficacite_l_100nm": 22,
+      "altitude_ft": 11000
+    },
+    "convoyage_possible": false,
+    "retire": true,
+    "plafond_ft": 14700,
+    "pressurise": false
+  },
+  {
+    "id": "dr400",
+    "nom": "Robin DR400",
+    "mots_cles": [
+      "dr400",
+      "dr 400",
+      "dr-400"
+    ],
+    "exclure": [],
+    "carburant": "AVGAS",
+    "reservoirs": [
+      {
+        "id": "principal",
+        "simvar": "FUEL TANK CENTER QUANTITY",
+        "capacite_l": 109
+      }
+    ],
+    "conso_l_h": 36,
+    "vitesse_kt": 125,
+    "cout_horaire_maintenance": 65,
+    "conso_huile_l_h": 0.06,
+    "systemes": [
+      "moteur",
+      "electrique",
+      "instruments",
+      "commandes",
+      "freins"
+    ],
+    "pannes_natives": true,
+    "valeur": 110000,
+    "a_valider": "Non testé : réservoirs à confirmer",
+    "rpm_max": 2700,
+    "huile_capacite_l": 5.0,
+    "vfe_kt": 92,
+    "huile_temp_f": [
+      100,
+      245
+    ],
+    "cht_max_f": 500,
+    "train_rentrant": false,
+    "records_ref": {
+      "segment_rapide_h": 4.3,
+      "leg_long_nm": 380,
+      "efficacite_l_100nm": 27,
+      "altitude_ft": 13000
+    },
+    "convoyage_possible": false,
+    "retire": true,
+    "plafond_ft": 13000,
+    "pressurise": false
+  }
+]

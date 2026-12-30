@@ -1,0 +1,30 @@
+{
+  "_commentaire": "Échantillon provisoire (coordonnées approximatives), Belgique → Canada. À remplacer par data/aerodromes.json.",
+  "aerodromes": [
+    {"icao": "EBKT", "nom": "Kortrijk-Wevelgem", "lat": 50.8172, "lon": 3.2047, "pays": "BE", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EBOS", "nom": "Ostende-Bruges", "lat": 51.1989, "lon": 2.8622, "pays": "BE", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EBAW", "nom": "Anvers", "lat": 51.1894, "lon": 4.4603, "pays": "BE", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EBDT", "nom": "Diest-Schaffen", "lat": 50.9993, "lon": 5.0656, "pays": "BE", "piste_dur": false, "carburant": ["AVGAS"]},
+    {"icao": "EGKB", "nom": "Biggin Hill", "lat": 51.3308, "lon": 0.0325, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGTB", "nom": "Wycombe Air Park", "lat": 51.6117, "lon": -0.8083, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS"]},
+    {"icao": "EGNX", "nom": "East Midlands", "lat": 52.8311, "lon": -1.3281, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGNM", "nom": "Leeds Bradford", "lat": 53.8659, "lon": -1.6606, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGNT", "nom": "Newcastle", "lat": 55.0375, "lon": -1.6917, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGPH", "nom": "Édimbourg", "lat": 55.9500, "lon": -3.3725, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGPD", "nom": "Aberdeen", "lat": 57.2019, "lon": -2.1978, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGPC", "nom": "Wick", "lat": 58.4589, "lon": -3.0931, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGPA", "nom": "Kirkwall", "lat": 58.9578, "lon": -2.9050, "pays": "GB", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "EGPB", "nom": "Sumburgh", "lat": 59.8789, "lon": -1.2956, "pays": "GB", "piste_dur": true, "carburant": ["JETA"]},
+    {"icao": "EKVG", "nom": "Vágar", "lat": 62.0636, "lon": -7.2772, "pays": "FO", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "BIEG", "nom": "Egilsstaðir", "lat": 65.2833, "lon": -14.4014, "pays": "IS", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "BIAR", "nom": "Akureyri", "lat": 65.6600, "lon": -18.0727, "pays": "IS", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "BIRK", "nom": "Reykjavík", "lat": 64.1300, "lon": -21.9406, "pays": "IS", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "BIKF", "nom": "Keflavík", "lat": 63.9850, "lon": -22.6056, "pays": "IS", "piste_dur": true, "carburant": ["JETA"]},
+    {"icao": "BGKK", "nom": "Kulusuk", "lat": 65.5736, "lon": -37.1236, "pays": "GL", "piste_dur": false, "carburant": ["JETA"]},
+    {"icao": "BGBW", "nom": "Narsarsuaq", "lat": 61.1605, "lon": -45.4260, "pays": "GL", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "BGGH", "nom": "Nuuk", "lat": 64.1909, "lon": -51.6781, "pays": "GL", "piste_dur": true, "carburant": ["JETA"]},
+    {"icao": "BGSF", "nom": "Kangerlussuaq", "lat": 67.0122, "lon": -50.7116, "pays": "GL", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "CYFB", "nom": "Iqaluit", "lat": 63.7564, "lon": -68.5558, "pays": "CA", "piste_dur": true, "carburant": ["AVGAS", "JETA"]},
+    {"icao": "CYYR", "nom": "Goose Bay", "lat": 53.3192, "lon": -60.4258, "pays": "CA", "piste_dur": true, "carburant": ["AVGAS", "JETA"]}
+  ]
+}

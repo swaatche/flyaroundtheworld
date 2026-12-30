@@ -1,0 +1,55 @@
+{
+ "_commentaire": "§12. prix en €. consommable = nombre d'usages par achat. masse_kg : masse embarquée ; masse_kg_unite : masse par usage restant (consommables). Le joueur charge ces masses dans MSFS, l'appli vérifie au rituel.",
+ "kit_maritime": {
+  "nom": "Kit de survie maritime",
+  "prix": 1400,
+  "texte": "Gilets, radeau, balise. Exigé pour les itinéraires avec traversée d’eau > 80 NM.",
+  "masse_kg": 12
+ },
+ "kit_froid": {
+  "nom": "Kit grand froid",
+  "prix": 650,
+  "texte": "Vêtements, housse moteur, préchauffage. Risque climatique froid −50 %, usure par grand froid −50 %.",
+  "masse_kg": 10
+ },
+ "kit_desert": {
+  "nom": "Kit désert",
+  "prix": 520,
+  "texte": "Filtres à sable, réserve d'eau. Usure en zone de sable −50 %, risque chaleur −50 %.",
+  "masse_kg": 8
+ },
+ "oxygene": {
+  "nom": "Oxygène portable",
+  "prix": 900,
+  "texte": "Autorise les sondages au-delà de 10 000 ft ; pas de fatigue d'altitude.",
+  "masse_kg": 5
+ },
+ "kit_sanitaire": {
+  "nom": "Kit sanitaire",
+  "prix": 120,
+  "consommable": 10,
+  "texte": "Risque infectieux −50 % (10 nuits).",
+  "masse_kg_unite": 0.2
+ },
+ "provisions": {
+  "nom": "Provisions de vol",
+  "prix": 60,
+  "consommable": 6,
+  "texte": "6 rations : alimentation maintenue pendant un leg, ou repas d'une nuit dans l'avion sur un terrain sans hébergement.",
+  "masse_kg_unite": 0.5
+ },
+ "kit_pieces": {
+  "nom": "Kit de pièces de rechange",
+  "prix": 700,
+  "consommable": 1,
+  "texte": "Réparation de fortune sans atelier (1 usage).",
+  "masse_kg_unite": 10
+ },
+ "convoyage": {
+  "nom": "Réservoir de convoyage",
+  "prix": 2500,
+  "texte": "Autonomie + dans la logique de jeu. Réservé aux avions ayant une variante longue portée dans le sim.",
+  "condition": "convoyage_possible",
+  "masse_kg": 15
+ }
+}

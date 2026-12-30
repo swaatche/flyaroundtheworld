@@ -1,0 +1,16 @@
+{
+ "_commentaire": "§13. poids relatifs. Tirage à chaque arrivée (≈ 1 événement pour 3 segments).",
+ "probabilite_par_arrivee": 0.07,
+ "liste": [
+  {"id": "penurie",     "poids": 3, "titre": "Pénurie de carburant", "texte": "Plus de carburant à {icao} : plein limité à {litres} L aujourd'hui."},
+  {"id": "prix_fort",   "poids": 3, "titre": "Carburant hors de prix", "texte": "Le carburant coûte le double à {icao} aujourd'hui."},
+  {"id": "ferme",       "poids": 2, "titre": "Aérodrome fermé", "texte": "{cible} est fermé (travaux de piste). {remplacement}"},
+  {"id": "greve",       "poids": 2, "titre": "Grève", "texte": "Grève du contrôle et du carburant : départs bloqués {jours} jour(s)."},
+  {"id": "admin",       "poids": 1, "titre": "Retard administratif", "texte": "La demande de permis pour {pays} est retardée de {jours} jours."},
+  {"id": "piece",       "poids": 1, "titre": "Pièce introuvable", "texte": "La pièce attendue est introuvable : maintenance prolongée de {jours} jour(s)."},
+  {"id": "aeroclub",    "poids": 3, "titre": "Rencontre d'aéroclub", "texte": "L'aéroclub de {icao} offre l'hébergement cette nuit. Moral +."},
+  {"id": "presse",      "poids": 3, "titre": "Article de presse", "texte": "Un journal local raconte le tour du monde : followers +{followers}."},
+  {"id": "sponsor_local","poids": 2, "titre": "Sponsor local", "texte": "Un commerce de {icao} offre {prime} € contre une publication sponsorisée dans les 2 jours."},
+  {"id": "intox",       "poids": 2, "titre": "Intoxication alimentaire", "texte": "Repas douteux à {icao} : malade (légère)."}
+ ]
+}

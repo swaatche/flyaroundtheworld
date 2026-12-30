@@ -1,0 +1,1967 @@
+{
+ "_commentaire": "Lieux réels des défis des influenceurs (pas des marques), répartis sur tous les continents : le tour peut partir de n'importe où, et un influenceur ne lance son défi qu'après s'être dévoilé dans sa région. Chaque liste est nommée dans stars.json (defi.lieux). À l'arrivée sur une étape fixe, si un lieu d'un défi en attente est sur le chemin du segment suivant (détour de 30 % au plus), un itinéraire y passe (Prudent, puis Audacieux pour un second défi) et l'influenceur l'annonce par message privé. Un lieu = une escale (icao) ; s'il a un « site », il faut en plus publier une photo prise en vol à moins de rayon_nm du site (l'escale sert à en approcher). Jamais une étape fixe. Champs : icao, nom, accroche (une ligne, ajoutée au texte de l'objectif), message (annonce), arrivee (message une fois l'escale faite ou la photo publiée). Faits vérifiés ; n'ajouter un lieu qu'avec un fait sûr.",
+ "aldric": [
+  {
+   "icao": "EGSU",
+   "nom": "Duxford",
+   "accroche": "la base de la RAF qui reçut les premiers Spitfire en 1938 et se battit pendant la bataille d'Angleterre",
+   "message": "Votre route passe près de Duxford. En 1938, le 19e escadron de la RAF y reçut les tout premiers Spitfire ; en 1940, la base fut en première ligne de la bataille d'Angleterre. L'Imperial War Museum y garde l'une des plus belles collections d'avions d'Europe. Faites-y escale : on ne survole pas Duxford, on s'y pose.",
+   "arrivee": "Posé à Duxford. Les hangars de 1918 sont toujours debout ; écoutez bien, un Merlin tourne presque toujours quelque part sur ce terrain."
+  },
+  {
+   "icao": "EGKB",
+   "nom": "Biggin Hill",
+   "accroche": "le terrain de chasse le plus célèbre de la bataille d'Angleterre",
+   "message": "Biggin Hill est sur votre chemin. Pendant l'été 1940, cette base de chasse au sud de Londres fut au cœur de la bataille d'Angleterre, et lourdement bombardée. Faites-y escale.",
+   "arrivee": "Vous voici à Biggin Hill. En août 1940, les pilotes décollaient d'ici plusieurs fois par jour, entre deux bombardements de la piste."
+  },
+  {
+   "icao": "EGTH",
+   "nom": "Old Warden",
+   "accroche": "le terrain de la Shuttleworth Collection, où volent encore des avions de la Première Guerre mondiale",
+   "message": "Old Warden n'est qu'une piste en herbe du Bedfordshire, mais c'est le terrain de la Shuttleworth Collection : des avions centenaires y volent encore. Faites-y escale, c'est un musée qui vole.",
+   "arrivee": "Posé sur l'herbe d'Old Warden. Vous partagez le circuit avec des avions qui ont plus d'un siècle : soignez votre tour de piste."
+  },
+  {
+   "icao": "EKVG",
+   "nom": "Vágar",
+   "accroche": "la piste construite par le génie britannique en 1942, pendant l'occupation des Féroé",
+   "message": "Vágar, l'unique aéroport des Féroé, a été construit par les Royal Engineers britanniques pendant la Seconde Guerre mondiale ; le premier avion s'y est posé à l'automne 1942. Faites-y escale entre les Orcades et l'Islande.",
+   "arrivee": "Posé à Vágar. En 1942, c'était RAF Vagar, une piste arrachée à la tourbe et au vent pour garder l'Atlantique Nord."
+  },
+  {
+   "icao": "BIRK",
+   "nom": "Reykjavík",
+   "accroche": "l'aérodrome construit par l'armée britannique en 1940-1941",
+   "message": "L'aérodrome de Reykjavík a été construit par l'armée britannique à partir d'octobre 1940, avec le régiment Black Watch et des ouvriers islandais, et mis en service en mars 1941. Faites-y escale plutôt que de filer vers le Groenland.",
+   "arrivee": "Posé à Reykjavík, en plein centre-ville. Les pistes de 1941 servent toujours."
+  },
+  {
+   "icao": "BGBW",
+   "nom": "Narsarsuaq",
+   "accroche": "l'ancienne base Bluie West One, escale de milliers d'avions convoyés vers l'Europe",
+   "message": "Narsarsuaq, c'est Bluie West One : la piste ouverte en 1941-1942 au fond d'un fjord pour la route de convoyage de l'Atlantique Nord, où environ 10 000 avions ont fait escale. Faites-y escale, le petit musée de la base est remarquable.",
+   "arrivee": "Bienvenue à Bluie West One. Imaginez l'approche dans ce fjord pour des équipages de vingt ans, en bombardier chargé."
+  },
+  {
+   "icao": "BGKK",
+   "nom": "Kulusuk",
+   "accroche": "la piste construite en 1956 pour la station radar DYE-4 de la ligne DEW",
+   "message": "La piste de Kulusuk a été construite en 1956 par l'armée américaine pour ravitailler DYE-4, une station radar de la ligne DEW. Les Américains sont partis en 1991. Faites-y escale.",
+   "arrivee": "Posé à Kulusuk. La station DYE-4 était à huit kilomètres de la piste : trente-cinq ans à surveiller un ciel vide."
+  },
+  {
+   "icao": "CYYR",
+   "nom": "Goose Bay",
+   "accroche": "la base de 1941 par où passaient les avions convoyés vers l'Europe",
+   "message": "Goose Bay est sur votre chemin. Les travaux y ont commencé en septembre 1941, en pleine nature sauvage ; deux ans plus tard, c'était le plus grand aérodrome de l'hémisphère occidental, porte de sortie des avions convoyés vers l'Europe. Avec Gander, il a vu passer environ 10 000 avions. Faites-y escale.",
+   "arrivee": "Vous voici à Goose Bay. D'ici, des équipages de vingt ans partaient pour le Groenland avec une carte, une montre et un compas."
+  },
+  {
+   "icao": "KFFA",
+   "nom": "Kill Devil Hills",
+   "accroche": "le lieu des premiers vols motorisés des frères Wright, le 17 décembre 1903",
+   "message": "Votre route passe près de Kill Devil Hills, où les frères Wright ont réussi le 17 décembre 1903 les premiers vols motorisés et contrôlés de l'histoire. La petite piste de First Flight est au pied du mémorial. Faites-y escale : aucun pilote ne devrait passer à côté.",
+   "arrivee": "Vous voici à Kill Devil Hills. Le premier vol d'Orville Wright a duré douze secondes. Vous, vous faites le tour du monde."
+  },
+  {
+   "icao": "KVRB",
+   "nom": "Vero Beach",
+   "accroche": "l'ancienne base aéronavale de 1942, devenue la maison de Piper Aircraft",
+   "message": "Vero Beach a deux vies : base aéronavale en 1942, puis, à partir de 1957, usine de Piper Aircraft, qui y construit encore ses avions. Faites-y escale.",
+   "arrivee": "Vous êtes à Vero Beach, chez Piper : des milliers de pilotes ont appris à voler sur des avions sortis d'ici."
+  },
+  {
+   "icao": "TNCC",
+   "nom": "Curaçao",
+   "accroche": "l'arrivée du Snip de KLM en 1934, premier vol transatlantique de la compagnie",
+   "message": "Le 22 décembre 1934, le Fokker « Snip » de KLM arrivait à Curaçao après huit jours de voyage depuis Amsterdam : le premier vol transatlantique de la compagnie. Pendant la guerre, Hato fut l'un des aéroports les plus actifs des Caraïbes. Faites-y escale.",
+   "arrivee": "Posé à Curaçao. 54 heures de vol pour le Snip en 1934 : votre étape d'aujourd'hui en est la lointaine héritière."
+  },
+  {
+   "icao": "PAMR",
+   "nom": "Merrill Field",
+   "accroche": "le premier aéroport d'Anchorage, ouvert en 1930",
+   "message": "Merrill Field a ouvert en 1930 : c'était le premier aéroport officiel d'Anchorage, et le seul jusqu'en 1951. Il porte le nom de Russel Merrill, pionnier de l'aviation en Alaska. Faites-y escale.",
+   "arrivee": "Posé à Merrill Field. Ici, l'avion n'a jamais été un loisir : c'est la route, le taxi et le camion de tout l'Alaska."
+  },
+  {
+   "icao": "PATE",
+   "nom": "Teller",
+   "accroche": "le village où le dirigeable Norge s'est posé en mai 1926, après le premier survol avéré du pôle Nord",
+   "message": "Teller n'est qu'un village au bord de la mer de Béring, mais le 14 mai 1926, le dirigeable Norge d'Amundsen et Nobile s'y est posé, après trois jours de vol depuis le Svalbard et le premier survol avéré du pôle Nord. Faites-y escale.",
+   "arrivee": "Posé à Teller. Imaginez un dirigeable de cent mètres descendre sur la glace de cette baie, après soixante-douze heures au-dessus de l'Arctique."
+  },
+  {
+   "icao": "PACV",
+   "nom": "Cordova",
+   "accroche": "le terrain de Merle « Mudhole » Smith, pionnier de l'aviation de brousse en Alaska",
+   "message": "L'aéroport de Cordova porte le nom de Merle « Mudhole » Smith, pilote de brousse qui dirigea Cordova Airlines, basée ici jusqu'à sa fusion avec Alaska Airlines en 1968. Son surnom ? Son avion s'était enlisé dans un trou de boue. Faites-y escale.",
+   "arrivee": "Posé à Cordova, chez Mudhole Smith."
+  },
+  {
+   "icao": "UHKD",
+   "nom": "Komsomolsk-sur-l'Amour",
+   "accroche": "le terrain de l'usine aéronautique de 1934, berceau des Soukhoï",
+   "message": "Dzyomgi est le terrain de l'usine aéronautique de Komsomolsk-sur-l'Amour, fondée en 1934. Les Soukhoï y sont construits depuis le Su-7. Faites-y escale, si les autorités vous laissent approcher des hangars.",
+   "arrivee": "Vous êtes à Dzyomgi : derrière ces hangars, près d'un siècle de construction aéronautique."
+  },
+  {
+   "icao": "RPLC",
+   "nom": "Clark",
+   "accroche": "l'ancienne base américaine bombardée le 8 décembre 1941, quelques heures après Pearl Harbor",
+   "message": "L'aéroport de Clark est l'ancienne base aérienne américaine des Philippines. Le 8 décembre 1941, environ neuf heures après l'annonce de Pearl Harbor, les bombardiers japonais l'ont surprise au sol et y ont détruit une grande partie des B-17 et des chasseurs. Faites-y escale : une page sombre, mais essentielle.",
+   "arrivee": "Vous êtes à Clark. Le 8 décembre 1941, les avions étaient alignés ici, à découvert."
+  },
+  {
+   "icao": "WSSL",
+   "nom": "Seletar",
+   "accroche": "la base de la RAF ouverte en 1928, qui servit aussi d'aéroport civil à Singapour",
+   "message": "Seletar a ouvert le 28 février 1928, à l'arrivée de quatre hydravions Supermarine Southampton de la RAF. De 1930 à 1937, la base a aussi accueilli les vols civils de Singapour. Faites-y escale.",
+   "arrivee": "Posé à Seletar. Les maisons noir et blanc de la RAF bordent encore le terrain."
+  },
+  {
+   "icao": "WITT",
+   "nom": "Banda Aceh",
+   "accroche": "la terre du Seulawah RI-001, le premier avion de la République d'Indonésie",
+   "message": "Le premier avion de la République d'Indonésie, le DC-3 « Seulawah » RI-001, a été acheté grâce à l'argent réuni par la population et les marchands d'Aceh. Il a assuré dès janvier 1949 le premier vol d'Indonesian Airways. Faites-y escale.",
+   "arrivee": "Posé à Banda Aceh : une collecte populaire a donné des ailes à tout un pays."
+  },
+  {
+   "icao": "OMSJ",
+   "nom": "Charjah",
+   "accroche": "la ville du premier aéroport de la péninsule Arabique, escale d'Imperial Airways en 1932",
+   "message": "En 1932, Charjah devint le premier aéroport de la péninsule Arabique : une escale d'Imperial Airways sur la route de l'Inde, gardée par le fort d'Al Mahatta. L'ancien terrain est aujourd'hui un musée de l'aviation. Faites-y escale.",
+   "arrivee": "Posé à Charjah. En 1932, les passagers d'Imperial Airways passaient la nuit derrière les murs du fort d'Al Mahatta."
+  },
+  {
+   "icao": "LGIR",
+   "nom": "Héraklion",
+   "accroche": "le terrain attaqué par les parachutistes allemands le 20 mai 1941",
+   "message": "Le 20 mai 1941, des parachutistes allemands sautent sur l'aérodrome d'Héraklion : c'est la bataille de Crète, la première grande invasion aéroportée de l'histoire. L'assaut échoue ici. Faites-y escale.",
+   "arrivee": "Vous êtes à Héraklion. En une demi-heure, le 20 mai 1941, des centaines de parachutistes sont tombés autour de cette piste."
+  },
+  {
+   "icao": "LOAN",
+   "nom": "Wiener Neustadt",
+   "accroche": "le terrain d'Igo Etrich, d'où sa Taube fit en 1910 le premier vol de campagne d'Autriche",
+   "message": "Igo Etrich loua un hangar à Wiener Neustadt en 1909 et, le 17 mai 1910, sa Taube y décolla pour le premier vol de campagne du pays, jusqu'à Vienne. Faites-y escale.",
+   "arrivee": "Posé à Wiener Neustadt. La Taube d'Etrich a décollé de ces champs ; quelques années plus tard, elle équipait les premières escadrilles allemandes et austro-hongroises."
+  },
+  {
+   "icao": "EDER",
+   "nom": "Wasserkuppe",
+   "accroche": "le « berceau du vol à voile », où les concours de planeurs ont commencé en 1920",
+   "message": "La Wasserkuppe est surnommée le berceau du vol à voile : les concours qui s'y tiennent depuis 1920 ont fait naître le planeur moderne. Le musée allemand du vol à voile est au sommet. Faites-y escale.",
+   "arrivee": "Posé sur la Wasserkuppe. Le vol à voile moderne est né sur ce sommet."
+  },
+  {
+   "icao": "LFPB",
+   "nom": "Le Bourget",
+   "accroche": "le terrain où Charles Lindbergh s'est posé le 21 mai 1927",
+   "message": "Le 21 mai 1927, Charles Lindbergh pose le Spirit of St. Louis au Bourget, après 33 heures et demie de vol sans escale depuis New York. Le Musée de l'Air y est installé. Faites-y escale.",
+   "arrivee": "Posé au Bourget, là où une foule immense a envahi la piste pour accueillir Lindbergh."
+  },
+  {
+   "icao": "EBKT",
+   "nom": "Courtrai-Wevelgem",
+   "accroche": "un terrain créé par l'armée allemande en 1916",
+   "message": "Wevelgem a été créé par l'armée allemande en 1916, en pleine Première Guerre mondiale, à quelques kilomètres du front des Flandres. Faites-y escale.",
+   "arrivee": "Posé à Wevelgem. En 1916, ce champ servait déjà de terrain militaire."
+  },
+  {
+   "icao": "LFBO",
+   "nom": "Toulouse-Blagnac",
+   "accroche": "le terrain du premier vol de Concorde, le 2 mars 1969",
+   "message": "Toulouse est sur votre route. C'est à Blagnac que Concorde 001 a décollé pour son premier vol, le 2 mars 1969, avec André Turcat aux commandes. Faites-y escale : le musée Aeroscopia garde deux Concorde à deux pas de la piste.",
+   "arrivee": "Posé à Blagnac. Le 2 mars 1969, toute la ville regardait ce bout de piste."
+  },
+  {
+   "icao": "GOSS",
+   "nom": "Saint-Louis du Sénégal",
+   "accroche": "le point de départ de Mermoz pour la première traversée postale de l'Atlantique Sud, en mai 1930",
+   "message": "Saint-Louis du Sénégal est une escale sacrée de l'Aéropostale : c'est de là que Jean Mermoz s'est élancé en mai 1930 pour la première traversée commerciale de l'Atlantique Sud avec du courrier, jusqu'à Natal. Faites-y escale.",
+   "arrivee": "Posé à Saint-Louis. Mermoz est parti d'ici avec des sacs de courrier et un hydravion ; il a mis un peu plus de vingt heures pour atteindre le Brésil."
+  },
+  {
+   "icao": "GOOY",
+   "nom": "Dakar",
+   "accroche": "une escale de la ligne de l'Aéropostale vers l'Amérique du Sud",
+   "message": "Dakar fut une escale majeure de l'Aéropostale, la ligne de Latécoère qui reliait Toulouse à l'Amérique du Sud. Faites-y escale : Saint-Exupéry, Mermoz et Guillaumet sont passés par ici.",
+   "arrivee": "Posé à Dakar, sur la route de la Ligne."
+  },
+  {
+   "icao": "GQPP",
+   "nom": "Nouadhibou",
+   "accroche": "Port-Étienne, escale de l'Aéropostale au bord du désert",
+   "message": "Nouadhibou s'appelait Port-Étienne : une escale de l'Aéropostale entre le désert et l'océan, où les pilotes de la Ligne se posaient entre deux pannes. Faites-y escale.",
+   "arrivee": "Posé à Nouadhibou. Ici, les pilotes de la Ligne craignaient autant les pannes que les rezzous du désert."
+  },
+  {
+   "icao": "SBNT",
+   "nom": "Natal-Parnamirim",
+   "accroche": "le « tremplin de la victoire », base alliée de 1942 face à l'Afrique",
+   "message": "Parnamirim, à Natal, est le point du Brésil le plus proche de l'Afrique. Pendant la Seconde Guerre mondiale, les Américains en firent une immense base de transit vers l'Afrique et l'Europe, surnommée le tremplin de la victoire. Faites-y escale.",
+   "arrivee": "Posé à Parnamirim. D'ici, des milliers d'avions alliés ont sauté l'Atlantique vers l'Afrique."
+  },
+  {
+   "icao": "SBRJ",
+   "nom": "Santos-Dumont",
+   "accroche": "l'aéroport qui porte le nom d'Alberto Santos-Dumont, pionnier du vol en 1906",
+   "message": "L'aéroport du centre de Rio porte le nom d'Alberto Santos-Dumont, qui fit voler son 14-bis à Paris en 1906 devant témoins officiels. Les Brésiliens le tiennent pour le père de l'aviation. Faites-y escale.",
+   "arrivee": "Posé à Santos-Dumont, entre le Pain de Sucre et la ville. Le Brésil ne plaisante pas avec son pionnier."
+  },
+  {
+   "icao": "SAVC",
+   "nom": "Comodoro Rivadavia",
+   "accroche": "une escale de la ligne de Patagonie de l'Aeroposta Argentina, où vola Saint-Exupéry",
+   "message": "Comodoro Rivadavia fut une escale de la ligne de Patagonie de l'Aeroposta Argentina, ouverte à partir de 1929 ; Saint-Exupéry, qui dirigeait la compagnie, y a volé dans les vents qui ont inspiré Vol de nuit. Faites-y escale.",
+   "arrivee": "Posé en Patagonie. Ce vent, Saint-Exupéry l'a décrit mieux que personne."
+  },
+  {
+   "icao": "SAME",
+   "nom": "Mendoza",
+   "accroche": "la base de la traversée des Andes, d'où partait Guillaumet en 1930",
+   "message": "Mendoza était la base de la traversée des Andes de l'Aéropostale. En juin 1930, Henri Guillaumet s'écrasa dans la cordillère et marcha plusieurs jours dans la neige avant d'être retrouvé. Faites-y escale.",
+   "arrivee": "Posé à Mendoza. Regardez les Andes : Guillaumet les a traversées à pied."
+  },
+  {
+   "icao": "YPDN",
+   "nom": "Darwin",
+   "accroche": "le terrain bombardé le 19 février 1942, la plus grande attaque contre l'Australie",
+   "message": "Le 19 février 1942, les avions japonais ont bombardé Darwin, son port et son aérodrome : la plus grande attaque jamais lancée contre l'Australie. Faites-y escale ; Darwin garde un musée de l'aviation remarquable.",
+   "arrivee": "Posé à Darwin. En 1942, ce ciel était plein de chasseurs et de bombardiers."
+  },
+  {
+   "icao": "YBBN",
+   "nom": "Brisbane",
+   "accroche": "l'arrivée du Southern Cross de Kingsford Smith en 1928, première traversée du Pacifique",
+   "message": "En juin 1928, le Southern Cross de Charles Kingsford Smith se posait à Brisbane après la première traversée aérienne du Pacifique, depuis Oakland. Le Southern Cross est exposé à l'aéroport. Faites-y escale.",
+   "arrivee": "Posé à Brisbane, au terme de la route du Southern Cross."
+  },
+  {
+   "icao": "KOAK",
+   "nom": "Oakland",
+   "accroche": "le départ du Southern Cross en 1928 et du dernier tour du monde d'Amelia Earhart en 1937",
+   "message": "Oakland a vu partir deux légendes : le Southern Cross de Kingsford Smith vers l'Australie en 1928, et Amelia Earhart pour son tour du monde de 1937, dont elle ne revint pas. Faites-y escale.",
+   "arrivee": "Posé à Oakland. Earhart est partie d'ici pour faire ce que vous faites. Pensez à elle."
+  },
+  {
+   "icao": "PHNL",
+   "nom": "Honolulu",
+   "accroche": "la piste partagée avec Hickam Field, attaqué le 7 décembre 1941",
+   "message": "L'aéroport d'Honolulu partage ses pistes avec Hickam, la base aérienne bombardée le 7 décembre 1941 en même temps que Pearl Harbor. Faites-y escale.",
+   "arrivee": "Posé à Honolulu. Le matin du 7 décembre 1941, les avions de Hickam furent détruits au sol, alignés."
+  },
+  {
+   "icao": "PMDY",
+   "nom": "Midway",
+   "accroche": "l'atoll de la bataille de juin 1942, tournant de la guerre du Pacifique",
+   "message": "Midway, c'est l'atoll de la bataille de juin 1942, où l'aéronavale américaine coula quatre porte-avions japonais : le tournant de la guerre du Pacifique. La piste de Henderson Field y est toujours. Faites-y escale si on vous y autorise.",
+   "arrivee": "Posé à Midway. Quelques kilomètres carrés de corail, et le cours d'une guerre a basculé ici."
+  },
+  {
+   "icao": "AGGH",
+   "nom": "Honiara",
+   "accroche": "Henderson Field, la piste disputée de Guadalcanal en 1942",
+   "message": "L'aéroport de Honiara, c'est Henderson Field, la piste au cœur de la bataille de Guadalcanal en 1942-1943. Faites-y escale.",
+   "arrivee": "Posé sur Henderson Field. Des mois de combats pour cette bande de terre."
+  },
+  {
+   "icao": "EINN",
+   "nom": "Shannon",
+   "accroche": "l'escale transatlantique qui ouvrit la première boutique hors taxes du monde en 1947",
+   "message": "Shannon fut longtemps l'escale obligée des avions transatlantiques, et c'est là qu'ouvrit en 1947 la première boutique hors taxes du monde. Faites-y escale.",
+   "arrivee": "Posé à Shannon. Des générations de Constellation et de DC-6 ont refait le plein ici avant l'Atlantique."
+  },
+  {
+   "icao": "CYYT",
+   "nom": "Saint-Jean de Terre-Neuve",
+   "accroche": "le point de départ d'Alcock et Brown, premiers à traverser l'Atlantique sans escale en 1919",
+   "message": "Le 14 juin 1919, Alcock et Brown décollaient de Saint-Jean de Terre-Neuve dans un Vickers Vimy ; ils se posèrent le lendemain en Irlande, premiers à traverser l'Atlantique sans escale. Faites-y escale.",
+   "arrivee": "Posé à Saint-Jean. Alcock et Brown ont décollé d'un champ tout proche, avec seize heures d'océan devant eux."
+  },
+  {
+   "icao": "CYQX",
+   "nom": "Gander",
+   "accroche": "le carrefour de l'Atlantique Nord, ouvert en 1938, qui accueillit 38 avions détournés le 11 septembre 2001",
+   "message": "Gander, ouvert en 1938, fut le carrefour des vols transatlantiques et des avions convoyés pendant la guerre. Le 11 septembre 2001, la ville accueillit 38 avions de ligne détournés et leurs milliers de passagers. Faites-y escale.",
+   "arrivee": "Posé à Gander. Une petite ville, et une des plus grandes histoires d'hospitalité de l'aviation."
+  },
+  {
+   "icao": "CHG2",
+   "nom": "Harbour Grace",
+   "accroche": "la piste d'où Amelia Earhart partit en 1932 pour sa traversée de l'Atlantique en solitaire",
+   "message": "Harbour Grace est une piste en terre de Terre-Neuve, l'une des premières du Canada. Le 20 mai 1932, Amelia Earhart en décolla pour devenir la première femme à traverser l'Atlantique seule. Faites-y escale.",
+   "arrivee": "Posé à Harbour Grace, sur la piste d'Earhart."
+  },
+  {
+   "icao": "LFAC",
+   "nom": "Calais",
+   "accroche": "la côte d'où Louis Blériot traversa la Manche le 25 juillet 1909",
+   "message": "Le 25 juillet 1909, Louis Blériot décollait des Baraques, près de Calais, et traversait la Manche jusqu'à Douvres en un peu plus d'une demi-heure. Faites escale à Calais.",
+   "arrivee": "Posé à Calais. Blériot a franchi en 37 minutes une mer que vous survolez désormais sans y penser."
+  },
+  {
+   "icao": "LFBP",
+   "nom": "Pau",
+   "accroche": "la ville où Wilbur Wright ouvrit une école de pilotage en 1909",
+   "message": "Au début de 1909, Wilbur Wright s'installe à Pau et y forme les premiers pilotes français, sous l'œil des rois et des journalistes. Faites-y escale.",
+   "arrivee": "Posé à Pau, où Wilbur Wright faisait voler son Flyer devant l'Europe entière."
+  },
+  {
+   "icao": "UUBW",
+   "nom": "Joukovski",
+   "accroche": "le terrain de l'institut d'essais en vol Gromov et du salon MAKS",
+   "message": "Joukovski, près de Moscou, abrite l'institut de recherche en vol Gromov : presque tous les avions soviétiques et russes y ont été essayés. Faites-y escale si les autorités l'acceptent.",
+   "arrivee": "Posé à Joukovski, sur l'une des plus longues pistes d'essais du monde."
+  },
+  {
+   "icao": "RJTT",
+   "nom": "Haneda",
+   "accroche": "le premier aéroport civil de Tokyo, ouvert en 1931",
+   "message": "Haneda a ouvert en 1931 comme premier aéroport civil de Tokyo ; c'est aujourd'hui l'un des plus fréquentés du monde. Faites-y escale.",
+   "arrivee": "Posé à Haneda, au bord de la baie de Tokyo."
+  },
+  {
+   "icao": "VAJJ",
+   "nom": "Juhu",
+   "accroche": "le terrain où JRD Tata posa en 1932 le premier vol postal de l'Inde, naissance d'Air India",
+   "message": "Le 15 octobre 1932, JRD Tata se posait à Juhu, à Bombay, aux commandes d'un Puss Moth chargé de courrier venu de Karachi : le premier vol de Tata Airlines, la future Air India. Faites-y escale.",
+   "arrivee": "Posé à Juhu. Un petit monoplan et quelques sacs de courrier : c'est ainsi que naît une compagnie nationale."
+  },
+  {
+   "icao": "EHAM",
+   "nom": "Schiphol",
+   "accroche": "l'aérodrome militaire de 1916 devenu l'un des grands aéroports du monde",
+   "message": "Schiphol a ouvert en 1916 comme aérodrome militaire, sur un ancien polder sous le niveau de la mer. KLM, la plus ancienne compagnie aérienne encore en activité sous son nom d'origine, y est chez elle. Faites-y escale.",
+   "arrivee": "Posé à Schiphol, quelques mètres sous le niveau de la mer."
+  },
+  {
+   "icao": "EGLF",
+   "nom": "Farnborough",
+   "accroche": "le terrain du premier vol motorisé au Royaume-Uni, par Samuel Cody en 1908",
+   "message": "Le 16 octobre 1908, Samuel Cody réussit à Farnborough le premier vol motorisé officiellement reconnu au Royaume-Uni. Le terrain est depuis le cœur de la recherche aéronautique britannique. Faites-y escale.",
+   "arrivee": "Posé à Farnborough, où l'aviation britannique a commencé."
+  },
+  {
+   "icao": "EDOR",
+   "nom": "Stölln/Rhinow",
+   "accroche": "la colline d'Otto Lilienthal, pionnier du vol plané",
+   "message": "Stölln, c'est le Gollenberg, la colline d'où Otto Lilienthal fit ses vols planés dans les années 1890 et où il se blessa mortellement en 1896. Un Il-62 d'Interflug est posé à côté de la piste. Faites-y escale.",
+   "arrivee": "Posé au pied du Gollenberg. Lilienthal disait qu'il fallait des sacrifices ; il fut le premier."
+  },
+  {
+   "icao": "EDNY",
+   "nom": "Friedrichshafen",
+   "accroche": "le berceau des Zeppelin, dont le premier vola sur le lac de Constance en 1900",
+   "message": "Le 2 juillet 1900, le premier Zeppelin, le LZ 1, s'élevait au-dessus du lac de Constance, près de Friedrichshafen. Le musée Zeppelin est en ville. Faites-y escale.",
+   "arrivee": "Posé à Friedrichshafen. Si vous avez de la chance, un Zeppelin NT survole le lac."
+  },
+  {
+   "icao": "LIRA",
+   "nom": "Ciampino",
+   "accroche": "l'un des plus anciens aéroports d'Italie, ouvert en 1916",
+   "message": "Ciampino, à Rome, est l'un des plus anciens aéroports du monde encore en service : il servait déjà aux dirigeables pendant la Première Guerre mondiale. Faites-y escale.",
+   "arrivee": "Posé à Ciampino, aux portes de Rome."
+  },
+  {
+   "icao": "LECU",
+   "nom": "Cuatro Vientos",
+   "accroche": "le premier aérodrome militaire d'Espagne, ouvert en 1911",
+   "message": "Cuatro Vientos, à Madrid, fut en 1911 le premier aérodrome militaire espagnol, berceau de l'aviation du pays. Le musée de l'Air y est installé. Faites-y escale.",
+   "arrivee": "Posé à Cuatro Vientos, là où l'Espagne a appris à voler."
+  },
+  {
+   "icao": "YLRE",
+   "nom": "Longreach",
+   "accroche": "le premier foyer de Qantas, dont le hangar de 1922 est toujours debout",
+   "message": "Qantas est née en 1920 dans l'Outback du Queensland et s'installa à Longreach ; le hangar où furent assemblés ses premiers avions est devenu un musée. Faites-y escale.",
+   "arrivee": "Posé à Longreach. Une des plus grandes compagnies du monde a commencé dans ce hangar."
+  },
+  {
+   "icao": "KEYW",
+   "nom": "Key West",
+   "accroche": "le départ du premier vol régulier de Pan Am, vers La Havane, en 1927",
+   "message": "Le 28 octobre 1927, Pan American assurait son premier vol régulier, de Key West à La Havane, avec du courrier. Faites-y escale.",
+   "arrivee": "Posé à Key West. Pan Am a commencé ici, par un saut de 90 milles au-dessus du détroit de Floride."
+  },
+  {
+   "icao": "KOSH",
+   "nom": "Oshkosh",
+   "accroche": "le terrain du plus grand rassemblement aéronautique du monde, chaque été depuis 1970",
+   "message": "Chaque été depuis 1970, Oshkosh accueille l'AirVenture de l'EAA, le plus grand rassemblement aéronautique du monde : pendant une semaine, sa tour devient l'une des plus actives de la planète. Faites-y escale.",
+   "arrivee": "Posé à Oshkosh. En juillet, il faudrait atterrir sur un point de couleur, au milieu de milliers d'avions."
+  }
+ ],
+ "helene": [
+  {
+   "icao": "TNCS",
+   "nom": "Saba",
+   "accroche": "une des pistes commerciales les plus courtes du monde, à peine 400 m entre deux falaises",
+   "message": "Saba est sur ton chemin. Sa piste fait à peine 400 mètres, une des plus courtes du monde pour des vols réguliers, avec la mer et la falaise à chaque bout. C'est là que je veux voir ton toucher. Pose-toi à Saba, et en douceur.",
+   "arrivee": "Posé à Saba. Sur une piste pareille, il n'y a pas de remise des gaz élégante : il y a ceux qui s'arrêtent, et les autres."
+  },
+  {
+   "icao": "L06",
+   "nom": "Furnace Creek",
+   "accroche": "l'aérodrome le plus bas d'Amérique du Nord, à 210 pieds sous le niveau de la mer",
+   "message": "Furnace Creek, dans la vallée de la Mort, est l'aérodrome le plus bas d'Amérique du Nord : 210 pieds sous le niveau de la mer. Un record, et un piège : l'air brûlant y porte mal. Va t'y poser, proprement.",
+   "arrivee": "Posé sous le niveau de la mer. Note-le dans ton carnet : ce record-là, peu de pilotes de tour du monde l'ont."
+  },
+  {
+   "icao": "KMHV",
+   "nom": "Mojave",
+   "accroche": "le terrain de Burt Rutan, où naquirent le Voyager du tour du monde sans escale de 1986 et SpaceShipOne",
+   "message": "Mojave est le terrain des records. C'est là que Burt Rutan a construit le Voyager, qui a bouclé en 1986 le premier tour du monde sans escale ni ravitaillement, et d'où SpaceShipOne est parti en 2004 pour le premier vol spatial privé habité. Tu fais un tour du monde : va saluer celui-là.",
+   "arrivee": "Posé à Mojave. Dick Rutan et Jeana Yeager ont tenu neuf jours dans un cockpit grand comme un placard. Ton tour à toi a des escales : profite-en, mais ne le dis à personne ici."
+  },
+  {
+   "icao": "EGPR",
+   "nom": "Barra",
+   "accroche": "la seule plage du monde où atterrissent des vols réguliers, selon les marées",
+   "message": "Barra, dans les Hébrides, est la seule plage du monde où des vols réguliers se posent, entre deux marées. Si tu veux un toucher dont on parle, c'est là.",
+   "arrivee": "Posé sur la plage de Barra. Les horaires de vol suivent la marée : ici, c'est la mer qui fait le planning."
+  },
+  {
+   "icao": "VNLK",
+   "nom": "Lukla",
+   "accroche": "la piste en pente de 527 m au pied de l'Everest, à 2 845 m d'altitude",
+   "message": "Lukla. Une piste de 527 mètres, en pente, à 2 845 mètres d'altitude, un mur au bout et un ravin au début : pas de remise des gaz possible. C'est là que je veux voir ton toucher.",
+   "arrivee": "Posé à Lukla. Tu viens d'atterrir sur la piste que tous les pilotes de montagne citent en premier."
+  },
+  {
+   "icao": "LFLJ",
+   "nom": "Courchevel",
+   "accroche": "l'altiport à la piste de 537 m et 18,5 % de pente",
+   "message": "L'altiport de Courchevel : 537 mètres de piste et une pente de 18,5 %. On y monte pour se poser, on y descend pour décoller. Montre-moi ce que tu vaux.",
+   "arrivee": "Posé à Courchevel. En montagne, le toucher se fait en montée : tu viens de l'apprendre."
+  },
+  {
+   "icao": "TFFJ",
+   "nom": "Saint-Barthélemy",
+   "accroche": "la piste courte qu'on aborde en plongeant derrière une colline",
+   "message": "Saint-Barthélemy : une piste courte qui finit sur une plage, qu'on aborde en plongeant derrière une colline au-dessus d'un rond-point. Les pilotes y ont une qualification spéciale. Pose-toi là-bas.",
+   "arrivee": "Posé à Saint-Barth. La plongée au-dessus du col, puis la plage au bout : tu t'en souviendras."
+  },
+  {
+   "icao": "ZUDC",
+   "nom": "Daocheng Yading",
+   "accroche": "l'aéroport civil le plus haut du monde, à 4 411 m",
+   "message": "Daocheng Yading, à 4 411 mètres, est l'aéroport civil le plus haut du monde. À cette altitude, l'avion porte mal et freine mal. Un record t'attend.",
+   "arrivee": "Posé à 4 411 mètres. Respire doucement : ton avion aussi a manqué d'air."
+  },
+  {
+   "icao": "ZUBD",
+   "nom": "Qamdo Bamda",
+   "accroche": "la plus longue piste publique du monde, à plus de 4 300 m d'altitude",
+   "message": "Qamdo Bamda, au Tibet, a l'une des plus longues pistes publiques du monde, et elle est à plus de 4 300 mètres d'altitude. Il fallait bien ça. Va voir.",
+   "arrivee": "Posé à Bamda. Cinq kilomètres de piste, et tu n'en as utilisé qu'un bout."
+  },
+  {
+   "icao": "SLLP",
+   "nom": "La Paz El Alto",
+   "accroche": "l'un des plus hauts aéroports internationaux du monde, à 4 061 m",
+   "message": "El Alto, au-dessus de La Paz, est à 4 061 mètres, l'un des plus hauts aéroports internationaux du monde. Vitesse vraie élevée, distances d'arrêt longues : soigne ton approche.",
+   "arrivee": "Posé à El Alto. À cette altitude, tout va plus vite que ce qu'affiche l'anémomètre."
+  },
+  {
+   "icao": "KLXV",
+   "nom": "Leadville",
+   "accroche": "l'aérodrome public le plus haut d'Amérique du Nord, à 3 026 m",
+   "message": "Leadville, dans le Colorado, est l'aérodrome public le plus haut d'Amérique du Nord : 3 026 mètres. On y délivre un certificat aux pilotes qui s'y posent. Va le chercher.",
+   "arrivee": "Posé à Leadville. Demande ton certificat, tu l'as mérité."
+  },
+  {
+   "icao": "EGEW",
+   "nom": "Westray",
+   "accroche": "le terminus du plus court vol régulier du monde, moins de deux minutes",
+   "message": "Entre Westray et Papa Westray, aux Orcades, se fait le plus court vol régulier du monde : moins de deux minutes. Pose-toi à Westray, et proprement.",
+   "arrivee": "Posé à Westray. Ici, le record se compte en secondes."
+  },
+  {
+   "icao": "YBUD",
+   "nom": "Bundaberg",
+   "accroche": "la ville de Bert Hinkler, premier vol en solitaire d'Angleterre en Australie en 1928",
+   "message": "Bundaberg est la ville de Bert Hinkler, qui relia seul l'Angleterre à l'Australie en 1928, un record de quinze jours et demi. Le musée Hinkler y est installé. Pose-toi là-bas.",
+   "arrivee": "Posé chez Hinkler. Quinze jours seul, en 1928. Garde ça en tête quand tu te plains de la fatigue."
+  },
+  {
+   "icao": "KTRM",
+   "nom": "Jacqueline Cochran",
+   "accroche": "le terrain qui porte le nom de la première femme à franchir le mur du son, en 1953",
+   "message": "L'aérodrome de Thermal porte le nom de Jacqueline Cochran, première femme à franchir le mur du son en 1953, détentrice de plus de records que quiconque à son époque. Pose-toi là-bas, pour elle.",
+   "arrivee": "Posé chez Cochran. Une femme qui collectionnait les records comme d'autres les timbres."
+  },
+  {
+   "icao": "CHG2",
+   "nom": "Harbour Grace",
+   "accroche": "la piste d'où Amelia Earhart partit seule au-dessus de l'Atlantique en 1932",
+   "message": "Harbour Grace, à Terre-Neuve : c'est de cette piste en terre qu'Amelia Earhart décolla le 20 mai 1932 pour devenir la première femme à traverser seule l'Atlantique. Pose-toi là-bas, et en douceur.",
+   "arrivee": "Posé à Harbour Grace. Earhart avait une jauge de carburant qui fuyait et un altimètre en panne ; elle a quand même réussi."
+  },
+  {
+   "icao": "LPMA",
+   "nom": "Madère",
+   "accroche": "la piste prolongée sur pilotis, au bord de l'océan et des falaises",
+   "message": "La piste de Madère a été prolongée au-dessus de la mer sur des centaines de piliers, entre la falaise et l'océan. Les vents y sont traîtres. Pose-toi là-bas.",
+   "arrivee": "Posé à Madère. Une piste sur pilotis, et tu l'as tenue."
+  }
+ ],
+ "ravi": [
+  {
+   "icao": "MHTG",
+   "nom": "Toncontín",
+   "accroche": "l'approche de Tegucigalpa, réputée l'une des plus délicates des Amériques",
+   "message": "Toncontín, à Tegucigalpa, a l'une des approches les plus exigeantes des Amériques : virage serré en finale entre les collines, piste courte en altitude. Les équipages de ligne s'y préparent spécialement. Posez-vous-y, et sans le moindre écart.",
+   "arrivee": "Posé à Toncontín. Vous comprenez maintenant pourquoi les compagnies y envoient leurs commandants les plus expérimentés."
+  },
+  {
+   "icao": "PAJN",
+   "nom": "Juneau",
+   "accroche": "l'approche du chenal de Gastineau, entre les montagnes, réputée parmi les plus difficiles des États-Unis",
+   "message": "Juneau est sur votre route. L'approche suit le chenal de Gastineau entre des montagnes qui tombent dans la mer, souvent sous la pluie et le vent : une des plus difficiles des États-Unis. Faites-y escale, avec la rigueur d'un vol de ligne.",
+   "arrivee": "Posé à Juneau. Le relief, la météo, le chenal : ici, la discipline n'est pas une option."
+  },
+  {
+   "icao": "KTEB",
+   "nom": "Teterboro",
+   "accroche": "le terrain d'affaires de New York, sous l'espace aérien le plus chargé d'Amérique",
+   "message": "Teterboro, à deux pas de Manhattan, est le grand terrain d'affaires de New York, coincé sous les trajectoires de trois aéroports internationaux. Phraséologie, altitudes, trajectoires : rien ne pardonne. Faites-y escale.",
+   "arrivee": "Posé à Teterboro. Si vous avez tenu vos altitudes là-dessus, vous pouvez voler n'importe où."
+  },
+  {
+   "icao": "OMDB",
+   "nom": "Dubaï",
+   "accroche": "l'aéroport le plus fréquenté du monde pour le trafic international",
+   "message": "Dubaï International est l'aéroport le plus fréquenté du monde en passagers internationaux. Un petit avion y est une fourmi entre les gros-porteurs : radio impeccable, séparation impeccable. Faites-y escale, comme en ligne.",
+   "arrivee": "Posé à Dubaï, au milieu des A380. Bravo : on ne vous a pas entendu hésiter à la radio."
+  },
+  {
+   "icao": "VQPR",
+   "nom": "Paro",
+   "accroche": "l'aéroport du Bhoutan, où seule une poignée de pilotes est autorisée à se poser",
+   "message": "Paro, au Bhoutan : une vallée étroite, des sommets de 5 000 mètres, une approche à vue entre les montagnes. Seule une poignée de pilotes de ligne y est qualifiée. Montrez-moi que vous en seriez.",
+   "arrivee": "Posé à Paro. Peu de commandants de bord peuvent en dire autant."
+  },
+  {
+   "icao": "LPMA",
+   "nom": "Madère",
+   "accroche": "la piste au bord de l'océan, aux vents tournants, où les équipages se qualifient spécialement",
+   "message": "Madère est un terrain où les équipages de ligne se qualifient spécialement : falaises, vents tournants, piste au bord de l'océan. Faites-y escale, avec méthode.",
+   "arrivee": "Posé à Madère. Les vents de la falaise ne vous ont pas surpris : bon briefing."
+  },
+  {
+   "icao": "LOWI",
+   "nom": "Innsbruck",
+   "accroche": "l'approche dans la vallée de l'Inn, entre des sommets de plus de 2 000 m",
+   "message": "Innsbruck se gagne en suivant la vallée de l'Inn, entre des sommets qui dépassent 2 000 mètres, souvent avec le foehn. Faites-y escale, et suivez la procédure à la lettre.",
+   "arrivee": "Posé à Innsbruck. La vallée, le relief, le vent : tout était dans le briefing."
+  },
+  {
+   "icao": "VNKT",
+   "nom": "Katmandou",
+   "accroche": "l'approche entre les collines de la vallée de Katmandou",
+   "message": "Katmandou est au fond d'une cuvette entourée de collines, avec des procédures exigeantes et une météo de mousson. Faites-y escale.",
+   "arrivee": "Posé à Katmandou. Les collines sont plus proches qu'elles n'en ont l'air sur la carte."
+  },
+  {
+   "icao": "NZWN",
+   "nom": "Wellington",
+   "accroche": "l'aéroport des vents du détroit de Cook",
+   "message": "Wellington est réputé pour ses vents : le détroit de Cook canalise les dépressions du sud, et les atterrissages en travers y sont la règle. Faites-y escale.",
+   "arrivee": "Posé à Wellington. Le vent de travers de Wellington est un rite de passage."
+  },
+  {
+   "icao": "LSZA",
+   "nom": "Lugano",
+   "accroche": "l'approche plongeante entre les montagnes au-dessus du lac",
+   "message": "Lugano impose une approche à forte pente entre les montagnes, au-dessus du lac. Faites-y escale, stabilisé.",
+   "arrivee": "Posé à Lugano. Forte pente, approche stabilisée : c'est tout l'art."
+  },
+  {
+   "icao": "LSGS",
+   "nom": "Sion",
+   "accroche": "la piste au fond de la vallée du Rhône, cernée par les Alpes",
+   "message": "Sion est au fond de la vallée du Rhône, cernée par des sommets de 3 000 mètres. Faites-y escale.",
+   "arrivee": "Posé à Sion. Les Alpes de chaque côté : on ne s'y approche pas au hasard."
+  },
+  {
+   "icao": "LFKC",
+   "nom": "Calvi",
+   "accroche": "l'aéroport corse entre la mer et la montagne, classé difficile pour les équipages",
+   "message": "Calvi est coincé entre la mer et la montagne ; les équipages de ligne doivent y être spécialement formés. Faites-y escale.",
+   "arrivee": "Posé à Calvi. Le relief de la Balagne pardonne peu."
+  },
+  {
+   "icao": "KASE",
+   "nom": "Aspen",
+   "accroche": "l'aéroport de montagne d'Aspen, réputé l'un des plus délicats des États-Unis",
+   "message": "Aspen est au fond d'une vallée des Rocheuses, à près de 2 400 mètres, avec une seule direction d'approche praticable. Faites-y escale.",
+   "arrivee": "Posé à Aspen. Une vallée, une piste, une seule façon d'y arriver."
+  },
+  {
+   "icao": "LGSK",
+   "nom": "Skiathos",
+   "accroche": "la piste courte que les avions abordent au ras de la route et de la mer",
+   "message": "Skiathos a une piste courte que les avions de ligne abordent au ras de la mer et d'une route. Faites-y escale, précisément.",
+   "arrivee": "Posé à Skiathos. Les spectateurs de la route ont eu leur photo."
+  },
+  {
+   "icao": "VILH",
+   "nom": "Leh",
+   "accroche": "l'aéroport du Ladakh, à plus de 3 200 m, dans la vallée de l'Indus",
+   "message": "Leh, au Ladakh, est à plus de 3 200 mètres dans la vallée de l'Indus ; les vols de ligne s'y font le matin, avant que le vent ne se lève. Faites-y escale.",
+   "arrivee": "Posé à Leh. L'Himalaya tout autour, et un avion qui porte mal : bien joué."
+  }
+ ],
+ "mike": [
+  {
+   "icao": "KIPT",
+   "nom": "Williamsport",
+   "accroche": "la ville des moteurs Lycoming, construits ici depuis 1929",
+   "message": "Williamsport, c'est Lycoming. Les moteurs d'avion léger y sortent d'usine depuis 1929 ; des générations d'avions légers volent avec un moteur sorti d'ici. Fais-y escale, et ménage ta mécanique jusque-là.",
+   "arrivee": "Posé à Williamsport. Des générations de moteurs d'avions légers sont nées dans ces ateliers. Respect."
+  },
+  {
+   "icao": "KBFI",
+   "nom": "Boeing Field",
+   "accroche": "le berceau de Boeing à Seattle et le Museum of Flight",
+   "message": "Boeing Field, à Seattle, c'est le berceau de Boeing, fondé ici en 1916. Le Museum of Flight y garde la grange rouge des débuts. Fais-y escale, et arrive avec un moteur qui tourne rond.",
+   "arrivee": "Posé à Boeing Field. Tout a commencé dans une grange en bois au bord de l'eau, pas loin d'ici."
+  },
+  {
+   "icao": "VOBG",
+   "nom": "Bangalore HAL",
+   "accroche": "le terrain d'Hindustan Aeronautics, fondée en 1940",
+   "message": "Le vieil aéroport de Bangalore est le terrain d'Hindustan Aeronautics, fondée en 1940 : toute l'industrie aéronautique indienne est partie d'ici. Fais-y escale, et soigne ton régime jusque-là.",
+   "arrivee": "Posé chez HAL. Des avions de chasse aux hélicoptères, tout ce que l'Inde a construit a volé au-dessus de cette piste."
+  },
+  {
+   "icao": "WSSL",
+   "nom": "Seletar",
+   "accroche": "le pôle aéronautique de Singapour, où Rolls-Royce assemble des moteurs Trent",
+   "message": "Seletar est devenu le pôle aéronautique de Singapour : ateliers de maintenance, et une usine Rolls-Royce qui y assemble des réacteurs Trent depuis 2012. Fais-y escale, avec une mécanique propre.",
+   "arrivee": "Posé à Seletar. Ici, on démonte des réacteurs de gros-porteurs comme toi tu fais une vidange. Respect."
+  },
+  {
+   "icao": "KTUS",
+   "nom": "Tucson",
+   "accroche": "le voisin du « cimetière » de Davis-Monthan, le plus grand parc d'avions stockés du monde",
+   "message": "À Tucson, la base de Davis-Monthan abrite le Boneyard, le plus grand parc d'avions stockés du monde : des milliers de cellules au soleil du désert, qu'on démonte pièce par pièce. Le musée Pima est juste à côté. Fais-y escale.",
+   "arrivee": "Posé à Tucson. Le Boneyard, c'est un magasin de pièces détachées de la taille d'une ville."
+  },
+  {
+   "icao": "KBFM",
+   "nom": "Mobile",
+   "accroche": "la ville des moteurs Continental et d'une chaîne d'assemblage Airbus",
+   "message": "Mobile, en Alabama, c'est la maison des moteurs Continental, et une chaîne d'assemblage d'Airbus A320 tourne à Brookley. Fais-y escale.",
+   "arrivee": "Posé à Mobile. Moteurs à pistons d'un côté, avions de ligne de l'autre : la mécanique sous toutes ses formes."
+  },
+  {
+   "icao": "KICT",
+   "nom": "Wichita",
+   "accroche": "la « capitale mondiale de l'aviation », berceau de Cessna, Beechcraft et Learjet",
+   "message": "Wichita se fait appeler la capitale mondiale de l'aviation : Cessna, Beechcraft et Learjet y sont nés. Fais-y escale.",
+   "arrivee": "Posé à Wichita. Il y a de bonnes chances qu'un des avions sur ce parking soit né à quelques kilomètres."
+  },
+  {
+   "icao": "KPAE",
+   "nom": "Everett",
+   "accroche": "l'usine Boeing des gros-porteurs, le plus grand bâtiment du monde en volume",
+   "message": "À Everett, Boeing assemble ses gros-porteurs dans le plus grand bâtiment du monde en volume. Fais-y escale.",
+   "arrivee": "Posé à Paine Field. Les portes des halls Boeing sont plus grandes que des terrains de foot."
+  },
+  {
+   "icao": "LFBO",
+   "nom": "Toulouse",
+   "accroche": "la capitale d'Airbus et de ses chaînes d'assemblage",
+   "message": "Toulouse, c'est Airbus : chaînes d'assemblage, essais en vol, Beluga qui arrivent avec des tronçons de fuselage. Fais-y escale.",
+   "arrivee": "Posé à Toulouse. Si tu vois passer un Beluga, il transporte des morceaux d'avion."
+  },
+  {
+   "icao": "EDHI",
+   "nom": "Hambourg-Finkenwerder",
+   "accroche": "l'usine Airbus de Hambourg et sa chaîne d'A320",
+   "message": "Finkenwerder est l'usine Airbus de Hambourg, avec sa propre piste au bord de l'Elbe. Fais-y escale si on te laisse entrer.",
+   "arrivee": "Posé à Finkenwerder. Une usine avec une piste au bout : le rêve de tout mécano."
+  },
+  {
+   "icao": "LOLW",
+   "nom": "Wels",
+   "accroche": "le terrain voisin de Gunskirchen, où sont fabriqués les moteurs Rotax",
+   "message": "À deux pas de Wels, l'usine de Gunskirchen fabrique les moteurs Rotax qui équipent une grande partie des ULM et des avions légers récents. Fais-y escale.",
+   "arrivee": "Posé à Wels. Les Rotax naissent juste à côté."
+  },
+  {
+   "icao": "LOAN",
+   "nom": "Wiener Neustadt",
+   "accroche": "la maison de Diamond Aircraft",
+   "message": "Wiener Neustadt est la maison de Diamond Aircraft, qui y construit ses avions en composite. Fais-y escale.",
+   "arrivee": "Posé chez Diamond. Du composite partout : pas une seule tôle rivetée."
+  },
+  {
+   "icao": "CYHU",
+   "nom": "Saint-Hubert",
+   "accroche": "le terrain de Pratt & Whitney Canada, motoriste des turbopropulseurs PT6",
+   "message": "Saint-Hubert, près de Montréal, est le terrain de Pratt & Whitney Canada, qui a créé le PT6, la turbine de milliers d'avions de brousse et d'affaires. Fais-y escale.",
+   "arrivee": "Posé à Saint-Hubert. Le PT6 est né par ici : la turbine la plus répandue du monde dans sa catégorie."
+  },
+  {
+   "icao": "KDLH",
+   "nom": "Duluth",
+   "accroche": "la maison de Cirrus Aircraft",
+   "message": "Duluth, au bord du lac Supérieur, est la maison de Cirrus, les avions légers avec parachute de cellule. Fais-y escale.",
+   "arrivee": "Posé à Duluth. Un avion livré avec son parachute : la sécurité vue par des mécaniciens."
+  },
+  {
+   "icao": "LSZC",
+   "nom": "Buochs",
+   "accroche": "le terrain de l'usine Pilatus, au bord du lac des Quatre-Cantons",
+   "message": "À Stans et Buochs, Pilatus construit ses PC-12 et PC-24 au pied des Alpes. Fais-y escale.",
+   "arrivee": "Posé chez Pilatus. Des avions conçus pour les pistes courtes, construits à côté des montagnes."
+  },
+  {
+   "icao": "SBSJ",
+   "nom": "São José dos Campos",
+   "accroche": "la maison d'Embraer, troisième avionneur civil du monde",
+   "message": "São José dos Campos est la maison d'Embraer, avec son centre technique aérospatial. Fais-y escale.",
+   "arrivee": "Posé chez Embraer. Le Brésil construit des avions de ligne depuis cette ville."
+  },
+  {
+   "icao": "EGBP",
+   "nom": "Kemble",
+   "accroche": "le terrain où l'on démonte les avions de ligne en fin de vie",
+   "message": "À Kemble, dans le Gloucestershire, on démonte les avions de ligne en fin de carrière pour en récupérer les pièces. Fais-y escale.",
+   "arrivee": "Posé à Kemble. Ici, un avion de ligne finit en milliers de pièces détachées."
+  },
+  {
+   "icao": "LETL",
+   "nom": "Teruel",
+   "accroche": "le plus grand parc de stockage et de démontage d'avions d'Europe",
+   "message": "Teruel, en Espagne, est devenu le plus grand centre de stockage et de démontage d'avions d'Europe, à l'air sec du plateau. Fais-y escale.",
+   "arrivee": "Posé à Teruel. Des rangées d'avions de ligne qui attendent leur sort."
+  },
+  {
+   "icao": "YBAS",
+   "nom": "Alice Springs",
+   "accroche": "le parc de stockage d'avions au cœur du désert australien",
+   "message": "Alice Springs abrite un parc de stockage d'avions de ligne : l'air sec du centre de l'Australie les garde sans rouille. Fais-y escale.",
+   "arrivee": "Posé à Alice Springs. Le désert, meilleur ami des mécaniciens pour garder un avion."
+  },
+  {
+   "icao": "HAAB",
+   "nom": "Addis-Abeba",
+   "accroche": "la base de maintenance d'Ethiopian Airlines, la plus grande d'Afrique",
+   "message": "Ethiopian Airlines entretient à Addis-Abeba sa flotte et celle d'autres compagnies, dans ce qui est présenté comme le plus grand centre de maintenance d'Afrique. Fais-y escale.",
+   "arrivee": "Posé à Addis. Des gros-porteurs en révision complète, à 2 300 mètres d'altitude."
+  },
+  {
+   "icao": "OMDB",
+   "nom": "Dubaï",
+   "accroche": "le centre d'ingénierie d'Emirates, un des plus grands ateliers de gros-porteurs du monde",
+   "message": "À Dubaï, le centre d'ingénierie d'Emirates entretient la plus grande flotte d'A380 et de 777 au monde. Fais-y escale.",
+   "arrivee": "Posé à Dubaï. Changer un moteur d'A380, c'est leur routine."
+  },
+  {
+   "icao": "RJNA",
+   "nom": "Nagoya",
+   "accroche": "le berceau de l'industrie aéronautique japonaise, où fut conçu le chasseur Zéro",
+   "message": "Nagoya est le cœur de l'industrie aéronautique japonaise : c'est là que Mitsubishi a conçu le chasseur Zéro, et des pièces de Boeing y sont encore fabriquées. Fais-y escale.",
+   "arrivee": "Posé à Nagoya. Les ingénieurs d'ici ont dessiné des avions qui ont marqué l'histoire, pour le meilleur et pour le pire."
+  }
+ ],
+ "tomas": [
+  {
+   "icao": "MRSN",
+   "nom": "Sirena",
+   "accroche": "la piste en herbe de la station Sirena, au cœur du parc national du Corcovado",
+   "message": "La station Sirena, au cœur du Corcovado, n'est accessible qu'à pied, en bateau ou par sa petite piste en herbe. Le Corcovado est une des zones les plus riches en biodiversité de la planète. Pose-toi là-bas. La vraie aventure commence où la route s'arrête.",
+   "arrivee": "Posé à Sirena. Écoute : ce bruit, ce sont les singes hurleurs. Bienvenue au bout du monde."
+  },
+  {
+   "icao": "PAMX",
+   "nom": "McCarthy",
+   "accroche": "la piste au bout de la route, porte du parc Wrangell-Saint-Élie et des mines de Kennecott",
+   "message": "McCarthy, c'est la piste au bout de la route : la porte du parc Wrangell-Saint-Élie, le plus grand des États-Unis, et des mines de cuivre abandonnées de Kennecott. Pose-toi là-bas.",
+   "arrivee": "Posé à McCarthy. Les bâtiments rouges de Kennecott sont là-haut. Un siècle plus tôt, tout le cuivre partait d'ici."
+  },
+  {
+   "icao": "5Z5",
+   "nom": "Kantishna",
+   "accroche": "la piste au fond du parc national du Denali",
+   "message": "Kantishna est au fond du parc du Denali, au bout de la seule route du parc. Le Denali, plus haut sommet d'Amérique du Nord, est juste en face. Pose-toi là-bas.",
+   "arrivee": "Posé à Kantishna. Lève les yeux : si les nuages le permettent, c'est le Denali."
+  },
+  {
+   "icao": "L41",
+   "nom": "Marble Canyon",
+   "accroche": "la piste de Lees Ferry, au départ des descentes du Grand Canyon",
+   "message": "Marble Canyon, c'est le terrain de Lees Ferry, d'où partent les descentes du Colorado dans le Grand Canyon. Pose-toi là-bas.",
+   "arrivee": "Posé à Marble Canyon. D'ici, il faut deux semaines de rafting pour traverser le Grand Canyon."
+  },
+  {
+   "icao": "W95",
+   "nom": "Ocracoke",
+   "accroche": "l'île des Outer Banks où le pirate Barbe-Noire trouva la mort en 1718",
+   "message": "Ocracoke est une île des Outer Banks qu'on rejoint en bac ou en avion. C'est là que le pirate Barbe-Noire a été tué en 1718. Pose-toi là-bas.",
+   "arrivee": "Posé à Ocracoke. Barbe-Noire n'avait pas de piste, lui."
+  },
+  {
+   "icao": "SAWH",
+   "nom": "Ushuaïa",
+   "accroche": "la ville du bout du monde, face au canal Beagle",
+   "message": "Ushuaïa se dit la ville la plus australe du monde, face au canal Beagle et aux montagnes de la Terre de Feu. Pose-toi là-bas.",
+   "arrivee": "Posé au bout du monde. Plus loin, c'est l'Antarctique."
+  },
+  {
+   "icao": "SCGZ",
+   "nom": "Puerto Williams",
+   "accroche": "la piste de l'île Navarino, porte du cap Horn",
+   "message": "Puerto Williams, sur l'île Navarino, est encore plus au sud qu'Ushuaïa, à deux pas du cap Horn. Pose-toi là-bas.",
+   "arrivee": "Posé à Puerto Williams. Le cap Horn est juste derrière ces îles."
+  },
+  {
+   "icao": "SCIP",
+   "nom": "île de Pâques",
+   "accroche": "l'île des moaï, à plus de 3 500 km du continent",
+   "message": "Mataveri, sur l'île de Pâques, est l'un des aéroports les plus isolés du monde, à plus de 3 500 kilomètres des côtes chiliennes. Les moaï t'attendent. Pose-toi là-bas.",
+   "arrivee": "Posé sur l'île de Pâques. Le plus proche voisin habité est à des centaines de kilomètres."
+  },
+  {
+   "icao": "YBDV",
+   "nom": "Birdsville",
+   "accroche": "la piste du bout de l'Outback, au bord du désert de Simpson",
+   "message": "Birdsville est un village de l'Outback au bord du désert de Simpson ; une fois par an, les avions de toute l'Australie y viennent pour les courses. Pose-toi là-bas.",
+   "arrivee": "Posé à Birdsville. Va boire un verre au pub, c'est la tradition."
+  },
+  {
+   "icao": "YCBP",
+   "nom": "Coober Pedy",
+   "accroche": "la ville minière des opales, où l'on vit sous terre",
+   "message": "Coober Pedy, la ville des opales : il y fait si chaud que les habitants vivent dans des maisons creusées sous terre. Pose-toi là-bas.",
+   "arrivee": "Posé à Coober Pedy. Ici, même les églises sont souterraines."
+  },
+  {
+   "icao": "FBMN",
+   "nom": "Maun",
+   "accroche": "la porte du delta de l'Okavango",
+   "message": "Maun est la porte du delta de l'Okavango : de là, des dizaines de petites pistes de brousse desservent les camps du delta. Pose-toi là-bas.",
+   "arrivee": "Posé à Maun. Le delta commence à quelques minutes de vol."
+  },
+  {
+   "icao": "HTSN",
+   "nom": "Seronera",
+   "accroche": "la piste au cœur du Serengeti",
+   "message": "Seronera est une piste en terre au cœur du Serengeti. Attention aux animaux sur la piste. Pose-toi là-bas.",
+   "arrivee": "Posé au Serengeti. Vérifie qu'aucune girafe ne traverse avant de rouler."
+  },
+  {
+   "icao": "HKKE",
+   "nom": "Keekorok",
+   "accroche": "la piste en terre de la réserve du Masai Mara",
+   "message": "Keekorok est une piste en terre au milieu du Masai Mara. Pose-toi là-bas.",
+   "arrivee": "Posé dans le Mara. Bienvenue chez les grands animaux."
+  },
+  {
+   "icao": "ENSB",
+   "nom": "Longyearbyen",
+   "accroche": "l'aéroport le plus au nord du monde avec des vols réguliers",
+   "message": "Longyearbyen, au Svalbard, est l'aéroport le plus au nord du monde avec des vols réguliers. Ours polaires compris. Pose-toi là-bas.",
+   "arrivee": "Posé au Svalbard. Ne sors pas de la ville sans quelqu'un d'armé : les ours ne plaisantent pas."
+  },
+  {
+   "icao": "CYRB",
+   "nom": "Resolute Bay",
+   "accroche": "la piste en gravier de l'Arctique canadien, base des expéditions vers le pôle",
+   "message": "Resolute Bay est une piste en gravier au cœur de l'Arctique canadien, point de départ des expéditions vers le pôle Nord. Pose-toi là-bas.",
+   "arrivee": "Posé à Resolute. Presque personne ne vient jusqu'ici."
+  },
+  {
+   "icao": "CYEV",
+   "nom": "Inuvik",
+   "accroche": "la ville au-delà du cercle polaire, au bord du delta du Mackenzie",
+   "message": "Inuvik est au-delà du cercle polaire, au bord du delta du Mackenzie. Pose-toi là-bas.",
+   "arrivee": "Posé à Inuvik. Ici, le soleil ne se couche pas en été."
+  },
+  {
+   "icao": "VNJS",
+   "nom": "Jomsom",
+   "accroche": "la piste de la vallée de la Kali Gandaki, entre les Annapurna et le Dhaulagiri",
+   "message": "Jomsom est dans la vallée de la Kali Gandaki, la gorge la plus profonde du monde, entre les Annapurna et le Dhaulagiri. Le vent s'y lève dès la fin de matinée. Pose-toi là-bas tôt.",
+   "arrivee": "Posé à Jomsom. Deux sommets de plus de 8 000 mètres de chaque côté."
+  },
+  {
+   "icao": "SEGS",
+   "nom": "Galápagos",
+   "accroche": "l'île de Baltra, porte des Galápagos",
+   "message": "Baltra est la porte des Galápagos : la piste a été construite par les Américains pendant la Seconde Guerre mondiale. Pose-toi là-bas.",
+   "arrivee": "Posé aux Galápagos. Darwin est passé par là avant toi."
+  },
+  {
+   "icao": "PALH",
+   "nom": "Lake Hood",
+   "accroche": "la piste en gravier de la plus grande base d'hydravions du monde",
+   "message": "Lake Hood, à Anchorage, est la plus grande base d'hydravions du monde, avec sa piste en gravier pour les avions à roues. Pose-toi là-bas.",
+   "arrivee": "Posé à Lake Hood. Ici, les avions de brousse sont aussi nombreux que les voitures."
+  }
+ ],
+ "kenji_doree": [
+  {
+   "icao": "KKLS",
+   "nom": "mont Saint Helens",
+   "site": {
+    "lat": 46.2,
+    "lon": -122.19,
+    "rayon_nm": 12
+   },
+   "accroche": "photo en vol du mont Saint Helens, le volcan décapité par l'éruption du 18 mai 1980",
+   "message": "Le mont Saint Helens est sur ta route. L'éruption du 18 mai 1980 lui a arraché tout son flanc nord ; à l'heure dorée, le cratère s'illumine de l'intérieur. Escale à Kelso, puis va le chercher. Je veux cette photo.",
+   "arrivee": "Je l'ai vue. Le cratère, la lumière rasante, ton aile au premier plan. Merci."
+  },
+  {
+   "icao": "KGCN",
+   "nom": "Grand Canyon",
+   "site": {
+    "lat": 36.1,
+    "lon": -112.1,
+    "rayon_nm": 15
+   },
+   "accroche": "photo en vol du Grand Canyon",
+   "message": "Le Grand Canyon. Au lever ou au coucher, les falaises passent du rouge au violet en quelques minutes. Fais escale au terrain du parc et vole quand le soleil est bas.",
+   "arrivee": "Le canyon en lumière rasante. Je n'ai rien à ajouter."
+  },
+  {
+   "icao": "PATK",
+   "nom": "Denali",
+   "site": {
+    "lat": 63.07,
+    "lon": -151.01,
+    "rayon_nm": 25
+   },
+   "accroche": "photo en vol du Denali, plus haut sommet d'Amérique du Nord",
+   "message": "Le Denali, 6 190 mètres, le plus haut sommet d'Amérique du Nord. Talkeetna est la base des vols qui vont le voir. Fais-y escale et rapporte-moi le sommet dans la lumière du soir.",
+   "arrivee": "Le Denali rose dans le soir. Tu as la photo que tout le monde rate à cause des nuages."
+  },
+  {
+   "icao": "LGSR",
+   "nom": "caldeira de Santorin",
+   "site": {
+    "lat": 36.4,
+    "lon": 25.4,
+    "rayon_nm": 8
+   },
+   "accroche": "photo en vol de la caldeira de Santorin",
+   "message": "Santorin est une caldeira, le cratère effondré d'un volcan dont l'éruption, il y a environ 3 600 ans, a marqué toute la Méditerranée. Au coucher du soleil, les falaises blanches s'embrasent. Escale à Santorin, puis vole au-dessus de la caldeira.",
+   "arrivee": "La caldeira au soleil couchant. Voilà pourquoi j'insistais."
+  },
+  {
+   "icao": "VCCS",
+   "nom": "rocher de Sigiriya",
+   "site": {
+    "lat": 7.957,
+    "lon": 80.76,
+    "rayon_nm": 8
+   },
+   "accroche": "photo en vol du rocher de Sigiriya, forteresse royale du Ve siècle",
+   "message": "Sigiriya est un rocher de près de 200 mètres où un roi cinghalais fit bâtir sa forteresse au Ve siècle. Il sort de la jungle comme une île. Escale au terrain voisin, et vole quand le soleil est bas.",
+   "arrivee": "Sigiriya dans la brume du matin, ou le rouge du soir : dans les deux cas, une image rare."
+  },
+  {
+   "icao": "PAGS",
+   "nom": "baie des Glaciers",
+   "site": {
+    "lat": 58.7,
+    "lon": -136.2,
+    "rayon_nm": 25
+   },
+   "accroche": "photo en vol de la baie des Glaciers",
+   "message": "La baie des Glaciers, en Alaska, s'est libérée de la glace en à peine plus de deux siècles. Les glaciers y tombent encore dans la mer. Escale à Gustavus, puis vole dans la baie quand la lumière est basse.",
+   "arrivee": "Les glaciers dans la lumière rasante. Tu commences à voir comme un photographe."
+  },
+  {
+   "icao": "RJNS",
+   "nom": "mont Fuji",
+   "accroche": "photo en vol du mont Fuji",
+   "message": "Le Fuji. Chez moi, on le photographie depuis des siècles, mais jamais assez depuis le ciel. Escale à Shizuoka, puis vole vers lui quand le soleil est bas.",
+   "arrivee": "Le Fuji en lumière rasante. Merci, sincèrement.",
+   "site": {
+    "lat": 35.36,
+    "lon": 138.73,
+    "rayon_nm": 20
+   }
+  },
+  {
+   "icao": "LSGS",
+   "nom": "Cervin",
+   "accroche": "photo en vol du Cervin",
+   "message": "Le Cervin, la pyramide parfaite des Alpes. À l'aube, son sommet s'allume avant tout le reste. Escale à Sion, puis va le chercher.",
+   "arrivee": "Le Cervin au premier rayon. C'est exactement ça.",
+   "site": {
+    "lat": 45.98,
+    "lon": 7.66,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "LFLP",
+   "nom": "mont Blanc",
+   "accroche": "photo en vol du mont Blanc",
+   "message": "Le mont Blanc, toit des Alpes. Au coucher, ses glaciers deviennent roses. Escale à Annecy, puis vole vers le massif.",
+   "arrivee": "Le mont Blanc rose du soir. Superbe.",
+   "site": {
+    "lat": 45.83,
+    "lon": 6.86,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "YAYE",
+   "nom": "Uluru",
+   "accroche": "photo en vol d'Uluru",
+   "message": "Uluru change de couleur à chaque minute du coucher de soleil. Escale à Ayers Rock, et vole autour à distance respectueuse : c'est un lieu sacré.",
+   "arrivee": "Uluru en feu dans le soir. Merci d'avoir gardé tes distances.",
+   "site": {
+    "lat": -25.34,
+    "lon": 131.04,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "HTKJ",
+   "nom": "Kilimandjaro",
+   "accroche": "photo en vol du Kilimandjaro",
+   "message": "Le Kilimandjaro au-dessus des nuages, au lever du jour. Escale à Kilimanjaro International, et va le chercher tôt.",
+   "arrivee": "Le Kili au-dessus de la mer de nuages. Une image rare.",
+   "site": {
+    "lat": -3.07,
+    "lon": 37.35,
+    "rayon_nm": 20
+   }
+  },
+  {
+   "icao": "SARI",
+   "nom": "chutes d'Iguazú",
+   "accroche": "photo en vol des chutes d'Iguazú",
+   "message": "Les chutes d'Iguazú, des centaines de cascades dans la jungle. Escale à Puerto Iguazú, et vole quand la lumière est basse.",
+   "arrivee": "Iguazú dans la brume dorée. Bravo.",
+   "site": {
+    "lat": -25.69,
+    "lon": -54.44,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "SAWC",
+   "nom": "glacier Perito Moreno",
+   "accroche": "photo en vol du glacier Perito Moreno",
+   "message": "Le Perito Moreno, un front de glace de 70 mètres qui tombe dans le lac. Escale à El Calafate, puis vole vers le glacier.",
+   "arrivee": "Le Perito Moreno au soleil bas. Je l'imprime en grand.",
+   "site": {
+    "lat": -50.47,
+    "lon": -73.05,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "VVCI",
+   "nom": "baie d'Along",
+   "accroche": "photo en vol de la baie d'Along",
+   "message": "La baie d'Along, des milliers d'îles de calcaire. Escale à Haiphong, et vole quand la brume du matin se lève.",
+   "arrivee": "Along dans la brume. Comme une estampe.",
+   "site": {
+    "lat": 20.91,
+    "lon": 107.18,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "VYBG",
+   "nom": "temples de Bagan",
+   "accroche": "photo en vol des temples de Bagan",
+   "message": "Bagan, des milliers de temples dans la plaine. Escale sur place, et vole à l'aube, quand les montgolfières se lèvent.",
+   "arrivee": "Bagan à l'aube. Je n'ai rien vu de plus beau cette année.",
+   "site": {
+    "lat": 21.17,
+    "lon": 94.86,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "VNLK",
+   "nom": "Everest",
+   "accroche": "photo en vol de l'Everest",
+   "message": "L'Everest. Escale à Lukla, et va le voir quand le soleil le touche à peine.",
+   "arrivee": "Le toit du monde en lumière rasante. Merci.",
+   "site": {
+    "lat": 27.99,
+    "lon": 86.93,
+    "rayon_nm": 20
+   }
+  },
+  {
+   "icao": "GMFK",
+   "nom": "dunes de Merzouga",
+   "accroche": "photo en vol des dunes de l'Erg Chebbi",
+   "message": "L'Erg Chebbi, des dunes de 150 mètres au bord du Sahara. Escale à Errachidia, et vole au coucher du soleil : les ombres font tout.",
+   "arrivee": "Les dunes et leurs ombres. Parfait.",
+   "site": {
+    "lat": 31.1,
+    "lon": -4.01,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "ENAL",
+   "nom": "fjord de Geiranger",
+   "accroche": "photo en vol du fjord de Geiranger",
+   "message": "Le Geirangerfjord, ses falaises et ses cascades. Escale à Ålesund, puis remonte le fjord en lumière rasante.",
+   "arrivee": "Geiranger au soir. Les Norvégiens ont de la chance.",
+   "site": {
+    "lat": 62.1,
+    "lon": 7.1,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "ENLK",
+   "nom": "îles Lofoten",
+   "accroche": "photo en vol des îles Lofoten",
+   "message": "Les Lofoten, des montagnes qui sortent de la mer. Escale à Leknes, et vole sous le soleil de minuit ou dans la lumière d'hiver.",
+   "arrivee": "Les Lofoten, sans un mot de plus.",
+   "site": {
+    "lat": 68.2,
+    "lon": 13.9,
+    "rayon_nm": 20
+   }
+  },
+  {
+   "icao": "BIHN",
+   "nom": "lagune de Jökulsárlón",
+   "accroche": "photo en vol de la lagune glaciaire de Jökulsárlón",
+   "message": "Jökulsárlón, une lagune pleine d'icebergs au pied du Vatnajökull. Escale à Höfn, et vole quand le soleil est bas.",
+   "arrivee": "Les icebergs dorés de Jökulsárlón. Merci.",
+   "site": {
+    "lat": 64.05,
+    "lon": -16.18,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "BGJN",
+   "nom": "fjord glacé d'Ilulissat",
+   "accroche": "photo en vol du fjord glacé d'Ilulissat",
+   "message": "Le fjord glacé d'Ilulissat, où le glacier le plus rapide du Groenland vêle ses icebergs. Escale à Ilulissat, et vole dans la lumière rasante.",
+   "arrivee": "Ilulissat en lumière rasante. Une des plus belles de ton tour.",
+   "site": {
+    "lat": 69.13,
+    "lon": -50.0,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "FVFA",
+   "nom": "chutes Victoria",
+   "accroche": "photo en vol des chutes Victoria",
+   "message": "Les chutes Victoria, la « fumée qui gronde ». Escale sur place, et vole en fin de journée, quand l'embrun s'allume.",
+   "arrivee": "Les chutes et leur arc-en-ciel. Magnifique.",
+   "site": {
+    "lat": -17.92,
+    "lon": 25.86,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "NZMC",
+   "nom": "Aoraki / mont Cook",
+   "accroche": "photo en vol d'Aoraki / mont Cook",
+   "message": "Aoraki, le mont Cook, toit de la Nouvelle-Zélande. Escale au pied, et vole quand le soleil touche la crête.",
+   "arrivee": "Aoraki dans le soir. Merci.",
+   "site": {
+    "lat": -43.59,
+    "lon": 170.14,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "NZMF",
+   "nom": "Milford Sound",
+   "accroche": "photo en vol de Milford Sound",
+   "message": "Milford Sound, un fjord aux falaises verticales. Escale sur place, et vole en début ou en fin de journée.",
+   "arrivee": "Milford Sound. Je le garde pour mon livre.",
+   "site": {
+    "lat": -44.64,
+    "lon": 167.9,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "NTTB",
+   "nom": "lagon de Bora-Bora",
+   "accroche": "photo en vol du lagon de Bora-Bora",
+   "message": "Le lagon de Bora-Bora au soleil couchant. Escale sur le motu, et vole autour de l'île.",
+   "arrivee": "Le lagon dans le soir. Les couleurs sont presque irréelles.",
+   "site": {
+    "lat": -16.5,
+    "lon": -151.74,
+    "rayon_nm": 8
+   }
+  }
+ ],
+ "kenji_nuit": [
+  {
+   "icao": "KVGT",
+   "nom": "Las Vegas",
+   "site": {
+    "lat": 36.11,
+    "lon": -115.17,
+    "rayon_nm": 10
+   },
+   "accroche": "photo en vol de nuit des lumières de Las Vegas",
+   "message": "Las Vegas, de nuit, vue d'avion : une tache de lumière au milieu d'un désert noir. Escale à North Las Vegas, décolle après le coucher du soleil, et ramène-moi le Strip.",
+   "arrivee": "Le Strip au milieu du noir. Exactement ce que je voulais."
+  },
+  {
+   "icao": "KVNY",
+   "nom": "Los Angeles",
+   "site": {
+    "lat": 34.05,
+    "lon": -118.25,
+    "rayon_nm": 15
+   },
+   "accroche": "photo en vol de nuit du tapis de lumières de Los Angeles",
+   "message": "Los Angeles de nuit, c'est un tapis de lumières jusqu'à l'horizon. Escale à Van Nuys, vole de nuit au-dessus de la ville.",
+   "arrivee": "Une grille de lumière à perte de vue. Belle prise."
+  },
+  {
+   "icao": "OMDW",
+   "nom": "Dubaï",
+   "site": {
+    "lat": 25.2,
+    "lon": 55.27,
+    "rayon_nm": 12
+   },
+   "accroche": "photo en vol de nuit des tours de Dubaï",
+   "message": "Dubaï la nuit, avec la Burj Khalifa qui dépasse tout. Escale à Al Maktoum, et vole au-dessus de la ville après le coucher du soleil.",
+   "arrivee": "Les tours de Dubaï dans la nuit. La ville la plus photographiée d'en haut, et tu as trouvé ton angle."
+  },
+  {
+   "icao": "RPLL",
+   "nom": "Manille",
+   "site": {
+    "lat": 14.6,
+    "lon": 120.98,
+    "rayon_nm": 12
+   },
+   "accroche": "photo en vol de nuit de la baie de Manille",
+   "message": "Manille la nuit : la baie, les lumières jusqu'aux volcans. Escale à Ninoy-Aquino, et vole de nuit au-dessus de la baie.",
+   "arrivee": "La baie de Manille illuminée. Merci pour celle-là."
+  },
+  {
+   "icao": "WSSL",
+   "nom": "Singapour",
+   "site": {
+    "lat": 1.29,
+    "lon": 103.85,
+    "rayon_nm": 10
+   },
+   "accroche": "photo en vol de nuit de la baie de Singapour",
+   "message": "Singapour la nuit, la baie, les bateaux au mouillage par centaines. Escale à Seletar, et vole de nuit.",
+   "arrivee": "Les lumières de Singapour et les bateaux au large. Superbe."
+  },
+  {
+   "icao": "RJTT",
+   "nom": "Tokyo",
+   "accroche": "photo en vol de nuit de Tokyo",
+   "message": "Tokyo la nuit, la plus grande ville du monde allumée jusqu'à l'horizon. Escale à Haneda, et vole au-dessus de la baie après le coucher du soleil.",
+   "arrivee": "Tokyo de nuit. Ma ville, vue comme je ne l'avais jamais vue.",
+   "site": {
+    "lat": 35.68,
+    "lon": 139.76,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "VHHH",
+   "nom": "Hong Kong",
+   "accroche": "photo en vol de nuit de la baie de Hong Kong",
+   "message": "Hong Kong la nuit, Victoria Harbour et ses tours. Escale à Chek Lap Kok, et vole de nuit.",
+   "arrivee": "La baie de Hong Kong la nuit. Une des plus belles du monde.",
+   "site": {
+    "lat": 22.29,
+    "lon": 114.17,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "ZSSS",
+   "nom": "Shanghai",
+   "accroche": "photo en vol de nuit de Shanghai",
+   "message": "Shanghai la nuit, le Bund et les tours de Pudong. Escale à Hongqiao, et vole après le coucher du soleil.",
+   "arrivee": "Pudong de nuit. Merci.",
+   "site": {
+    "lat": 31.23,
+    "lon": 121.48,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "RKSS",
+   "nom": "Séoul",
+   "accroche": "photo en vol de nuit de Séoul",
+   "message": "Séoul la nuit, la ville coupée par le fleuve Han. Escale à Gimpo, et vole de nuit.",
+   "arrivee": "Séoul et le fleuve Han de nuit. Très belle.",
+   "site": {
+    "lat": 37.55,
+    "lon": 126.99,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "VTBD",
+   "nom": "Bangkok",
+   "accroche": "photo en vol de nuit de Bangkok",
+   "message": "Bangkok la nuit, la Chao Phraya au milieu des lumières. Escale à Don Mueang, et vole de nuit.",
+   "arrivee": "Bangkok de nuit. Superbe.",
+   "site": {
+    "lat": 13.75,
+    "lon": 100.5,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "EGLC",
+   "nom": "Londres",
+   "accroche": "photo en vol de nuit de Londres",
+   "message": "Londres la nuit, la Tamise et ses ponts. Escale à London City, et ramène-moi la ville allumée.",
+   "arrivee": "Londres de nuit. Merci.",
+   "site": {
+    "lat": 51.51,
+    "lon": -0.1,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "KLGA",
+   "nom": "New York",
+   "accroche": "photo en vol de nuit de Manhattan",
+   "message": "Manhattan la nuit. Escale à LaGuardia, et ramène-moi la ville la plus photographiée du monde, depuis ton cockpit.",
+   "arrivee": "Manhattan de nuit. Évidemment.",
+   "site": {
+    "lat": 40.75,
+    "lon": -73.98,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "KMDW",
+   "nom": "Chicago",
+   "accroche": "photo en vol de nuit de Chicago",
+   "message": "Chicago la nuit, au bord du lac Michigan. Escale à Midway, et vole de nuit.",
+   "arrivee": "Chicago et le lac noir. Belle composition.",
+   "site": {
+    "lat": 41.88,
+    "lon": -87.63,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "SBRJ",
+   "nom": "Rio de Janeiro",
+   "accroche": "photo en vol de nuit de Rio",
+   "message": "Rio la nuit, entre les mornes et la mer. Escale à Santos-Dumont, et vole de nuit.",
+   "arrivee": "Rio de nuit. Le Christ éclairé au-dessus de la ville, parfait.",
+   "site": {
+    "lat": -22.93,
+    "lon": -43.2,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "SABE",
+   "nom": "Buenos Aires",
+   "accroche": "photo en vol de nuit de Buenos Aires",
+   "message": "Buenos Aires la nuit, au bord du Río de la Plata. Escale à Jorge-Newbery, et vole de nuit.",
+   "arrivee": "Buenos Aires de nuit. Merci.",
+   "site": {
+    "lat": -34.6,
+    "lon": -58.38,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "YSBK",
+   "nom": "Sydney",
+   "accroche": "photo en vol de nuit de la baie de Sydney",
+   "message": "La baie de Sydney la nuit, l'opéra et le pont. Escale à Bankstown, et vole de nuit.",
+   "arrivee": "Sydney de nuit. L'opéra brille comme une coquille.",
+   "site": {
+    "lat": -33.86,
+    "lon": 151.21,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "LTBA",
+   "nom": "Istanbul",
+   "accroche": "photo en vol de nuit d'Istanbul et du Bosphore",
+   "message": "Istanbul la nuit, le Bosphore entre deux continents. Escale à Atatürk, et vole de nuit.",
+   "arrivee": "Le Bosphore illuminé. Superbe.",
+   "site": {
+    "lat": 41.04,
+    "lon": 29.0,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "UUWW",
+   "nom": "Moscou",
+   "accroche": "photo en vol de nuit de Moscou",
+   "message": "Moscou la nuit, ses périphériques en anneaux de lumière. Escale à Vnoukovo, et vole de nuit si on te le permet.",
+   "arrivee": "Moscou et ses anneaux de lumière. Merci.",
+   "site": {
+    "lat": 55.75,
+    "lon": 37.62,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "VAJJ",
+   "nom": "Mumbai",
+   "accroche": "photo en vol de nuit de Mumbai",
+   "message": "Mumbai la nuit, le collier de la Reine le long de Marine Drive. Escale à Juhu, et vole de nuit.",
+   "arrivee": "Le collier de la Reine. Exactement.",
+   "site": {
+    "lat": 18.94,
+    "lon": 72.82,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "HECA",
+   "nom": "Le Caire",
+   "accroche": "photo en vol de nuit du Caire et du Nil",
+   "message": "Le Caire la nuit, le Nil noir au milieu des lumières. Escale à Cairo International, et vole de nuit.",
+   "arrivee": "Le Nil dans la ville illuminée. Merci.",
+   "site": {
+    "lat": 30.05,
+    "lon": 31.24,
+    "rayon_nm": 12
+   }
+  }
+ ],
+ "ingrid": [
+  {
+   "icao": "KHIE",
+   "nom": "mont Washington",
+   "site": {
+    "lat": 44.27,
+    "lon": -71.3,
+    "rayon_nm": 15
+   },
+   "accroche": "photo en vol du mont Washington, où une rafale de 372 km/h fut mesurée en 1934",
+   "message": "Le mont Washington est sur ta route. Le 12 avril 1934, son observatoire y a mesuré une rafale de 372 km/h, record du monde pendant plus de soixante ans. Fais escale au pied, relève-moi le vent en palier, et photographie le sommet.",
+   "arrivee": "Merci pour le relevé et la photo. Le sommet le plus venteux des États-Unis, vu d'en haut."
+  },
+  {
+   "icao": "KHSE",
+   "nom": "cap Hatteras",
+   "site": {
+    "lat": 35.25,
+    "lon": -75.53,
+    "rayon_nm": 12
+   },
+   "accroche": "photo en vol du cap Hatteras, là où le Gulf Stream croise les eaux froides du nord",
+   "message": "Le cap Hatteras est un des endroits les plus orageux de la côte américaine : le Gulf Stream y croise les eaux froides venues du nord. On l'appelle le cimetière de l'Atlantique. Relève-moi le vent en palier près du cap, et photographie-le.",
+   "arrivee": "Relevé reçu, photo reçue. Le cap, sa lumière et sa mer qui ne dort jamais."
+  },
+  {
+   "icao": "MMIT",
+   "nom": "isthme de Tehuantepec",
+   "site": {
+    "lat": 16.45,
+    "lon": -95.05,
+    "rayon_nm": 25
+   },
+   "accroche": "photo en vol de l'isthme de Tehuantepec, couloir des vents « tehuanos »",
+   "message": "L'isthme de Tehuantepec est un couloir entre deux océans : le vent du nord s'y engouffre et ressort en tempête sur le Pacifique, le « tehuano ». Fais escale à Ixtepec, relève le vent en palier et photographie le passage.",
+   "arrivee": "Relevé et photo reçus. Tu as volé dans un des couloirs de vent les plus célèbres du monde."
+  },
+  {
+   "icao": "4S2",
+   "nom": "gorges du Columbia",
+   "site": {
+    "lat": 45.7,
+    "lon": -121.55,
+    "rayon_nm": 12
+   },
+   "accroche": "photo en vol des gorges du Columbia, où le vent s'engouffre entre deux climats",
+   "message": "Les gorges du Columbia relient le climat humide de la côte au climat sec de l'intérieur : la différence de pression y crée des vents réguliers et forts, qui ont fait de Hood River une capitale de la planche à voile. Relève-moi le vent, et photographie les gorges.",
+   "arrivee": "Les gorges, le vent, les voiles sur le fleuve. Merci pour les données."
+  },
+  {
+   "icao": "VEBI",
+   "nom": "Mawsynram et Cherrapunji",
+   "accroche": "photo en vol des collines de Khasi, les endroits les plus pluvieux du monde",
+   "message": "Les collines de Khasi, en Inde, abritent Cherrapunji et Mawsynram, parmi les endroits les plus pluvieux du monde : plus de 11 mètres de pluie par an. Escale à Shillong, relève-moi le vent et photographie les collines.",
+   "arrivee": "Relevé et photo reçus. Tu as volé au-dessus du record mondial de pluie.",
+   "site": {
+    "lat": 25.28,
+    "lon": 91.7,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "L06",
+   "nom": "vallée de la Mort",
+   "accroche": "photo en vol de la vallée de la Mort, où fut relevée la température la plus chaude du monde",
+   "message": "La vallée de la Mort détient le record de la température la plus élevée jamais relevée : 56,7 °C à Furnace Creek, en 1913. Relève-moi le vent et photographie la vallée.",
+   "arrivee": "Relevé et photo reçus. Pense à boire.",
+   "site": {
+    "lat": 36.46,
+    "lon": -116.87,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "UEEE",
+   "nom": "Iakoutsk",
+   "accroche": "photo en vol d'Iakoutsk, la plus froide des grandes villes du monde",
+   "message": "Iakoutsk est la plus froide des grandes villes du monde : l'hiver y descend sous −40 °C. Relève-moi le vent et photographie la ville.",
+   "arrivee": "Relevé reçu. Ton huile a dû souffrir.",
+   "site": {
+    "lat": 62.03,
+    "lon": 129.73,
+    "rayon_nm": 10
+   }
+  },
+  {
+   "icao": "PHLI",
+   "nom": "mont Waialeale",
+   "accroche": "photo en vol du mont Waialeale, l'un des sommets les plus pluvieux du monde",
+   "message": "Le mont Waialeale, à Kauai, est l'un des sommets les plus pluvieux du monde. Escale à Lihue, relève le vent et photographie le massif.",
+   "arrivee": "Relevé et photo reçus. Le sommet était-il dans les nuages ? Il l'est presque toujours.",
+   "site": {
+    "lat": 22.07,
+    "lon": -159.5,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "KOUN",
+   "nom": "Norman, Oklahoma",
+   "accroche": "photo en vol de Norman, cœur de la recherche sur les tornades",
+   "message": "Norman, dans l'Oklahoma, abrite le centre national de météorologie américain et le centre de prévision des orages : en plein couloir des tornades. Relève-moi le vent et photographie la plaine.",
+   "arrivee": "Relevé reçu. Ici, on étudie les plus grosses tempêtes du continent.",
+   "site": {
+    "lat": 35.18,
+    "lon": -97.44,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "SCGZ",
+   "nom": "cap Horn",
+   "accroche": "photo en vol du cap Horn",
+   "message": "Le cap Horn, où se rencontrent l'Atlantique et le Pacifique, dans les vents d'ouest les plus violents de la planète. Escale à Puerto Williams, relève le vent et photographie le cap.",
+   "arrivee": "Relevé et photo reçus. Tu as volé là où les marins tremblaient.",
+   "site": {
+    "lat": -55.98,
+    "lon": -67.27,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "LFMV",
+   "nom": "vallée du Rhône",
+   "accroche": "photo en vol de la basse vallée du Rhône, couloir du mistral",
+   "message": "Le mistral s'engouffre dans la vallée du Rhône et souffle souvent à plus de 90 km/h jusqu'à la mer. Escale à Avignon, relève-moi le vent et photographie la vallée.",
+   "arrivee": "Relevé et photo reçus. Le mistral t'a-t-il secoué ?",
+   "site": {
+    "lat": 43.95,
+    "lon": 4.8,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "LDRI",
+   "nom": "côte de la bora",
+   "accroche": "photo en vol de la côte croate, domaine de la bora",
+   "message": "La bora dévale les montagnes sur la côte croate en rafales qui peuvent dépasser 150 km/h. Escale à Rijeka, relève le vent et photographie la côte.",
+   "arrivee": "Relevé reçu. La bora ne prévient pas : bien tenu.",
+   "site": {
+    "lat": 45.0,
+    "lon": 14.9,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "LOWI",
+   "nom": "vallée de l'Inn",
+   "accroche": "photo en vol de la vallée de l'Inn, terre du foehn",
+   "message": "Le foehn, ce vent chaud qui descend des Alpes, souffle souvent dans la vallée de l'Inn. Escale à Innsbruck, relève le vent et photographie la vallée.",
+   "arrivee": "Relevé reçu. Le foehn rend les montagnes si nettes qu'on les croirait toutes proches.",
+   "site": {
+    "lat": 47.27,
+    "lon": 11.4,
+    "rayon_nm": 12
+   }
+  },
+  {
+   "icao": "NZWN",
+   "nom": "détroit de Cook",
+   "accroche": "photo en vol du détroit de Cook, entre les deux îles de Nouvelle-Zélande",
+   "message": "Le détroit de Cook canalise les vents d'ouest des quarantièmes rugissants : Wellington est l'une des villes les plus venteuses du monde. Relève le vent et photographie le détroit.",
+   "arrivee": "Relevé et photo reçus. Les quarantièmes rugissants, ce n'est pas qu'une expression.",
+   "site": {
+    "lat": -41.25,
+    "lon": 174.6,
+    "rayon_nm": 15
+   }
+  },
+  {
+   "icao": "KIAG",
+   "nom": "chutes du Niagara",
+   "accroche": "photo en vol des chutes du Niagara et de leur nuage d'embruns",
+   "message": "Les chutes du Niagara créent leur propre micro-climat : un nuage d'embruns qui monte parfois à des dizaines de mètres. Relève le vent et photographie les chutes.",
+   "arrivee": "Relevé et photo reçus. Joli nuage.",
+   "site": {
+    "lat": 43.08,
+    "lon": -79.07,
+    "rayon_nm": 6
+   }
+  },
+  {
+   "icao": "HAMK",
+   "nom": "Dallol",
+   "accroche": "photo en vol de la dépression du Danakil, autour de Dallol, un des lieux habités les plus chauds de la Terre",
+   "message": "La dépression du Danakil, autour de Dallol, détient le record de la température moyenne annuelle la plus élevée jamais mesurée dans un lieu habité. Escale à Mekele, relève le vent et photographie le Danakil.",
+   "arrivee": "Relevé et photo reçus. Le sol de Dallol est jaune de soufre : tu l'as vu ?",
+   "site": {
+    "lat": 14.24,
+    "lon": 40.3,
+    "rayon_nm": 20
+   }
+  }
+ ],
+ "lila": [
+  {
+   "icao": "KTEB",
+   "nom": "statue de la Liberté",
+   "site": {
+    "lat": 40.689,
+    "lon": -74.045,
+    "rayon_nm": 5
+   },
+   "accroche": "photo en vol de la statue de la Liberté, depuis le couloir VFR de l'Hudson",
+   "message": "NEW YORK !!! Il existe un couloir VFR au ras de l'Hudson, avec la statue de la Liberté juste à côté. Fais escale à Teterboro et ramène-moi LA photo. Mes abonnés vont devenir fous.",
+   "arrivee": "LA STATUE !!! Je partage tout de suite, c'est la plus belle de ton tour."
+  },
+  {
+   "icao": "KHAF",
+   "nom": "Golden Gate",
+   "site": {
+    "lat": 37.82,
+    "lon": -122.48,
+    "rayon_nm": 5
+   },
+   "accroche": "photo en vol du Golden Gate",
+   "message": "Le Golden Gate vu d'avion, c'est le rêve. Escale à Half Moon Bay, longe la côte et ramène-moi le pont, idéalement avec un peu de brouillard dessous.",
+   "arrivee": "Le Golden Gate !!! Je la mets en avant ce soir."
+  },
+  {
+   "icao": "TNCM",
+   "nom": "plage de Maho",
+   "site": {
+    "lat": 18.04,
+    "lon": -63.12,
+    "rayon_nm": 4
+   },
+   "accroche": "photo en vol de la plage de Maho, que les avions survolent à quelques mètres",
+   "message": "Saint-Martin et la plage de Maho, où les avions passent à quelques mètres au-dessus des baigneurs en finale ! Escale à Princess Juliana et ramène-moi la plage vue du cockpit.",
+   "arrivee": "La plage vue du cockpit !!! C'est l'inverse de toutes les photos qu'on voit d'habitude, j'adore."
+  },
+  {
+   "icao": "OMDB",
+   "nom": "Burj Khalifa",
+   "site": {
+    "lat": 25.197,
+    "lon": 55.274,
+    "rayon_nm": 6
+   },
+   "accroche": "photo en vol de la Burj Khalifa, la plus haute tour du monde",
+   "message": "La Burj Khalifa, 828 mètres, la plus haute tour du monde. Escale à Dubaï et ramène-la-moi vue d'avion !",
+   "arrivee": "La Burj Khalifa !!! Même d'en haut, elle est immense."
+  },
+  {
+   "icao": "HECA",
+   "nom": "pyramides de Gizeh",
+   "site": {
+    "lat": 29.979,
+    "lon": 31.134,
+    "rayon_nm": 8
+   },
+   "accroche": "photo en vol des pyramides de Gizeh",
+   "message": "LES PYRAMIDES. Escale au Caire et ramène-moi Gizeh vue d'avion, c'est la photo d'une vie.",
+   "arrivee": "Gizeh vue du ciel !!! Mes abonnés ne vont pas en revenir."
+  },
+  {
+   "icao": "UT25",
+   "nom": "Monument Valley",
+   "site": {
+    "lat": 36.98,
+    "lon": -110.1,
+    "rayon_nm": 10
+   },
+   "accroche": "photo en vol des buttes de Monument Valley",
+   "message": "Monument Valley, les buttes rouges de tous les westerns ! Il y a une piste juste à côté. Ramène-moi les buttes vues d'avion.",
+   "arrivee": "Monument Valley !!! On se croirait dans un film."
+  },
+  {
+   "icao": "SBRJ",
+   "nom": "Christ Rédempteur",
+   "accroche": "photo en vol du Christ Rédempteur de Rio",
+   "message": "Le Christ Rédempteur au-dessus de Rio !!! Escale à Santos-Dumont et ramène-moi la statue vue d'avion, avec la baie derrière.",
+   "arrivee": "LE CHRIST !!! Avec la baie derrière, c'est parfait.",
+   "site": {
+    "lat": -22.95,
+    "lon": -43.21,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "YSBK",
+   "nom": "opéra de Sydney",
+   "accroche": "photo en vol de l'opéra et du pont de Sydney",
+   "message": "L'opéra de Sydney et le Harbour Bridge ! Il y a un circuit touristique au-dessus de la baie. Escale à Bankstown et ramène-moi les deux.",
+   "arrivee": "L'OPÉRA !!! Mes abonnés australiens vont adorer.",
+   "site": {
+    "lat": -33.857,
+    "lon": 151.215,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "LFRD",
+   "nom": "Mont-Saint-Michel",
+   "accroche": "photo en vol du Mont-Saint-Michel",
+   "message": "Le Mont-Saint-Michel, au milieu de la baie ! Escale à Dinard et ramène-le-moi vu du ciel, si possible à marée haute.",
+   "arrivee": "LE MONT !!! Quelle merveille vue d'en haut.",
+   "site": {
+    "lat": 48.636,
+    "lon": -1.511,
+    "rayon_nm": 6
+   }
+  },
+  {
+   "icao": "KIAG",
+   "nom": "chutes du Niagara",
+   "accroche": "photo en vol des chutes du Niagara",
+   "message": "Les chutes du Niagara ! Il y a des vols touristiques qui tournent au-dessus. Escale à Niagara Falls et ramène-moi les chutes.",
+   "arrivee": "NIAGARA !!! Je la partage tout de suite.",
+   "site": {
+    "lat": 43.08,
+    "lon": -79.07,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "LIPV",
+   "nom": "Venise",
+   "accroche": "photo en vol de Venise et de sa lagune",
+   "message": "Venise vue du ciel ! Escale au petit terrain du Lido et ramène-moi la lagune.",
+   "arrivee": "VENISE !!! On dirait une carte postale.",
+   "site": {
+    "lat": 45.437,
+    "lon": 12.335,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "LDDU",
+   "nom": "Dubrovnik",
+   "accroche": "photo en vol des remparts de Dubrovnik",
+   "message": "Dubrovnik et ses remparts au bord de l'Adriatique ! Escale sur place et ramène-moi la vieille ville vue d'avion.",
+   "arrivee": "DUBROVNIK !!! Les remparts, la mer, tout.",
+   "site": {
+    "lat": 42.641,
+    "lon": 18.108,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "FVFA",
+   "nom": "chutes Victoria",
+   "accroche": "photo en vol des chutes Victoria",
+   "message": "Les chutes Victoria !!! Escale sur place et ramène-moi les chutes avec leur arc-en-ciel.",
+   "arrivee": "LES CHUTES !!! L'arc-en-ciel en prime, je n'en reviens pas.",
+   "site": {
+    "lat": -17.92,
+    "lon": 25.86,
+    "rayon_nm": 6
+   }
+  },
+  {
+   "icao": "YAYE",
+   "nom": "Uluru",
+   "accroche": "photo en vol d'Uluru",
+   "message": "Uluru, le grand rocher rouge au milieu du désert ! Escale à Ayers Rock et ramène-le-moi.",
+   "arrivee": "ULURU !!! Le rouge est incroyable.",
+   "site": {
+    "lat": -25.34,
+    "lon": 131.04,
+    "rayon_nm": 8
+   }
+  },
+  {
+   "icao": "WMSA",
+   "nom": "tours Petronas",
+   "accroche": "photo en vol des tours Petronas de Kuala Lumpur",
+   "message": "Les tours Petronas, les jumelles de Kuala Lumpur ! Escale à Subang et ramène-les-moi vues du ciel.",
+   "arrivee": "PETRONAS !!! Elles brillent comme de l'argent.",
+   "site": {
+    "lat": 3.158,
+    "lon": 101.711,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "WSSL",
+   "nom": "Marina Bay",
+   "accroche": "photo en vol de Marina Bay à Singapour",
+   "message": "Marina Bay Sands, l'hôtel avec un bateau sur le toit ! Escale à Seletar et ramène-moi la baie.",
+   "arrivee": "MARINA BAY !!! Le bateau sur les tours, en vrai !",
+   "site": {
+    "lat": 1.283,
+    "lon": 103.86,
+    "rayon_nm": 5
+   }
+  },
+  {
+   "icao": "RJNS",
+   "nom": "mont Fuji",
+   "accroche": "photo en vol du mont Fuji",
+   "message": "Le mont Fuji !!! Escale à Shizuoka et ramène-moi le Fuji enneigé.",
+   "arrivee": "LE FUJI !!! Mes abonnés japonais vont adorer.",
+   "site": {
+    "lat": 35.36,
+    "lon": 138.73,
+    "rayon_nm": 15
+   }
+  }
+ ],
+ "nour": [
+  {
+   "icao": "VABJ",
+   "nom": "Bhuj",
+   "accroche": "la ville du Kutch dévastée par le séisme du 26 janvier 2001",
+   "message": "Bhuj est sur ta route. Le 26 janvier 2001, un séisme a ravagé le Kutch et fait environ 20 000 morts au Gujarat ; l'aéroport a servi de base aux secours. Fais-y escale, et fais-le sobrement : ici, on sait ce que vaut chaque litre.",
+   "arrivee": "Posé à Bhuj. La ville a été reconstruite ; ceux qui ont vécu 2001 ne l'oublient pas."
+  },
+  {
+   "icao": "WITC",
+   "nom": "Meulaboh",
+   "accroche": "la ville la plus proche de l'épicentre du tsunami du 26 décembre 2004",
+   "message": "Meulaboh fut l'une des villes les plus touchées par le tsunami du 26 décembre 2004, tout près de l'épicentre ; les routes coupées, les secours sont d'abord arrivés par les airs et par la mer. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Meulaboh. En 2005, ce terrain voyait passer des hélicoptères et des avions de secours toute la journée."
+  },
+  {
+   "icao": "OEAO",
+   "nom": "Al-Ula",
+   "accroche": "la vallée d'Hégra, où les Nabatéens savaient garder chaque goutte d'eau",
+   "message": "Al-Ula, c'est la vallée d'Hégra, cité nabatéenne taillée dans le grès. Les Nabatéens ont prospéré dans le désert parce qu'ils savaient capter et garder chaque goutte d'eau. Fais-y escale, et économise chaque litre jusque-là.",
+   "arrivee": "Posé à Al-Ula. Deux mille ans plus tard, la leçon des Nabatéens tient toujours : dans le désert, rien ne se gaspille."
+  },
+  {
+   "icao": "OJAI",
+   "nom": "Amman",
+   "accroche": "la plaque tournante de l'aide humanitaire pour les réfugiés de la région",
+   "message": "Amman est ma ville. La Jordanie accueille depuis des décennies des réfugiés de toute la région, et l'aide humanitaire passe par ici. Fais-y escale, sobrement : on va vérifier ton carburant.",
+   "arrivee": "Posé à Amman. Bienvenue chez moi."
+  },
+  {
+   "icao": "HKLK",
+   "nom": "Lokichoggio",
+   "accroche": "la base de l'opération Lifeline Sudan, plus grand pont aérien humanitaire de son temps",
+   "message": "Lokichoggio, au nord du Kenya, fut à partir de 1989 la base de l'opération Lifeline Sudan : des années de vols de vivres vers le Soudan du Sud, un des plus grands ponts aériens humanitaires de l'histoire. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Loki. Ici, des pilotes ont volé chaque jour pendant des années pour nourrir un pays en guerre."
+  },
+  {
+   "icao": "FZNA",
+   "nom": "Goma",
+   "accroche": "la ville des grandes crises humanitaires, dont la piste fut coupée par la lave en 2002",
+   "message": "Goma a vu arriver des centaines de milliers de réfugiés en 1994, puis en 2002 la lave du Nyiragongo a recouvert une partie de sa piste. Les avions humanitaires n'ont jamais cessé d'y venir. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Goma. Regarde le bout de la piste : la lave de 2002 est encore là."
+  },
+  {
+   "icao": "MTPP",
+   "nom": "Port-au-Prince",
+   "accroche": "l'aéroport devenu le centre des secours après le séisme de 2010",
+   "message": "Après le séisme du 12 janvier 2010, l'aéroport de Port-au-Prince est devenu le cœur des secours : des centaines d'avions par jour sur une seule piste. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Port-au-Prince. En 2010, cette piste a tenu tout un pays à bout de bras."
+  },
+  {
+   "icao": "RPVA",
+   "nom": "Tacloban",
+   "accroche": "la ville dévastée par le typhon Haiyan en 2013",
+   "message": "Tacloban a été dévastée par le typhon Haiyan en novembre 2013 ; son aéroport, lui-même ravagé, a servi de base aux secours. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Tacloban. La ville s'est relevée ; la mémoire de Haiyan reste."
+  },
+  {
+   "icao": "VNKT",
+   "nom": "Katmandou",
+   "accroche": "la seule piste internationale du Népal, saturée par les secours après le séisme de 2015",
+   "message": "Après le séisme d'avril 2015, toute l'aide internationale pour le Népal est passée par l'unique piste internationale de Katmandou. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Katmandou. En 2015, il fallait des heures d'attente pour se poser ici."
+  },
+  {
+   "icao": "GATB",
+   "nom": "Tombouctou",
+   "accroche": "la ville du désert, au bout des routes de sable",
+   "message": "Tombouctou, aux portes du Sahara : ici, le carburant arrive de loin, et chaque litre se compte. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Tombouctou. Le désert commence au bout de la piste."
+  },
+  {
+   "icao": "GQPA",
+   "nom": "Atar",
+   "accroche": "la porte du désert de l'Adrar mauritanien",
+   "message": "Atar est la porte de l'Adrar, en plein Sahara mauritanien. Chaque litre de carburant y vient de loin. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Atar. Autour de toi, des centaines de kilomètres de sable."
+  },
+  {
+   "icao": "DAAT",
+   "nom": "Tamanrasset",
+   "accroche": "la ville du Hoggar, au cœur du Sahara",
+   "message": "Tamanrasset est au cœur du Sahara, au pied du Hoggar : une oasis où tout se rationne. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Tamanrasset. Le Hoggar au loin, et pas une goutte d'eau en vue."
+  },
+  {
+   "icao": "DRZA",
+   "nom": "Agadez",
+   "accroche": "la porte du Ténéré",
+   "message": "Agadez est la porte du Ténéré, l'un des déserts les plus arides du Sahara. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Agadez. Le minaret de terre de la ville est un des plus hauts du monde."
+  },
+  {
+   "icao": "YCCY",
+   "nom": "Cloncurry",
+   "accroche": "le terrain du premier vol du Royal Flying Doctor Service, en 1928",
+   "message": "Le Royal Flying Doctor Service a fait son premier vol depuis Cloncurry en 1928 : des médecins volants pour l'Outback. Il soigne encore aujourd'hui des gens à des centaines de kilomètres de tout. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Cloncurry, là où sont nés les médecins volants."
+  },
+  {
+   "icao": "LGMT",
+   "nom": "Lesbos",
+   "accroche": "l'île où arrivèrent des centaines de milliers de réfugiés en 2015",
+   "message": "En 2015, des centaines de milliers de réfugiés ont débarqué sur les plages de Lesbos, venus de Turquie en canots. Les humanitaires de toute l'Europe y sont venus. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Lesbos. La Turquie est juste en face : quelques kilomètres de mer, et tant de vies."
+  },
+  {
+   "icao": "LICD",
+   "nom": "Lampedusa",
+   "accroche": "l'île italienne au plus près de l'Afrique, première terre européenne pour les migrants",
+   "message": "Lampedusa, plus proche de la Tunisie que de la Sicile, est depuis des années la première terre européenne pour les migrants de Méditerranée. Fais-y escale, sobrement.",
+   "arrivee": "Posé à Lampedusa. Une petite île, et toute la Méditerranée sur les épaules."
+  }
+ ]
+}

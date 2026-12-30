@@ -1,0 +1,2189 @@
+{
+ "_commentaire": "Valeurs provisoires. carburant et huile en €/L, cout_vie = indice (1 = Belgique), risque_infectieux = probabilité par nuit (avant facteurs). Formalité : aucune / simple / permis / permis_long.",
+ "_default": {
+  "nom": "Inconnu",
+  "cout_vie": 1.0,
+  "carburant": {
+   "AVGAS": 3.0,
+   "UL91": 2.6,
+   "JETA": 2.0
+  },
+  "taxe_atterrissage": 30,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 5,
+   "refus": 0.04
+  }
+ },
+ "BE": {
+  "nom": "Belgique",
+  "cout_vie": 1.0,
+  "carburant": {
+   "AVGAS": 2.9,
+   "UL91": 2.4,
+   "JETA": 1.9
+  },
+  "taxe_atterrissage": 20,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "GB": {
+  "nom": "Royaume-Uni",
+  "cout_vie": 1.1,
+  "carburant": {
+   "AVGAS": 2.8,
+   "UL91": 2.5,
+   "JETA": 1.9
+  },
+  "taxe_atterrissage": 30,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 23,
+   "delai_j": 1,
+   "refus": 0.01,
+   "note": "ETA (autorisation électronique de voyage, ~£20) + General Aviation Report"
+  },
+  "groupe": "europe"
+ },
+ "FO": {
+  "nom": "Îles Féroé",
+  "cout_vie": 1.3,
+  "carburant": {
+   "AVGAS": 3.3,
+   "JETA": 2.2
+  },
+  "taxe_atterrissage": 45,
+  "prix_huile": 34,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 40,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "nordique"
+ },
+ "IS": {
+  "nom": "Islande",
+  "cout_vie": 1.4,
+  "carburant": {
+   "AVGAS": 3.4,
+   "JETA": 2.3
+  },
+  "taxe_atterrissage": 40,
+  "prix_huile": 34,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 40,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "nordique"
+ },
+ "GL": {
+  "nom": "Groenland",
+  "cout_vie": 1.5,
+  "carburant": {
+   "AVGAS": 4.1,
+   "JETA": 2.6
+  },
+  "taxe_atterrissage": 60,
+  "prix_huile": 34,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 40,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "nordique"
+ },
+ "CA": {
+  "nom": "Canada",
+  "cout_vie": 1.1,
+  "carburant": {
+   "AVGAS": 2.4,
+   "JETA": 1.7
+  },
+  "taxe_atterrissage": 25,
+  "prix_huile": 24,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 2,
+   "refus": 0.01
+  },
+  "groupe": "amn"
+ },
+ "US": {
+  "nom": "États-Unis",
+  "cout_vie": 1.2,
+  "carburant": {
+   "AVGAS": 2.1,
+   "UL91": 2.0,
+   "JETA": 1.5
+  },
+  "taxe_atterrissage": 15,
+  "prix_huile": 24,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 2,
+   "refus": 0.01
+  },
+  "groupe": "amn"
+ },
+ "FR": {
+  "nom": "France",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "NL": {
+  "nom": "Pays-Bas",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "BS": {
+  "nom": "Bahamas",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "CU": {
+  "nom": "Cuba",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "MX": {
+  "nom": "Mexique",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "BZ": {
+  "nom": "Belize",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "GT": {
+  "nom": "Guatemala",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "SV": {
+  "nom": "Salvador",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "HN": {
+  "nom": "Honduras",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "NI": {
+  "nom": "Nicaragua",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "CR": {
+  "nom": "Costa Rica",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "PA": {
+  "nom": "Panama",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "CO": {
+  "nom": "Colombie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "RU": {
+  "nom": "Russie",
+  "cout_vie": 0.7,
+  "prix_huile": 26,
+  "risque_infectieux": 0.03,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 650,
+   "delai_j": 21,
+   "refus": 0.08
+  },
+  "groupe": "russie"
+ },
+ "CN": {
+  "nom": "Chine",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 900,
+   "delai_j": 28,
+   "refus": 0.15
+  },
+  "groupe": "asie_fermee"
+ },
+ "KP": {
+  "nom": "Corée du Nord",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 900,
+   "delai_j": 28,
+   "refus": 0.35
+  },
+  "groupe": "asie_fermee"
+ },
+ "KR": {
+  "nom": "Corée du Sud",
+  "cout_vie": 1.2,
+  "prix_huile": 32,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "simple",
+   "cout": 90,
+   "delai_j": 3,
+   "refus": 0.01
+  },
+  "groupe": "asie_est"
+ },
+ "JP": {
+  "nom": "Japon",
+  "cout_vie": 1.2,
+  "prix_huile": 32,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "simple",
+   "cout": 90,
+   "delai_j": 3,
+   "refus": 0.01
+  },
+  "groupe": "asie_est"
+ },
+ "TW": {
+  "nom": "Taïwan",
+  "cout_vie": 1.2,
+  "prix_huile": 32,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "simple",
+   "cout": 90,
+   "delai_j": 3,
+   "refus": 0.01
+  },
+  "groupe": "asie_est"
+ },
+ "PH": {
+  "nom": "Philippines",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "MY": {
+  "nom": "Malaisie",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "ID": {
+  "nom": "Indonésie",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "SG": {
+  "nom": "Singapour",
+  "cout_vie": 1.2,
+  "prix_huile": 32,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "simple",
+   "cout": 90,
+   "delai_j": 3,
+   "refus": 0.01
+  },
+  "groupe": "asie_est"
+ },
+ "TH": {
+  "nom": "Thaïlande",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "MM": {
+  "nom": "Birmanie",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "IN": {
+  "nom": "Inde",
+  "cout_vie": 0.45,
+  "prix_huile": 26,
+  "risque_infectieux": 0.16,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 420,
+   "delai_j": 14,
+   "refus": 0.06
+  },
+  "groupe": "inde"
+ },
+ "BD": {
+  "nom": "Bangladesh",
+  "cout_vie": 0.55,
+  "prix_huile": 28,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 6,
+   "refus": 0.04
+  },
+  "groupe": "asie_se"
+ },
+ "OM": {
+  "nom": "Oman",
+  "cout_vie": 1.1,
+  "prix_huile": 24,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "golfe"
+ },
+ "AE": {
+  "nom": "Émirats arabes unis",
+  "cout_vie": 1.1,
+  "prix_huile": 24,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "golfe"
+ },
+ "IR": {
+  "nom": "Iran",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 900,
+   "delai_j": 28,
+   "refus": 0.15
+  },
+  "groupe": "asie_fermee"
+ },
+ "QA": {
+  "nom": "Qatar",
+  "cout_vie": 1.1,
+  "prix_huile": 24,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "golfe"
+ },
+ "BH": {
+  "nom": "Bahreïn",
+  "cout_vie": 1.1,
+  "prix_huile": 24,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "golfe"
+ },
+ "SA": {
+  "nom": "Arabie saoudite",
+  "cout_vie": 1.1,
+  "prix_huile": 24,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "golfe"
+ },
+ "JO": {
+  "nom": "Jordanie",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 6,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "IL": {
+  "nom": "Israël",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 6,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "EG": {
+  "nom": "Égypte",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 6,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "GR": {
+  "nom": "Grèce",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "MK": {
+  "nom": "Macédoine du Nord",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "AL": {
+  "nom": "Albanie",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "RS": {
+  "nom": "Serbie",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "HR": {
+  "nom": "Croatie",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "BA": {
+  "nom": "Bosnie-Herzégovine",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "SI": {
+  "nom": "Slovénie",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "AT": {
+  "nom": "Autriche",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "IT": {
+  "nom": "Italie",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "DE": {
+  "nom": "Allemagne",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "LU": {
+  "nom": "Luxembourg",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "UA": {
+  "nom": "Ukraine",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 6,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "DK": {
+  "nom": "Danemark",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "NO": {
+  "nom": "Norvège",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "IE": {
+  "nom": "Irlande",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "CH": {
+  "nom": "Suisse",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "ES": {
+  "nom": "Espagne",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "PT": {
+  "nom": "Portugal",
+  "cout_vie": 1.0,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "TR": {
+  "nom": "Turquie",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 6,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "PK": {
+  "nom": "Pakistan",
+  "cout_vie": 0.45,
+  "prix_huile": 26,
+  "risque_infectieux": 0.12,
+  "groupe": "inde",
+  "formalite": {
+   "type": "permis_long",
+   "cout": 480,
+   "delai_j": 14,
+   "refus": 0.08
+  }
+ },
+ "AG": {
+  "nom": "Antigua-et-Barbuda",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "BB": {
+  "nom": "Barbade",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "DM": {
+  "nom": "Dominique",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "GP": {
+  "nom": "Guadeloupe",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "caraibes"
+ },
+ "MQ": {
+  "nom": "Martinique",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "caraibes"
+ },
+ "BL": {
+  "nom": "Saint-Barthélemy",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "caraibes"
+ },
+ "MF": {
+  "nom": "Saint-Martin",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "caraibes"
+ },
+ "GD": {
+  "nom": "Grenade",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "VI": {
+  "nom": "Îles Vierges des États-Unis",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 2,
+   "refus": 0.01
+  },
+  "groupe": "amn",
+  "carburant": {
+   "AVGAS": 2.1,
+   "UL91": 2.0,
+   "JETA": 1.5
+  }
+ },
+ "PR": {
+  "nom": "Porto Rico",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 2,
+   "refus": 0.01
+  },
+  "groupe": "amn",
+  "carburant": {
+   "AVGAS": 2.1,
+   "UL91": 2.0,
+   "JETA": 1.5
+  }
+ },
+ "KN": {
+  "nom": "Saint-Christophe-et-Niévès",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "LC": {
+  "nom": "Sainte-Lucie",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "AI": {
+  "nom": "Anguilla",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "MS": {
+  "nom": "Montserrat",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "TT": {
+  "nom": "Trinité-et-Tobago",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 3,
+   "refus": 0.03
+  },
+  "groupe": "caraibes"
+ },
+ "VG": {
+  "nom": "Îles Vierges britanniques",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "VC": {
+  "nom": "Saint-Vincent-et-les-Grenadines",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "BM": {
+  "nom": "Bermudes",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "TC": {
+  "nom": "Îles Turques-et-Caïques",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "KY": {
+  "nom": "Îles Caïmans",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "AW": {
+  "nom": "Aruba",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "CW": {
+  "nom": "Curaçao",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "BQ": {
+  "nom": "Bonaire",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "SX": {
+  "nom": "Sint Maarten",
+  "cout_vie": 0.9,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "simple",
+   "cout": 80,
+   "delai_j": 2,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "CZ": {
+  "nom": "Tchéquie",
+  "cout_vie": 0.8,
+  "prix_huile": 26,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "PL": {
+  "nom": "Pologne",
+  "cout_vie": 0.75,
+  "prix_huile": 26,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "HU": {
+  "nom": "Hongrie",
+  "cout_vie": 0.75,
+  "prix_huile": 26,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "SK": {
+  "nom": "Slovaquie",
+  "cout_vie": 0.75,
+  "prix_huile": 26,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "BG": {
+  "nom": "Bulgarie",
+  "cout_vie": 0.6,
+  "prix_huile": 26,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "RO": {
+  "nom": "Roumanie",
+  "cout_vie": 0.65,
+  "prix_huile": 26,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "SE": {
+  "nom": "Suède",
+  "cout_vie": 1.2,
+  "prix_huile": 30,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "CY": {
+  "nom": "Chypre",
+  "cout_vie": 0.9,
+  "prix_huile": 28,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "simple",
+   "cout": 40,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "MD": {
+  "nom": "Moldavie",
+  "cout_vie": 0.55,
+  "prix_huile": 26,
+  "risque_infectieux": 0.03,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "XK": {
+  "nom": "Kosovo",
+  "cout_vie": 0.55,
+  "prix_huile": 26,
+  "risque_infectieux": 0.03,
+  "formalite": {
+   "type": "simple",
+   "cout": 60,
+   "delai_j": 1,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "BY": {
+  "nom": "Biélorussie",
+  "cout_vie": 0.6,
+  "prix_huile": 26,
+  "risque_infectieux": 0.03,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 500,
+   "delai_j": 21,
+   "refus": 0.15
+  },
+  "groupe": "russie"
+ },
+ "DO": {
+  "nom": "République dominicaine",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 3,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "HT": {
+  "nom": "Haïti",
+  "cout_vie": 0.6,
+  "prix_huile": 32,
+  "risque_infectieux": 0.18,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 5,
+   "refus": 0.06
+  },
+  "groupe": "caraibes"
+ },
+ "JM": {
+  "nom": "Jamaïque",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 3,
+   "refus": 0.02
+  },
+  "groupe": "caraibes"
+ },
+ "EC": {
+  "nom": "Équateur",
+  "cout_vie": 0.65,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 5,
+   "refus": 0.04
+  },
+  "groupe": "amsud"
+ },
+ "VE": {
+  "nom": "Venezuela",
+  "cout_vie": 0.6,
+  "prix_huile": 32,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 8,
+   "refus": 0.12
+  },
+  "groupe": "amsud"
+ },
+ "AR": {
+  "nom": "Argentine",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "LK": {
+  "nom": "Sri Lanka",
+  "cout_vie": 0.45,
+  "prix_huile": 26,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 7,
+   "refus": 0.05
+  },
+  "groupe": "inde"
+ },
+ "MV": {
+  "nom": "Maldives",
+  "cout_vie": 1.3,
+  "prix_huile": 34,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "inde"
+ },
+ "KZ": {
+  "nom": "Kazakhstan",
+  "cout_vie": 0.6,
+  "prix_huile": 26,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 350,
+   "delai_j": 10,
+   "refus": 0.06
+  },
+  "groupe": "russie"
+ },
+ "UZ": {
+  "nom": "Ouzbékistan",
+  "cout_vie": 0.5,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 350,
+   "delai_j": 10,
+   "refus": 0.06
+  },
+  "groupe": "russie"
+ },
+ "KG": {
+  "nom": "Kirghizistan",
+  "cout_vie": 0.5,
+  "prix_huile": 26,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 350,
+   "delai_j": 10,
+   "refus": 0.06
+  },
+  "groupe": "russie"
+ },
+ "AZ": {
+  "nom": "Azerbaïdjan",
+  "cout_vie": 0.6,
+  "prix_huile": 26,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 8,
+   "refus": 0.05
+  },
+  "groupe": "levant"
+ },
+ "AM": {
+  "nom": "Arménie",
+  "cout_vie": 0.6,
+  "prix_huile": 26,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 7,
+   "refus": 0.04
+  },
+  "groupe": "levant"
+ },
+ "LB": {
+  "nom": "Liban",
+  "cout_vie": 0.8,
+  "prix_huile": 28,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 8,
+   "refus": 0.08
+  },
+  "groupe": "levant"
+ },
+ "IQ": {
+  "nom": "Irak",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 600,
+   "delai_j": 21,
+   "refus": 0.15
+  },
+  "groupe": "levant"
+ },
+ "LY": {
+  "nom": "Libye",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 600,
+   "delai_j": 21,
+   "refus": 0.15
+  },
+  "groupe": "levant"
+ },
+ "KW": {
+  "nom": "Koweït",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.03,
+  "formalite": {
+   "type": "permis",
+   "cout": 300,
+   "delai_j": 7,
+   "refus": 0.04
+  },
+  "groupe": "golfe"
+ },
+ "AU": {
+  "nom": "Australie",
+  "cout_vie": 1.3,
+  "prix_huile": 34,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 5,
+   "refus": 0.01
+  },
+  "groupe": "asie_se"
+ },
+ "LT": {
+  "nom": "Lituanie",
+  "cout_vie": 0.75,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "LV": {
+  "nom": "Lettonie",
+  "cout_vie": 0.75,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "EE": {
+  "nom": "Estonie",
+  "cout_vie": 0.8,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "FI": {
+  "nom": "Finlande",
+  "cout_vie": 1.15,
+  "prix_huile": 28,
+  "risque_infectieux": 0.01,
+  "formalite": {
+   "type": "aucune",
+   "cout": 0,
+   "delai_j": 0,
+   "refus": 0
+  },
+  "groupe": "europe"
+ },
+ "GE": {
+  "nom": "Géorgie",
+  "cout_vie": 0.55,
+  "prix_huile": 26,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 7,
+   "refus": 0.04
+  },
+  "groupe": "levant"
+ },
+ "MA": {
+  "nom": "Maroc",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "DZ": {
+  "nom": "Algérie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 300,
+   "delai_j": 12,
+   "refus": 0.05
+  },
+  "groupe": "afrique"
+ },
+ "TN": {
+  "nom": "Tunisie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "MR": {
+  "nom": "Mauritanie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "SN": {
+  "nom": "Sénégal",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GM": {
+  "nom": "Gambie",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 120,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GW": {
+  "nom": "Guinée-Bissau",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GN": {
+  "nom": "Guinée",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 7,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "SL": {
+  "nom": "Sierra Leone",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 7,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "CI": {
+  "nom": "Côte d'Ivoire",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GH": {
+  "nom": "Ghana",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "TG": {
+  "nom": "Togo",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 120,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "BJ": {
+  "nom": "Bénin",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 120,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "NG": {
+  "nom": "Nigeria",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 300,
+   "delai_j": 12,
+   "refus": 0.05
+  },
+  "groupe": "afrique"
+ },
+ "CM": {
+  "nom": "Cameroun",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GQ": {
+  "nom": "Guinée équatoriale",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 8,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "GA": {
+  "nom": "Gabon",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.15,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "CG": {
+  "nom": "Congo",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.16,
+  "formalite": {
+   "type": "permis",
+   "cout": 220,
+   "delai_j": 8,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "CD": {
+  "nom": "RD Congo",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.18,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 300,
+   "delai_j": 14,
+   "refus": 0.05
+  },
+  "groupe": "afrique"
+ },
+ "AO": {
+  "nom": "Angola",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.16,
+  "formalite": {
+   "type": "permis",
+   "cout": 250,
+   "delai_j": 8,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "NA": {
+  "nom": "Namibie",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "BW": {
+  "nom": "Botswana",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.06,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "ZA": {
+  "nom": "Afrique du Sud",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "LS": {
+  "nom": "Lesotho",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis",
+   "cout": 100,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "ZW": {
+  "nom": "Zimbabwe",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "MZ": {
+  "nom": "Mozambique",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "MW": {
+  "nom": "Malawi",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "TZ": {
+  "nom": "Tanzanie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.14,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "KE": {
+  "nom": "Kenya",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "afrique"
+ },
+ "ET": {
+  "nom": "Éthiopie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.12,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 250,
+   "delai_j": 10,
+   "refus": 0.05
+  },
+  "groupe": "afrique"
+ },
+ "SD": {
+  "nom": "Soudan",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.18,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 350,
+   "delai_j": 15,
+   "refus": 0.05
+  },
+  "groupe": "afrique"
+ },
+ "BR": {
+  "nom": "Brésil",
+  "cout_vie": 0.7,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "UY": {
+  "nom": "Uruguay",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "CL": {
+  "nom": "Chili",
+  "cout_vie": 0.8,
+  "prix_huile": 30,
+  "risque_infectieux": 0.04,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "PE": {
+  "nom": "Pérou",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "amsud"
+ },
+ "HK": {
+  "nom": "Hong Kong",
+  "cout_vie": 1.3,
+  "prix_huile": 30,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 5,
+   "refus": 0.03
+  },
+  "groupe": "asie_est"
+ },
+ "MO": {
+  "nom": "Macao",
+  "cout_vie": 1.1,
+  "prix_huile": 30,
+  "risque_infectieux": 0.02,
+  "formalite": {
+   "type": "permis",
+   "cout": 150,
+   "delai_j": 4,
+   "refus": 0.03
+  },
+  "groupe": "asie_est"
+ },
+ "VN": {
+  "nom": "Viêt Nam",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.08,
+  "formalite": {
+   "type": "permis_long",
+   "cout": 250,
+   "delai_j": 12,
+   "refus": 0.05
+  },
+  "groupe": "asie_se"
+ },
+ "KH": {
+  "nom": "Cambodge",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "asie_se"
+ },
+ "LA": {
+  "nom": "Laos",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 7,
+   "refus": 0.03
+  },
+  "groupe": "asie_se"
+ },
+ "MN": {
+  "nom": "Mongolie",
+  "cout_vie": 0.6,
+  "prix_huile": 30,
+  "risque_infectieux": 0.05,
+  "formalite": {
+   "type": "permis",
+   "cout": 200,
+   "delai_j": 7,
+   "refus": 0.03
+  },
+  "groupe": "asie_fermee"
+ },
+ "NP": {
+  "nom": "Népal",
+  "cout_vie": 0.5,
+  "prix_huile": 30,
+  "risque_infectieux": 0.1,
+  "formalite": {
+   "type": "permis",
+   "cout": 180,
+   "delai_j": 6,
+   "refus": 0.03
+  },
+  "groupe": "inde"
+ }
+}
