@@ -1,0 +1,7 @@
+Images des followers stars (Altigram)
+=====================================
+Un dossier par star (nom = identifiant). Dans chaque dossier :
+  profil.jpg          photo de profil (carrée de préférence, 400 x 400 px suffit)
+  01.jpg, 02.jpg …    photos de sa page, dans l'ordre d'affichage (carrées, ~1080 x 1080 px)
+Formats acceptés : .jpg, .jpeg, .png, .webp. Sans image, l'appli garde le portrait dessiné.
+Les nouvelles images sont prises en compte à l'ouverture de la page de la star (pas besoin de relancer).
