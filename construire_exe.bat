@@ -33,6 +33,7 @@ if errorlevel 1 goto :erreur
 if exist "dist\FlyAroundTheWorld" rmdir /s /q "dist\FlyAroundTheWorld"
 "%PY%" -m PyInstaller --noconfirm --clean --console ^
   --name FlyAroundTheWorld ^
+  --icon "%~dp0web\img\icone.ico" ^
   --distpath dist --workpath build\pyinstaller --specpath build ^
   --add-data "%~dp0build\web_exe;web" ^
   --add-data "%~dp0data;data" ^
@@ -65,7 +66,7 @@ echo.
 echo Zip de distribution (a joindre a la release GitHub)...
 for /f "usebackq delims=" %%v in (`call "%PY%" -c "from app.config import VERSION; print(VERSION)"`) do set "VERSION=%%v"
 if exist "dist\FlyAroundTheWorld-%VERSION%.zip" del "dist\FlyAroundTheWorld-%VERSION%.zip"
-powershell -NoProfile -Command "Compress-Archive -Path 'dist\FlyAroundTheWorld' -DestinationPath 'dist\FlyAroundTheWorld-%VERSION%.zip'"
+"%PY%" -c "import shutil; shutil.make_archive(r'dist\FlyAroundTheWorld-%VERSION%', 'zip', 'dist', 'FlyAroundTheWorld')"
 echo   Zip : %~dp0dist\FlyAroundTheWorld-%VERSION%.zip
 
 echo.

@@ -195,15 +195,10 @@ function brancherLancement() {
     brancherLancement.introVue = true;
     retirerDemarrage();
     carte.options.zoomSnap = 0.05;
-    carte.setView([38, -40], 4);
-    // la carte recule d'abord, puis les contours se dessinent sur la carte immobile
-    fondIntro(true);   // prépare les contours (chargement, construction) pendant le recul de la carte
-    setTimeout(() => {
-      carte.invalidateSize({ animate: false });
-      // le tracé démarre juste après l'arrêt de la carte, à l'image suivante : la fin du recul reste fluide
-      carte.once("moveend", () => requestAnimationFrame(() => setTimeout(() => fondIntro(true, true), 120)));
-      carte.flyToBounds(MONDE_VUE, { duration: 1.8, padding: [0, 0], easeLinearity: 0.5 });
-    }, 200);
+    // carte fixe : vue d'emblée sur le monde entier, puis les contours se dessinent (pas de recul animé)
+    carte.invalidateSize({ animate: false });
+    carte.fitBounds(MONDE_VUE, { animate: false, padding: [0, 0] });
+    fondIntro(true).then(() => setTimeout(() => fondIntro(true, true), 250));
   }
   document.querySelectorAll("[data-mode]").forEach((b) => (b.onclick = () => {
     const mode = b.dataset.mode; sonUI("section");
