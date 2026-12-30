@@ -142,7 +142,7 @@ async function vueLancement() {
       ${ligneImportAvion()}
       <div class="diff10">${Object.entries(S.meta.difficultes).map(([k, d]) => `<button class="${L_.diff === k ? "actif" : ""}" data-diff="${k}"><b>${esc(d.nom)}</b><small>capital ${L_.apercu?.crs ? "≈ " + eur(d.capital_crs * L_.apercu.crs) : "…"}</small><small>pannes ×${d.pannes}</small></button>`).join("")}</div>
       <h2>Tracé ${L_.calcul ? '<span class="compte">calcul…</span>' : ""}</h2>
-      ${ap ? `<div class="chiffres"><div><div class="lbl">Étapes fixes</div><div class="val">${ap.route.etapes.length - 1}</div></div><div><div class="lbl">Distance</div><div class="val">${kfmt(ap.route.total_nm)}</div></div>
+      ${ap ? `<div class="chiffres"><div><div class="lbl">Étapes fixes</div><div class="val">${cont && ap.taille ? compteurEtapes(ap) : ap.route.etapes.length - 1}</div></div><div><div class="lbl">Distance</div><div class="val">${kfmt(ap.route.total_nm)}</div></div>
         <div><div class="lbl">Durée prévue</div><div class="val">${ap.duree_jours} j</div></div><div><div class="lbl">Autonomie</div><div class="val">${ap.portee_pleine} NM</div></div></div>
         ${saisonsVues.length ? `<div class="bandeaux">${saisonsVues.map((s) => `<span class="bandeau-saison" style="--s:${ap.saisons[s].couleur}">${esc(ap.saisons[s].nom)}</span>`).join("")}</div>` : ""}
         ${ap.pays_permis_long.length ? `<div class="note">Permis long (à anticiper) : ${ap.pays_permis_long.map((p) => esc(p.nom)).join(", ")}.</div>` : ""}
@@ -165,6 +165,12 @@ async function vueLancement() {
     <div class="ligne"><button class="primaire" id="l-lancer" ${L_.sponsor ? "" : "disabled"}>Lancer le tour</button></div>
     <div class="note">Une fois lancé, le tracé est figé.</div>
     ${hist ? `<h2 style="display:flex;justify-content:space-between;align-items:baseline">Historique <button class="lien" id="l-hist-effacer">Effacer l'historique</button></h2>${hist}` : ""}`;
+}
+
+// v0.10 : tour de continent — moins d'étapes : boucle plus courte ; plus d'étapes : boucle plus large
+function compteurEtapes(ap) {
+  const n = ap.route.etapes.length - 1, t = ap.taille, off = S.lanc.calcul ? "disabled" : "";
+  return `<span class="taille10"><button data-taille="-1" title="Moins d'étapes : boucle plus courte" ${off || (n <= t.min ? "disabled" : "")}>−</button><b>${n}</b><button data-taille="1" title="Plus d'étapes : boucle plus large" ${off || (n >= t.max ? "disabled" : "")}>+</button></span>`;
 }
 
 // =================================================================== import d'un avion depuis le simulateur

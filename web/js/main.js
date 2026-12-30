@@ -204,7 +204,7 @@ function brancherLancement() {
     const mode = b.dataset.mode; sonUI("section");
     $("#intro10")?.classList.add("sortie");
     setTimeout(() => {
-      Object.assign(L_, { etape: 1, mode, continent: null, pays: [], apercu: null, boucle: null, exclus: [], annuler: [], edite: false, sponsor: null });
+      Object.assign(L_, { etape: 1, mode, continent: null, pays: [], apercu: null, boucle: null, exclus: [], annuler: [], edite: false, sponsor: null, taille: null });
       document.body.classList.remove("intro10"); carte.options.zoomSnap = 0.25; carte.invalidateSize({ animate: false });
       if (!carte.hasLayer(calqueGeo)) calqueGeo.addTo(carte); fondIntro(false);
       if (mode === "monde") carte.fitBounds(MONDE_VUE, { animate: false });   // le monde entier, une seule fois, sans zoom animé
@@ -213,11 +213,20 @@ function brancherLancement() {
   }));
   document.querySelectorAll("[data-continent]").forEach((b) => (b.onclick = () => {
     const k = (L_.continents || []).find((x) => x.id === b.dataset.continent);
-    Object.assign(L_, { continent: b.dataset.continent, pays: [], apercu: null, boucle: null, exclus: [], annuler: [], edite: false, sponsor: null });
+    Object.assign(L_, { continent: b.dataset.continent, pays: [], apercu: null, boucle: null, exclus: [], annuler: [], edite: false, sponsor: null, taille: null });
     if (k?.centre) carte.flyTo(k.centre, k.zoom || 3, { duration: 1.2 });
     S.sigContenu = ""; rendreTout(true);
   }));
   on("#l-intro", () => { brancherLancement.introVue = false; Object.assign(L_, { etape: 0, apercu: null }); effacerTourCarte(); S.sigContenu = ""; rendreTout(true); });
+  document.querySelectorAll("[data-taille]").forEach((b) => (b.onclick = async () => {
+    const ap = L_.apercu; if (!ap?.taille || L_.calcul) return;
+    const n = ap.route.etapes.length - 1, t = ap.taille, d = Number(b.dataset.taille);
+    // certains nombres d'étapes n'existent pas pour une boucle donnée : on continue dans le même sens
+    for (let v = n + d; v >= t.min && v <= t.max; v += d) {
+      L_.taille = v; await nouveauTour(true);
+      if (!L_.apercu || L_.apercu.route.etapes.length - 1 !== n) break;
+    }
+  }));
   on("#l-continent", () => { Object.assign(L_, { continent: null, pays: [], apercu: null }); effacerTourCarte(); S.sigContenu = ""; rendreTout(true); });
   document.querySelectorAll("[data-voir-etape]").forEach((b) => (b.onclick = () => montrerEtapeTour(parseInt(b.dataset.voirEtape, 10))));
   on("#l-reinit", () => nouveauTour(true));

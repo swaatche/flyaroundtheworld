@@ -2175,3 +2175,16 @@ html[data-theme="jour"] .leaflet-intro-pane svg { filter: drop-shadow(0 0 2px rg
 .maj-ok { color: var(--ok); }
 .maj-dispo-boite { display: flex; flex-direction: column; gap: 6px; }
 .maj-notes { white-space: pre-line; max-height: 160px; overflow-y: auto; font-size: 12.5px; color: var(--texte-2); padding: 6px 8px; background: var(--fond-3); border-radius: 4px; }
+
+/* v0.10 : onglets grisés pendant la conception du tour (comme Réduire la carte) */
+#rail #onglets button:disabled, #rail #onglets button:disabled:hover { opacity: .35; cursor: default; background: transparent; color: var(--texte-2); }
+/* v0.10 : légende des étapes fixes pendant la conception du tour */
+#aide-carte .lg-lanc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--trait); }
+#aide-carte .lg-lanc > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+#aide-carte .lg-marq { width: 16px; height: 16px; display: inline-grid; place-items: center; }
+#aide-carte .lg-marq .marq-etape { position: relative; }
+#aide-carte .lg-form { width: 16px; text-align: center; font: 700 10px var(--mono); }
+/* v0.10 : nombre d'étapes d'un tour de continent */
+.taille10 { display: inline-flex; align-items: center; gap: 8px; }
+.taille10 button { width: 22px; height: 22px; padding: 0; line-height: 1; font-size: 14px; display: grid; place-items: center; }
+.marq-etape.editable { cursor: grab; }   /* v0.10 : toutes les étapes se déplacent */

@@ -284,7 +284,10 @@ function finirDrag() {
   S.lanc.exclus = S.lanc.exclus.filter((x) => x !== d.cible.icao); // lâcher sur une étape supprimée la rétablit
   S.lanc.edite = true;
   if (d.type === "ligne") b.splice(d.seg.debut, Math.max(0, d.seg.fin - d.seg.debut), pt);
-  else b[d.sommet] = pt;
+  else if (d.type === "auto") {   // v0.10 : étape automatique déplacée → étape imposée au point de lâcher
+    b.splice(d.segA.debut, Math.max(0, d.segB.fin - d.segA.debut), pt);
+    if (d.icao !== d.cible.icao && !S.lanc.exclus.includes(d.icao)) S.lanc.exclus.push(d.icao);
+  } else b[d.sommet] = pt;
   if (d.bloquant) toast("Attention : une portion dépasse l'autonomie de l'avion (en rouge).", true);
   recalculerTour();
 }
@@ -312,8 +315,12 @@ function dessinerEditeur() {
     if (i === 0 || i === r.etapes.length - 1) return;
     const imp = e.impose && e.sommet != null;
     const m = L.marker(pts[i], { icon: icone(`<div class="marq-etape ${imp ? "impose" : "editable"}"></div>`, imp ? 18 : 14), zIndexOffset: 600 })
-      .bindTooltip(`Étape ${i} · ${esc(e.icao)} — ${esc(e.nom)}<br>${imp ? "Étape imposée : glisser pour déplacer, double-clic pour supprimer." : "Double-clic pour supprimer : ligne directe entre les étapes voisines."}`).addTo(C.edition);
+      .bindTooltip(`Étape ${i} · ${esc(e.icao)} — ${esc(e.nom)}<br>${imp ? "Étape imposée : glisser pour déplacer, double-clic pour supprimer." : "Glisser pour déplacer (elle devient imposée), double-clic pour supprimer."}`).addTo(C.edition);
     if (imp) m.on("mousedown", (ev) => { L.DomEvent.stop(ev); demarrerDrag({ type: "sommet", sommet: e.sommet, a: r.etapes[i - 1], b: r.etapes[i + 1] }); });
+    else {
+      const segA = r.segments.find((x) => x.segment === i), segB = r.segments.find((x) => x.segment === i + 1);
+      if (segA && segB) m.on("mousedown", (ev) => { L.DomEvent.stop(ev); demarrerDrag({ type: "auto", segA, segB, icao: e.icao, a: r.etapes[i - 1], b: r.etapes[i + 1] }); });
+    }
     m.on("dblclick", (ev) => {
       L.DomEvent.stop(ev); if (drag) { drag = null; apercuDrag.clearLayers(); carte.dragging.enable(); }
       supprimerEtape(r, i);
@@ -351,7 +358,7 @@ async function recalculerTour() {
 async function nouveauTour(recentrer) {
   const L_ = S.lanc; L_.boucle = null; L_.exclus = []; L_.annuler = []; L_.edite = false; L_.calcul = true; S.sigContenu = ""; rendreTout(true);
   try {
-    const ap = await api("/api/apercu", { depart: L_.depart, avion: L_.avion, difficulte: L_.diff, continent: L_.mode === "continent" ? L_.continent : null });
+    const ap = await api("/api/apercu", { depart: L_.depart, avion: L_.avion, difficulte: L_.diff, continent: L_.mode === "continent" ? L_.continent : null, etapes: L_.mode === "continent" ? L_.taille || null : null });
     L_.apercu = ap; L_.boucle = ap.route.points; L_.sponsor = null;
     dessinerTour(ap.route, 1, ap.infos_etapes); dessinerEditeur();
     // tour du monde : le tracé fait plus de 360° de longitude ; cadrer dessus montrerait les continents plusieurs fois
@@ -359,12 +366,24 @@ async function nouveauTour(recentrer) {
   } catch (e) { /* */ }
   L_.calcul = false; majAideCarte(); S.sigContenu = ""; rendreTout(true);
 }
+// v0.10 : légende des étapes fixes pendant la conception (saisons présentes sur le tour, formalités d'entrée)
+function legendeLancementHtml() {
+  const ap = S.lanc.apercu; if (!ap) return "";
+  const def = ap.saisons || {}; const vues = new Set(); const forms = new Set();
+  (ap.infos_etapes || []).forEach((i) => { (i.saisons || []).forEach((x) => vues.add(x)); if (i.formalite && i.formalite !== "aucune") forms.add(i.formalite); });
+  const marq = (extra = "", st = "") => `<span class="lg-marq"><span class="marq-etape ${extra}" ${st}></span></span>`;
+  const lignes = [`<span>${marq()}Étape fixe</span>`];
+  Object.keys(def).filter((k) => vues.has(k)).forEach((k) => lignes.push(`<span>${marq("saison", `style="--s:${def[k].couleur}"`)}${esc(def[k].nom)} à la date prévue</span>`));
+  const F = { simple: ["D", "#9fb0b3", "déclaration"], permis: ["P", "#e0903c", "permis"], permis_long: ["PL", "var(--danger)", "permis long"] };
+  Object.keys(F).filter((k) => forms.has(k)).forEach((k) => lignes.push(`<span><b class="lg-form" style="color:${F[k][1]}">${F[k][0]}</b>Entrée : ${F[k][2]}</span>`));
+  return `<div class="lg-lanc">${lignes.join("")}</div>`;
+}
 function majAideCarte() {
   const el = $("#aide-carte");
   const lancement = !S.snap?.campagne || S.snap.campagne.statut !== "en_cours" || S.forceNouvelle;
   if (lancement && S.lanc.etape === 1) {
     el.hidden = false;
-    el.innerHTML = S.lanc.calcul ? "<b>Recalcul du tour…</b>" : `<b>Préparation du ${S.lanc.mode === "continent" ? "tour du continent" : "tour du monde"}.</b> Tirer la ligne entre deux étapes modifie l'itinéraire. Les étapes font environ 500 NM et chacune se compose de plusieurs legs. Trait rouge = un saut inévitable dépasse l'autonomie de l'avion ; orange = plus de 80 % de l'autonomie. Un double-clic sur une étape la supprime.`;
+    el.innerHTML = S.lanc.calcul ? "<b>Recalcul du tour…</b>" : `<b>Préparation du ${S.lanc.mode === "continent" ? "tour du continent" : "tour du monde"}.</b> Tirer la ligne ou glisser une étape modifie le tour. Les étapes fixes sont espacées d'environ 500 NM : pendant le tour, entre deux étapes fixes, tu choisiras entre 3 itinéraires (Prudent, Direct, Audacieux), chacun fait de plusieurs legs. Trait rouge = un saut inévitable dépasse l'autonomie de l'avion ; orange = plus de 80 % de l'autonomie. Un double-clic sur une étape la supprime.` + (S.lanc.calcul ? "" : legendeLancementHtml());
   } else el.hidden = true;
 }
 

@@ -40,8 +40,8 @@ document.addEventListener("keydown", (e) => {
 function descSp(nom) { const t = S.meta?.descriptions_sponsors?.[nom]; return t ? `<div class="note sp-desc">${esc(t)}</div>` : ""; }
 function rendreOnglets(actif) {
   const sel = S.onglet;
-  $("#onglets").innerHTML = ongletsListe().map(([k, l]) => `<button data-o="${k}" class="${k === sel ? "actif" : ""}" style="--dom:var(--${k})"><i>${ICONES[k]}</i>${l}</button>`).join("");
-  $("#onglets").hidden = !actif;
+  $("#onglets").innerHTML = ongletsListe().map(([k, l]) => `<button data-o="${k}" class="${actif && k === sel ? "actif" : ""}" style="--dom:var(--${k})"${actif ? "" : " disabled"}><i>${ICONES[k]}</i>${l}</button>`).join("");
+  $("#onglets").hidden = false;   // v0.10 : grisés pendant la conception du tour
   $("#onglets").querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => allerOnglet(b.dataset.o)));
   majPastilleReseau(S.snap?.campagne);
 }

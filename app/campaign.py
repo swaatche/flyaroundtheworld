@@ -351,7 +351,81 @@ class MoteurCampagne(MecaniqueMixin, AvatarMixin, BureauMixin, StarsMixin, Marqu
         loc = datetime(today.year, today.month, today.day, TEMPS["heure_depart_campagne"], tzinfo=timezone.utc)
         return loc - timedelta(hours=solar_offset_h(dep.lon))
 
-    def apercu(self, depart_icao, avion_id, difficulte="standard", boucle=None, exclus=(), continent=None):
+    # v0.10 : tour de continent à la taille voulue (nombre d'étapes fixes)
+    @staticmethod
+    def _longueur_boucle(pts):
+        return sum(haversine_nm(a[0], a[1], b[0], b[1]) for a, b in zip(pts, pts[1:] + pts[:1]))
+
+    def _raccourci_couvert(self, a, b, pas=40.0, rayon=110.0):
+        """Le raccourci a → b reste au-dessus de terres équipées : une piste en dur à moins de `rayon` NM tous les `pas` NM."""
+        from .geo import densify
+        for lat, lon, _ in densify([a, b], pas):
+            if not self.cat.aerodromes.nearest(lat, lon, rayon, lambda x: x.dur)[0]:
+                return False
+        return True
+
+    def _chaine_simplifiee(self, pts):
+        """Boucles de plus en plus courtes : retire à chaque pas le point dont l'absence raccourcit le moins le tour,
+        sans créer de traversée maritime ou désertique (raccourci couvert de pistes)."""
+        cur = list(pts); out = [(list(cur), self._longueur_boucle(cur))]
+        while len(cur) > 3:
+            n = len(cur)
+            def perte(i):
+                a, p, b = cur[i - 1], cur[i], cur[(i + 1) % n]
+                return haversine_nm(a[0], a[1], p[0], p[1]) + haversine_nm(p[0], p[1], b[0], b[1]) - haversine_nm(a[0], a[1], b[0], b[1])
+            i = next((i for i in sorted(range(n), key=perte) if self._raccourci_couvert(cur[i - 1], cur[(i + 1) % n])), None)
+            if i is None:
+                break
+            cur.pop(i)
+            out.append((list(cur), self._longueur_boucle(cur)))
+        return out
+
+    def _taille_continent(self, continent, dep, portee):
+        """{defaut, min, max} et les chaînes de simplification, en cache par continent, départ et autonomie."""
+        cache = self.__dict__.setdefault("_tailles_cont", {})
+        cle = (continent, dep.icao, round(portee))
+        if cle not in cache:
+            cont = self.cat.continents[continent]
+            base = self._points_continent(continent)
+            maxi = [tuple(p) for p in cont.get("points_max") or cont["points"]]
+            def n(pts, valide=False):
+                r = build_route(pts, self.cat.aerodromes, dep, portee_nm=portee, tour_du_globe=False)
+                return (len(r["etapes"]) - 1, r["valide"]) if valide else len(r["etapes"]) - 1
+            ch_b, ch_m = self._chaine_simplifiee(base), self._chaine_simplifiee(maxi)
+            n_def = n(base)
+            # la boucle la plus courte encore valide (autonomie) fixe le minimum ; au-delà, la chaîne est coupée
+            k = len(ch_b) - 1
+            while k > 0:
+                nb, ok = n(ch_b[k][0], True)
+                if ok:
+                    break
+                k -= 1
+            ch_b = ch_b[:k + 1]
+            cache[cle] = {"defaut": n_def, "min": min(n_def, n(ch_b[-1][0])), "max": max(n_def, n(maxi)),
+                          "base": ch_b, "maxi": ch_m, "nm_etape": ch_b[0][1] / max(1, n_def), "n": n}
+        return cache[cle]
+
+    def _points_continent_taille(self, continent, cible, dep, portee):
+        t = self._taille_continent(continent, dep, portee)
+        cible = max(t["min"], min(t["max"], int(cible)))
+        if cible == t["defaut"]:
+            return self._points_continent(continent)
+        chaine = t["base"] if cible < t["defaut"] else t["maxi"]
+        vise = cible * t["nm_etape"]
+        i = min(range(len(chaine)), key=lambda k: abs(chaine[k][1] - vise))
+        meilleur, vus = None, {}
+        for _ in range(8):   # quelques constructions pour tomber sur le nombre exact
+            if i in vus:
+                break
+            vus[i] = t["n"](chaine[i][0])
+            if meilleur is None or abs(vus[i] - cible) < abs(vus[meilleur] - cible):
+                meilleur = i
+            if vus[i] == cible:
+                break
+            i = max(0, min(len(chaine) - 1, i + (1 if vus[i] > cible else -1)))   # plus loin dans la chaîne = boucle plus courte
+        return chaine[meilleur][0]
+
+    def apercu(self, depart_icao, avion_id, difficulte="standard", boucle=None, exclus=(), continent=None, etapes=None):
         dep = self.cat.aerodromes.get(depart_icao)
         if dep is None or not dep.dur:
             raise ErreurAction("Départ : aérodrome inconnu ou sans piste en dur.")
@@ -360,7 +434,10 @@ class MoteurCampagne(MecaniqueMixin, AvatarMixin, BureauMixin, StarsMixin, Marqu
         av = self.cat.avion(avion_id)
         diff = self.difficultes.get(difficulte, self.difficultes["standard"])
         portee = self.portee_pleine(av)
-        pts = self._points_continent(continent) if continent else self.cat.points_route(portee)
+        if continent and etapes and not boucle:
+            pts = self._points_continent_taille(continent, etapes, dep, portee)
+        else:
+            pts = self._points_continent(continent) if continent else self.cat.points_route(portee)
         route = build_route(pts, self.cat.aerodromes, dep, boucle=boucle, portee_nm=portee, exclus=exclus, tour_du_globe=not continent)
         route["continent"] = continent
         if not boucle and not continent:
@@ -382,7 +459,8 @@ class MoteurCampagne(MecaniqueMixin, AvatarMixin, BureauMixin, StarsMixin, Marqu
         return {"route": route, "planning": pl, "crs": k, "sponsors": offres, "infos_etapes": infos,
                 "saisons": SAISONS, "pays_permis_long": [{"code": c, "nom": n} for c, n in pays_longs],
                 "capital": round(diff["capital_crs"] * k), "heritage": self.heritage_disponible(), "portee_pleine": round(self.portee_pleine(av)),
-                "duree_jours": ecart_jours(pl[-1]["date"], pl[0]["date"]) + 1}
+                "duree_jours": ecart_jours(pl[-1]["date"], pl[0]["date"]) + 1,
+                "taille": {k: v for k, v in self._taille_continent(continent, dep, portee).items() if k in ("defaut", "min", "max")} if continent else None}
 
     def heritage_disponible(self):
         """Dernier tour bouclé dont l'héritage (solde final) n'a pas encore servi : {id, pilote, montant} ou None."""

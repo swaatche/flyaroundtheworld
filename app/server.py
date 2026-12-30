@@ -30,6 +30,7 @@ class Apercu(BaseModel):
     boucle: list[list[float]] | None = None
     exclus: list[str] = []
     continent: str | None = None   # v0.10 : tour de continent (sinon tour du monde)
+    etapes: int | None = None      # v0.10 : nombre d'étapes fixes voulu pour un tour de continent
 
 
 class NouvelleCampagne(Apercu):
@@ -458,7 +459,7 @@ def creer_app(mock=False):
 
     @app.post("/api/apercu")
     def apercu(p: Apercu):
-        return lire(moteur.apercu, p.depart.upper(), p.avion, p.difficulte, p.boucle, p.exclus, p.continent)
+        return lire(moteur.apercu, p.depart.upper(), p.avion, p.difficulte, p.boucle, p.exclus, p.continent, p.etapes)
 
     @app.post("/api/campagne")
     def nouvelle(p: NouvelleCampagne):
